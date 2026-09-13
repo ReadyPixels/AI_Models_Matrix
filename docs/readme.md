@@ -6,7 +6,7 @@
 
 <a href="https://awesome.re" rel="nofollow"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
-<a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/badge/Last%20Updated-2026--09--02%2022%3A30%20UTC-green.svg" alt="Last Updated"></a>
+<a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/badge/Last%20Updated-2026--09--13%2016%3A30%20UTC-green.svg" alt="Last Updated"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/github/stars/ReadyPixels/AI_Models_Matrix?style=social" alt="Star History"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/github/forks/ReadyPixels/AI_Models_Matrix?style=social" alt="Forks"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix/issues" rel="nofollow"><img src="https://img.shields.io/github/issues/ReadyPixels/AI_Models_Matrix" alt="Issues"></a>
@@ -17,19 +17,37 @@
 
 ## 🚀 Quick Start
 
-Looking for the best AI models? Check out our **[Top Models by Category](#top-models-by-category)** table below for quick recommendations. For detailed analysis, explore the comprehensive sections on frontier models, open-source alternatives, and development tools.
+If you just want a name to try, the **[Top Models by Category](#top-models-by-category)** table below is the quick answer. The rest of this file is the long answer: frontier models, open-weight alternatives, the tools people build with, and what all of it costs. It's updated in passes, so every table says when it was last checked.
 
 ### 🔥 Highlights
 - **140+ AI models** from major providers (OpenAI, Anthropic, Google, Meta, xAI, Microsoft, and others)
-- **Latest pricing** and performance benchmarks (latest data through 2026-09-02 22:30 UTC)
+- **Latest pricing** and performance benchmarks (latest data through 2026-09-13 16:30 UTC)
+- **GPT-6 Astra** ⭐ (OpenAI, 2026-09-03): successor to GPT-5.6 Sol; 1.05M context, 128K output, April 2026 knowledge cutoff, $10.00 / $50.00; 96.0% GPQA Diamond, 97.6% FrontierMath Tier 4 v2, 74.1% DeepSWE v1.1. Source: <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a>
+- **DeepSeek-V4.1-Flash** ⭐ (DeepSeek, 2026-09-10): 552B MoE Causal Encoder-Decoder architecture, native multimodal, 1M context, MIT open weights; supersedes V4-Flash and V4-Flash-Vision-Exp at $0.15 / $0.60 (off-peak). Source: <a href="https://api-docs.deepseek.com/news/news260910/" rel="nofollow">🔗</a>
+- **Meta Muse Spark 1.3** ⭐ (Meta, 2026-09-02): agentic coding update to Muse Spark 1.2 with ~20% fewer tool calls and ~25% fewer tokens per task; same $1.25 / $4.25 pricing. Source: <a href="https://research.meta.ai/blog/introducing-muse-spark-1-3" rel="nofollow">🔗</a>
 - **Gemini 3.8 Flash** ⭐ (Google, 2026-09-02): successor to Gemini 3.7 Flash, same introductory $0.75 / $3.75 through 2026-12-31, 1M context, 64K output, three effort levels; **Gemini 3.8 Flash Cyber** restricted to the new Fairwind Program. Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/" rel="nofollow">🔗</a>
 - **Claude Fable 5.1 / Mythos 5.1** ⭐ (Anthropic, 2026-09-01): Mythos-class update with 75% cache-read price cut (cache reads now $0.25/MTok), 52.6% Terminal-Bench-Science, 55.8% Terminal-Bench 4.0; Claude Code v2.1.257 ships `claude-fable-5-1` as the new default Fable model. Source: <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1" rel="nofollow">🔗</a>
 - **Muse Voice Transcribe** ⭐ (Meta, 2026-09-01): Meta Superintelligence Labs' first real-time audio perception model; streaming ASR, 20+ speaker diarization, endpointing, and 25 verified languages; ranks #1 on Artificial Analysis streaming STT; $0.18/audio hour on the Meta Model API. Source: <a href="https://research.meta.ai/blog/introducing-muse-voice-transcribe" rel="nofollow">🔗</a>
 - **Mercury 2.5 Preview** ⭐ (Inception Labs, 2026-08-31): diffusion reasoning LLM with 260K context, $0.04 / $0.15 per 1M input/output, ~1,107 tok/s; reasoning, tool use, and structured output on an OpenAI-compatible endpoint via OpenRouter. Source: <a href="https://openrouter.ai/inception/mercury-2.5-preview" rel="nofollow">🔗</a>
+- **NVIDIA to acquire Hugging Face** ⭐ (2026-09-03): $12.93B definitive agreement (about $11.9B to stockholders plus up to $1B retention equity), expected to close in H1 2027 pending regulatory approval; NVIDIA says the hub stays open to every model builder, multi-cloud and multi-accelerator, with no NVIDIA compute requirement. Source: <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/" rel="nofollow">🔗</a>
+- **OpenAI Agents API + GPT-Live-1 API** ⭐ (OpenAI, 2026-09-10): the Agents API (public beta, no extra fee) exposes the Codex harness as a managed cloud agent with subagents, MCP and an OpenAI-hosted sandbox; GPT-Live-1 full-duplex voice reached the API at $0.05/min for the voice layer. Source: <a href="https://openai.com/index/introducing-the-agents-api/" rel="nofollow">🔗</a> <a href="https://openai.com/index/introducing-gpt-live-1-in-the-api/" rel="nofollow">🔗</a>
+- **GLM-5.3 open weights / GLM-5.3-Flash** ⭐ (Z.ai, 2026-08-26 and 2026-08-28): GLM-5.3-Flash is the first natively multimodal GLM-5 model (320B/18B MoE, 1M context, MIT weights, $0.15 / $0.50); two days later Z.ai published the GLM-5.3 flagship weights under a custom license, ending its API-only safety hold. Source: <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">🔗</a> <a href="https://huggingface.co/zai-org/GLM-5.3" rel="nofollow">🔗</a>
+- **MiniCPM5-2B** ⭐ (OpenBMB, 2026-09-08): 2.5B dense on-device model with 128K native context and tool calling; vendor 34-benchmark average 53.9 vs 51.1 for Qwen3.5-4B; Apache 2.0. Source: <a href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="nofollow">🔗</a>
+- **Zed 1.19.2** ⭐ (2026-09-09): call hierarchy, Git panel multi-select, automatic language detection for untitled buffers, CSV/TSV table preview. Source: <a href="https://zed.dev/releases/stable" rel="nofollow">🔗</a>
 - **Tencent Hy4 preview** ⭐ (Tencent Hunyuan, 2026-08-28): 770B/49B-active MoE with 1M context and Gated DeepSeek Sparse Attention; Apache 2.0 open weights on Hugging Face, ModelScope, and GitHub; native MTP speculative decoding. Source: <a href="https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview" rel="nofollow">🔗</a>
 - **Gemini 3.5 Transcribe** (Google, 2026-08-26): "most precise speech-to-text model" from Google; 2.6% WER on average, 85+ languages, separate `gemini-3.5-transcribe` (non-streaming) and `gemini-3.5-transcribe-live` (WebSocket) endpoints; powers Gboard Rambler and the new Chrome extension. Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/" rel="nofollow">🔗</a>
 - **DeepSeek V4 peak/off-peak pricing** (2026-08-16, 16:00 UTC): V4-Pro now $0.66–$1.32 in / $1.98–$3.96 out, V4-Flash $0.22–$0.44 / $0.66–$1.32; off-peak 50% of peak (peak 01:00–04:00 and 06:00–10:00 UTC Mon–Fri). Source: <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">🔗</a>
 - **Anthropic Claude text watermarks** (effective 2026-08-02): all models released after 2026-08-02 carry an invisible numerical watermark per the EU AI Act Code of Practice on Transparency of AI-Generated Content. Source: <a href="https://www.anthropic.com/news/claude-text-watermark" rel="nofollow">🔗</a>
+- **Claude Code v2.1.270** ⭐ (2026-09-12): v2.1.270 (Sep 12), v2.1.269 (Sep 11), v2.1.268 (Sep 10), v2.1.267 (Sep 9), v2.1.265 (Sep 8); `claude plugin eval` scored plugin eval suites (JSON + HTML report), `/output-style`, Bash edit diffs, `maxEffortLevel` setting, `--system-prompt-snapshot off`, `CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS` (1-256), gateway pricing sync for `/cost`, `--plugin-dir` folder-of-plugins, 1 GB cap on saved tool results, prompt-cache fixes. Source: <a href="https://code.claude.com/docs/en/changelog" rel="nofollow">🔗</a>
+- **Codex CLI v0.154.0** ⭐ (2026-09-09): experimental `--worktree` / `/worktree` isolated checkouts, inline questions while Codex keeps working, shared background Codex server on Windows, Vim `R` replace mode, `/copy`; deprecated `codex mcp-server` entry point removed; v0.153.4 (Sep 4) added GPT-6 Astra to the bundled picker and Amazon Bedrock catalogs. Source: <a href="https://developers.openai.com/codex/changelog" rel="nofollow">🔗</a>
+- **Cursor Projects and self-hosted machines** ⭐ (2026-09-10 / 2026-09-02): Projects let a coordinator agent delegate to thousands of cloud subagents with persistent context that survives months of work; self-hosted machines keep tool execution inside your own network with pool scheduling and Linux/Mac computer use. Source: <a href="https://cursor.com/changelog" rel="nofollow">🔗</a>
+- **Cursor 3.13** ⭐ (2026-08-27): Start from scratch without repo, Cloud Agents 3x faster with builds, Subscriptions for PR/Slack/scheduled tasks, Custom modes (skills as always-on agents), steering improvements, port-forwarding live preview. Source: <a href="https://cursor.com/changelog" rel="nofollow">🔗</a>
+- **Devin Desktop 3.1 series** ⭐ (Aug 2026): Smoother Agent/Editor experience, Agent/Editor switch in titlebar, unified search icon, Devin Local improvements; Windsurf rebrand complete 2026-06-02. Source: <a href="https://docs.devin.ai/desktop/changelog" rel="nofollow">🔗</a>
+- **OpenRouter acquired by Stripe** ⭐ (2026-08-19): ~$7.5B deal; 500+ models from 80+ providers; 10+ trillion tokens/day, 10M users; continues operating independently. Source: <a href="https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe" rel="nofollow">🔗</a>
+- **Portkey Gateway 2.0** ⭐ (2026-08): Fully open source (Apache 2.0); MCP Gateway with OAuth 2.1, circuit breakers, usage policies, model catalog, metadata governance; 1,600+ models, 1T tokens/day. Source: <a href="https://portkey.ai/blog/gateway-2-0" rel="nofollow">🔗</a>
+- **Vercel AI Gateway** ⭐ (Sep 2026): GPT-6 Astra (Sep 4), Muse Spark 1.3 (Sep 3), GLM-5.3 50% off via DigitalOcean (Sep 3), Gemini 3.8 Flash (Sep 3), Ling 3.0 Flash free (Sep 4), Cursor Cloud Agents in Vercel Sandbox (Sep 3), Qwen 3.8 Max (Aug 2). Source: <a href="https://vercel.com/changelog" rel="nofollow">🔗</a>
+- **Stagehand v4** ⭐ (2026-08-10): Runs in browser as extension; self-healing actions, iframe support, improved context management; 2x faster than Playwright, ~80% more token efficient. Source: <a href="https://browserbase.com/changelog/stagehand-v4" rel="nofollow">🔗</a>
+- **Cloudflare Kitesurf** ⭐ (2026-08-06): Stateless agent-first browser on Workers; 3-7x less CPU/memory than Chromium; free beta; CDP compatible. Source: <a href="https://developers.cloudflare.com/changelog/post/2026-08-06-kitesurf" rel="nofollow">🔗</a>
 - **Self-hosting guides** for open-source models
 - **Development tools** for AI application building
 
@@ -38,12 +56,12 @@ Looking for the best AI models? Check out our **[Top Models by Category](#top-mo
 | Category | #1 | #2 | #3 |
 |----------|-----|-----|-----|
 | **Coding** | Claude Opus 5 | Claude Fable 5.1 | Claude Sonnet 5 |
-| **Reasoning** | Gemini 3.1 Pro | GPT-5.5 Pro | Qwen3.7-Max |
-| **Open Source** | Kimi K3 | DeepSeek V4-Pro | Tencent Hy4 preview |
-| **Cost Efficiency** | Llama 3.1 8B Instant | Gemini 2.5 Flash-Lite | DeepSeek-V4-Flash |
+| **Reasoning** | GPT-6 Astra (96.0% GPQA) | Gemini 3.1 Pro | GPT-5.5 Pro |
+| **Open Source** | Kimi K3 | GLM-5.3 (weights 2026-08-28) | DeepSeek V4-Pro |
+| **Cost Efficiency** | Llama 3.1 8B Instant | Gemini 2.5 Flash-Lite | DeepSeek-V4.1-Flash |
 | **Free & Budget** | Gemini 2.5 Flash-Lite | Command A+ | Mistral Small 4 |
 | **Agentic Performance** | Claude Opus 5 | Claude Fable 5.1 | GPT-5.6 Sol |
-| **Context Window** | Gemini 3 Flash (10M) | Llama 4 Scout (10M) | Claude Opus 4.8 (1M) |
+| **Context Window** | Gemini 3 Flash (10M) | Llama 4 Scout (10M) | GPT-6 Astra (1.05M) |
 | **Speed (Tok/s)** | Mercury 2.5 Preview | Celeris-1 | Ling 3.0 Flash |
 
 ## 📚 Documentation
@@ -58,8 +76,8 @@ Looking for the best AI models? Check out our **[Top Models by Category](#top-mo
 
 ## 📋 At a Glance
 
-- **Document Version**: 3.52
-- **Last Updated**: 2026-09-02 22:30 UTC
+- **Document Version**: 3.61
+- **Last Updated**: 2026-09-13 16:30 UTC
 - **Repository**: <a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow">github.com/ReadyPixels/AI_Models_Matrix</a>
 - **License**: <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a>
 
@@ -127,6 +145,8 @@ State-of-the-art proprietary AI models with cutting-edge capabilities from leadi
 | **Claude Opus 4.8** | Anthropic | 1M | 93.6% | 1506 | 88.6% | — | $5.00 / $25.00 | 2026-05-28 |
 | **Claude Sonnet 5** | Anthropic | 1M | — | — | 92.4% | — | $2.00 / $10.00 | 2026-06-30 00:00 UTC |
 | **Claude Opus 5** | Anthropic | 1M | — | — | 96.0% | — | $5.00 / $25.00 | 2026-07-24 00:00 UTC |
+| **Sakana Fugu Ultra v2.0** ⭐ | Sakana AI | 1M | — | — | 74.3% (DeepSWE) | — | $5.00 / $30.00 (2x/1.5x above 272K ctx) | 2026-09-11 00:00 UTC ⭐ |
+| **Sakana Fugu Max v1.0** ⭐ | Sakana AI | 1M | — | — | — | — | $2.00 / — | 2026-09-11 00:00 UTC ⭐ |
 | **Claude Opus 4.7** | Anthropic | 1M | 94.2% | 1505 | 87.6% | ~95% | $5.00 / $25.00 | 2026-04-26 |
 | **GPT-5.5** | OpenAI | 1M | 93.6% | 1506 | 88.5% | 99.9% | $5.00 / $30.00 | 2026-04-26 |
 | **GPT-5.5 Instant** | OpenAI | 1M | 91.0% | — | 88.7% | — | $0.20 / $1.00 | 2026-05-05 |
@@ -140,6 +160,8 @@ State-of-the-art proprietary AI models with cutting-edge capabilities from leadi
 | **Claude Mythos 5** ⚠️ | Anthropic | 1M | ~94.1% | — | 95.5% | — | $10.00 / $50.00 | 2026-06-09 |
 | **Claude Fable 5.1** ⭐ | Anthropic | 1M | — | — | 95.0%+ | — | $10.00 / $50.00 (cache reads $0.25) | 2026-09-01 00:00 UTC ⭐ |
 | **Claude Mythos 5.1** ⭐ ⚠️ | Anthropic | 1M | — | — | 95.0%+ | — | $10.00 / $50.00 (cache reads $0.25) | 2026-09-01 00:00 UTC ⭐ |
+| **GPT-6 Astra** ⭐ | OpenAI | 1.05M | 96.0% | — | — | — | $10.00 / $50.00 | 2026-09-03 00:00 UTC ⭐ |
+| **Meta Muse Spark 1.3** ⭐ | Meta | 1M | — | — | — | — | $1.25 / $4.25 | 2026-09-02 00:00 UTC ⭐ |
 | **Mercury 2.5 Preview** ⭐ | Inception Labs | 260K | — | — | — | — | $0.04 / $0.15 | 2026-08-31 00:00 UTC ⭐ |
 | **Tencent Hy4 preview** ⭐ | Tencent Hunyuan | 1M | — | — | — | — | TBD (open weights Apache 2.0) | 2026-08-28 00:00 UTC ⭐ |
 | **NVIDIA Nemotron 3 Ultra** | NVIDIA | 1M | 87.0% | — | — | — | Free (NVIDIA NIM) | 2026-06-05 |
@@ -164,9 +186,15 @@ State-of-the-art proprietary AI models with cutting-edge capabilities from leadi
 
 > **Claude Opus 5** (Anthropic, 2026-07-24): New Opus-tier flagship at unchanged $5.00 / $25.00 pricing, 1M context, 128K output, May 2026 knowledge cutoff. 96.0% SWE-bench Verified, the highest publicly verified score; Anthropic reports it surpasses all models on Frontier-Bench v0.1, triples the next-best ARC-AGI 3 score, and beats Fable 5 on OSWorld 2.0 at one-third the cost. Source: <a href="https://www.anthropic.com/news/claude-opus-5" rel="nofollow">🔗</a>
 >
+> ⭐ **GPT-6 Astra** (OpenAI, 2026-09-03): Successor to GPT-5.6 Sol; 1.05M context, 128K max output, April 2026 knowledge cutoff, standard pricing unchanged at $10.00 / $50.00 (cached input $1.00, cache writes $12.50). 96.0% GPQA Diamond, 74.1% DeepSWE v1.1, 97.6% FrontierMath Tier 4 v2, 57.9% Terminal-Bench 4.0; no SWE-bench Verified score published. Staged rollout beginning with ChatGPT Pro/Business/Enterprise and the API, then Plus. Source: <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a>
+>
+> ⭐ **Sakana Fugu Ultra v2.0 / Fugu Max v1.0** (Sakana AI, 2026-09-11): Fugu Ultra v2 dynamically routes each request across a pool of frontier open-weight and specialist models; 1M context, $5.00 / $30.00 standard (2x input/1.5x output above 272K context), 74.3% DeepSWE, 48.3 Chartography (vs Opus 5's 27.3). Fugu Max is a cost-optimized $2.00 input variant. Not available in the EU/EEA. Source: <a href="https://sakana.ai/fugu-release/" rel="nofollow">🔗</a>
+>
+> ⭐ **Meta Muse Spark 1.3** (Meta, 2026-09-02): Agentic coding update to Muse Spark 1.2; ~20% fewer tool calls and ~25% fewer tokens per task, improved clarifying-question and confirm-before-acting behavior, same $1.25 / $4.25 pricing on the Meta Model API and Muse Code. Source: <a href="https://research.meta.ai/blog/introducing-muse-spark-1-3" rel="nofollow">🔗</a>
+>
 > ⭐ **Grok 4.6** (xAI, 2026-08-12): New frontier model for coding, agentic tasks, and knowledge work. 500K context, text+image input, function calling, structured outputs, reasoning. Tiered pricing: $2.00 / $6.00 per 1M tokens under 200K prompt tokens, $4.00 / $12.00 above; cached input $0.50. Knowledge cutoff 2026-02-01. Source: <a href="https://docs.x.ai/developers/models/grok-4.6" rel="nofollow">🔗</a>
 >
-> ⭐ **GLM-5.3** (Zhipu AI, 2026-08-14): Frontier coding model with emergent cybersecurity capabilities, ~50% gain over GLM-5.2 on Z.ai Code Bench and SOTA among open-source models on public coding benchmarks. $1.40 / $4.40 per 1M tokens via Z.ai API and GLM Coding Plan; open weights promised ~2026-08-28 after safety hardening. Source: <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a>
+> ⭐ **GLM-5.3** (Zhipu AI, 2026-08-14): Frontier coding model with emergent cybersecurity capabilities, ~50% gain over GLM-5.2 on Z.ai Code Bench and SOTA among open-source models on public coding benchmarks. $1.40 / $4.40 per 1M tokens via Z.ai API and GLM Coding Plan; open weights released 2026-08-28 on Hugging Face under a custom GLM-5.3 license after a two-week safety review; companion **GLM-5.3-Flash** (320B/18B MoE, natively multimodal, 1M context, MIT, $0.15 / $0.50) shipped 2026-08-26. Source: <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a>
 >
 > ⭐ **Kimi K3** (Moonshot AI, 2026-07-16): New 2.8T-parameter open-weight frontier model, 1M context, native vision, $3.00/$15.00 per 1M tokens with 90% cache-hit discount ($0.30 cached input). Open weights released 2026-07-27 under the Kimi K3 License (2.8T total, 104B active parameters). Source: <a href="https://www.kimi.com/blog/kimi-k3" rel="nofollow">🔗</a>
 >
@@ -184,13 +212,13 @@ State-of-the-art proprietary AI models with cutting-edge capabilities from leadi
 >
 > ⭐ **GPT-5.6 repricing** (OpenAI, 2026-07-30): Sol dropped to $4.00 / $20.00 promotional pricing through 2026-11-21, Terra to $2.00 / $12.00, and Luna to $0.20 / $1.20 per 1M tokens; context expanded to 1.05M tokens with a 2026-02-16 knowledge cutoff. **GPT-5.6 Cyber** ($12.50 / $75.00) launched 2026-08-10 with access limited to Daybreak Red partners, so it is not listed as a general-availability row. Source: <a href="https://openai.com/index/gpt-5-6/" rel="nofollow">🔗</a>
 >
-> **Grok-4.5** (xAI, 2026-07-08): New frontier multimodal LLM — the xAI flagship route over Grok 4.3. 500K context window, text+image input and text output, with function calling, structured outputs, and reasoning. API pricing $2.00 input / $0.50 cached input / $6.00 output per 1M tokens. Released 2026-07-08; available in Palantir AIP from 2026-07-14. Source: <a href="https://docs.x.ai/developers/models/grok-4.5" rel="nofollow">🔗</a>
+> **Grok-4.5** (xAI, 2026-07-08): New frontier multimodal LLM, the xAI flagship route over Grok 4.3. 500K context window, text+image input and text output, with function calling, structured outputs, and reasoning. API pricing $2.00 input / $0.50 cached input / $6.00 output per 1M tokens. Released 2026-07-08; available in Palantir AIP from 2026-07-14. Source: <a href="https://docs.x.ai/developers/models/grok-4.5" rel="nofollow">🔗</a>
 >
 > ⚠️ **GPT-5.5 Instant pricing correction**: The API pricing for GPT-5.5 Instant is $0.20/$1.00 per 1M tokens (input/output), not $5.00/$30.00 which is the standard GPT-5.5 rate. GPT-5.5 Instant replaced GPT-5.3 Instant as the free-tier ChatGPT default on May 5, 2026.
 
 ### Model Specifications 📋
 
-Detailed technical specifications, pricing, and capabilities for frontier models and notable API models. Data as of 2026-09-02 22:30 UTC.
+Detailed technical specifications, pricing, and capabilities for frontier models and notable API models. Data as of 2026-09-13 16:30 UTC.
 
 #### Output Token Limits
 
@@ -217,15 +245,14 @@ Maximum output tokens per single API request.
 | **Gemini 3 Pro** | 64K | 2M | — |
 | **Gemini 3 Flash** | 64K | 1M | — |
 | **Gemini 3.1 Flash-Lite** | 32K | 1M | — |
-| **DeepSeek-V4-Flash** | 384K | 1M | API model ID `deepseek-v4-flash` |
-| **DeepSeek-V4-Pro** | 384K | 1M | API model ID `deepseek-v4-pro`; open weights (V4-Pro-0813, MIT) released 2026-08-13 ⭐; peak/off-peak API pricing |
-| **DeepSeek-V4-Flash-Vision-Exp** ⭐ | 384K | 1M | Experimental multimodal (text+image); released 2026-08-21 00:00 UTC ⭐; billed at V4-Flash rates |
+| **DeepSeek-V4.1-Flash** ⭐ | 384K | 1M | API model ID `deepseek-flash`; 552B MoE, Causal Encoder-Decoder architecture (8B active input / 16B active output); superseded V4-Flash and V4-Flash-Vision-Exp (both now temporarily routed to V4.1-Flash); released 2026-09-10 00:00 UTC ⭐ |
+| **DeepSeek-V4-Pro** | 384K | 1M | API model ID `deepseek-v4-pro`; open weights (V4-Pro-0813, MIT) released 2026-08-13; peak/off-peak API pricing; from 2026-09-14 requests route to V4.1-Flash at V4.1-Flash rates until V4.1-Pro ships |
 | **DeepSeek-V3.2** | 8K / 64K (reasoner) | 128K | Reasoner mode unlocks 64K output |
 | **Qwen3.5-Max** | 65K | 1M | — |
 | **Qwen3.7-Max** | 65K | 1M | Extended thinking by default; proprietary, API-only |
 | **GLM-5** | 128K | 200K | — |
 | **GLM-5.1** | 131K | 200K | — |
-| **MiniMax M3** | 512K | 1M (guaranteed 512K min) | Native multimodal (text/image/video); open weights pending ~2026-06-11 |
+| **MiniMax M3** | 512K | 1M (guaranteed 512K min) | Native multimodal (text/image/video); open weights on Hugging Face (MiniMax Community license) |
 | **MiniMax M2.7** | 262K | 205K | Self-evolution capabilities; Agent Teams native; SWE-Pro 56.22% |
 | **MiniMax-M2.5** | 131K | 1M | — |
 | **Kimi K2.6** | 262K | 262K | Max output = 262,144 tokens (MIT open-weight) |
@@ -259,6 +286,11 @@ Maximum output tokens per single API request.
 | **GPT-5.6 Sol** | 128K | 1.05M | GA; knowledge cutoff 2026-02-16; promo pricing $4.00 / $20.00 at least through 2026-11-21; released 2026-07-09 |
 | **GPT-5.6 Terra** ⭐ | 128K | 1.05M | GA; knowledge cutoff 2026-02-16; price cut 2026-07-30 ⭐ to $2.00 / $12.00; released 2026-07-09 |
 | **GPT-5.6 Luna** ⭐ | 128K | 1.05M | GA; knowledge cutoff 2026-02-16; price cut 2026-07-30 ⭐ to $0.20 / $1.20; released 2026-07-09 |
+| **GPT-6 Astra** ⭐ | 128K | 1.05M | Successor to GPT-5.6 Sol; knowledge cutoff 2026-04-30; $10.00 / $50.00; requests over 272K input tokens billed at 2x input/cache, 1.5x output; released 2026-09-03 00:00 UTC ⭐ |
+| **GLM-5.3** ⭐ | 128K | 1M | Open weights released 2026-08-28 (custom GLM-5.3 license); `reasoning_effort` low/high/max |
+| **GLM-5.3-Flash** ⭐ | 128K | 1M | 320B/18B natively multimodal MoE; MIT weights; $0.15 / $0.50; released 2026-08-26 ⭐ |
+| **Sakana Fugu Ultra v2.0** ⭐ | — (not published) | 1M | Routes across a pool of models; 2x input / 1.5x output pricing above 272K; released 2026-09-11 ⭐ |
+| **Meta Muse Spark 1.3** ⭐ | — | 1M | Agentic coding update to 1.2; ~20% fewer tool calls, ~25% fewer tokens; same $1.25 / $4.25; released 2026-09-02 00:00 UTC ⭐ |
 | **Gemini 3.1 Flash Image** | — | 131K | Image + text + audio understanding; generation; $0.50/1M text+image input tokens; output images priced by resolution ($0.045/512px, $0.067/1Kpx, $0.101/2Kpx); GA June 2026 |
 
 #### Cached & Batch Pricing
@@ -287,7 +319,7 @@ Discounted pricing tiers for high-volume usage. All prices in USD per million to
 | **Gemini 3.5 Flash-Lite** | $0.30 | — | 50% off | $0.30 / $2.50; most cost-efficient GA Gemini model; released 2026-07-21 00:00 UTC |
 | **Gemini 3 Flash** | $0.50 | $0.05 + $1.00/hr storage | 50% off | — |
 | **Gemini 3.1 Flash-Lite** | $0.25 | $0.025 + $0.25/hr storage | 50% off | Cached input $0.025/1M (Vertex standard tier, ≤200K ctx) |
-| **DeepSeek-V4-Flash** | $0.22 off-peak / $0.44 peak | $0.007–$0.014 (hit) | — | Peak/off-peak pricing (off-peak = 50% of peak; peak 01:00–04:00 & 06:00–10:00 UTC Mon–Fri); output $0.66–$1.32 |
+| **DeepSeek-V4.1-Flash** ⭐ | $0.15 off-peak / $0.30 peak | $0.003–$0.006 (hit) | — | Peak/off-peak pricing (off-peak = 50% of peak; peak 01:00–04:00 & 06:00–10:00 UTC Mon–Fri); output $0.60–$1.20; supersedes V4-Flash; released 2026-09-10 00:00 UTC ⭐ |
 | **DeepSeek-V4-Pro** | $0.66 off-peak / $1.32 peak | $0.022–$0.044 (hit) | — | Peak/off-peak pricing (off-peak = 50% of peak); output $1.98–$3.96 |
 | **DeepSeek-V4-Flash-Vision-Exp** ⭐ | $0.22 off-peak / $0.44 peak | $0.007–$0.014 (hit) | — | Images billed at up to 384 tokens each at V4-Flash rates; Files API free; released 2026-08-21 00:00 UTC ⭐ |
 | **DeepSeek-V3.2** | $0.28 | $0.028 | — | No longer listed on the DeepSeek API pricing page as of 2026-08 |
@@ -327,6 +359,8 @@ Discounted pricing tiers for high-volume usage. All prices in USD per million to
 | **GPT-5.6 Terra** ⭐ | $2.00 | $0.20 (hit) / $2.50 (cache write) | 50% off | Price cut 2026-07-30 ⭐ to $2.00 / $12.00; cache write 1.25x input; cached read 90% discount |
 | **GPT-5.6 Luna** ⭐ | $0.20 | $0.02 (hit) / $0.25 (cache write) | 50% off | Price cut 2026-07-30 ⭐ to $0.20 / $1.20; cache write 1.25x input; cached read 90% discount |
 | **GPT-5.6 Cyber** ⭐ | $12.50 | $1.25 (hit) / $15.625 (cache write) | — | $12.50 / $75.00; restricted access via Daybreak Red partner program; released 2026-08-10 00:00 UTC ⭐ |
+| **GPT-6 Astra** ⭐ | $10.00 | $1.00 (hit) / $12.50 (cache write) | 50% off | 1.05M context; requests over 272K input tokens billed at 2x input/cache, 1.5x output; released 2026-09-03 00:00 UTC ⭐ |
+| **Meta Muse Spark 1.3** ⭐ | $1.25 | $0.15 (hit) | — | Meta Model API standard tier $1.25 / $4.25, same as 1.2; released 2026-09-02 00:00 UTC ⭐ |
 
 #### Speed & Latency
 
@@ -351,11 +385,11 @@ Output throughput and time-to-first-token from <a href="https://artificialanalys
 
 #### Training Data Cutoffs
 
-Knowledge cutoff dates — the point after which a model has no training data.
+Knowledge cutoff dates: the point after which a model has no training data.
 
 | Model | Training Cutoff | Notes |
 |-------|----------------|-------|
-| **Claude Opus 5** | May 2026 | Most recent cutoff among frontier models; released 2026-07-24 |
+| **Claude Opus 5** | May 2026 | Released 2026-07-24 |
 | **Claude Fable 5.1** ⭐ | June 2026 | Released 2026-09-01 00:00 UTC ⭐; Anthropic watermarks post-2026-08-02 text outputs |
 | **Claude Mythos 5.1** ⭐ | June 2026 | Released 2026-09-01 00:00 UTC ⭐; same model as Fable 5.1 |
 | **Claude Sonnet 4.6** | Jan 2026 | Reliable knowledge: Aug 2025 |
@@ -365,6 +399,7 @@ Knowledge cutoff dates — the point after which a model has no training data.
 | **GPT-5.4 / mini / nano** | Aug 31, 2025 | — |
 | **GPT-5.3-Codex** | Aug 31, 2025 | — |
 | **GPT-5.6 (Sol / Terra / Luna)** | Feb 16, 2026 | Official OpenAI models page |
+| **GPT-6 Astra** ⭐ | Apr 30, 2026 | Most recent OpenAI cutoff; released 2026-09-03 00:00 UTC ⭐ |
 | **Grok 4 Fast** | Jul 2025 | — |
 | **Grok 4.20 / 4.3** | Jul 2025 | Approximate; not publicly disclosed |
 | **Grok-4.5** | ~Nov 2024 | Same cutoff family as Grok 4; approximate; not separately disclosed |
@@ -415,18 +450,19 @@ All frontier models support structured JSON output and function/tool calling exc
 | **Structured Output (JSON mode)** | All models listed in Frontier table | Gemini 3 Deep Think (no API) |
 | **Function Calling / Tool Use** | All models listed in Frontier table | Gemini 3 Deep Think (no API) |
 
-> **Gemini 3 Deep Think** is available only via Gemini's in-app Think mode — no API access for structured output or function calling.
+> **Gemini 3 Deep Think** is available only via Gemini's in-app Think mode, so there's no API access for structured output or function calling.
 
 #### Regional Availability
 
 | Provider | API Availability | Cloud Partners | Notes |
 |----------|-----------------|----------------|-------|
 | **Anthropic** | Global | AWS Bedrock, GCP Vertex AI, Microsoft Foundry | US-only inference at 1.1x via `inference_geo`; Microsoft Foundry bills via Azure Marketplace (CCUs) |
-| **OpenAI** | Global | Azure OpenAI | Data residency endpoints +10% (post-3/5/26); GPT-5.6 Cyber restricted to Daybreak Red partners (released 2026-08-10 00:00 UTC ⭐) |
+| **OpenAI** | Global | Azure OpenAI, AWS | Data residency endpoints +10% (post-3/5/26); GPT-5.6 Cyber restricted to Daybreak Red partners (released 2026-08-10 00:00 UTC ⭐); GPT-6 Astra staged rollout to ChatGPT Pro/Business/Enterprise and API first, Plus following, plus AWS (released 2026-09-03 00:00 UTC ⭐) |
+| **Sakana AI** ⭐ | Global except EU/EEA | — | Fugu Ultra v2.0 / Max v1.0 are not sold in the EU or EEA at launch (released 2026-09-11 ⭐) |
 | **Google** | Global | Google AI Studio, Vertex AI | Gemini 3.8 Flash Cyber restricted to the Fairwind Program (launched 2026-09-02) for trusted defenders; Gemini 3.8 Flash GA 2026-09-02 at $0.75/$3.75 intro through 2026-12-31 |
 | **DeepSeek** | Global | Azure (R1 only, select regions) | China-based servers |
 | **Alibaba (Qwen)** | Global | Alibaba Cloud Model Studio | China-based; globally accessible |
-| **Zhipu AI (GLM)** | Global | Z.AI API | MIT license enables self-hosting anywhere |
+| **Zhipu AI (GLM)** | Global | Z.AI API, Vercel AI Gateway, DigitalOcean, OpenRouter | GLM-5.2 MIT weights enable self-hosting; GLM-5.3 weights (custom license) published 2026-08-28; GLM-5.3-Flash MIT weights 2026-08-26 |
 | **MiniMax** | Global | MiniMax API | — |
 | **Moonshot AI (Kimi)** | Global | platform.kimi.ai, Hugging Face | K2.x MIT open-weight; Kimi K3 weights released 2026-07-27 00:00 UTC ⭐ under the Kimi K3 License |
 | **xAI / SpaceXAI (Grok 4.3 / 4.5 / 4.6)** | US-focused | Oracle OCI (East/Midwest/West), Amazon Bedrock, OpenRouter, Vercel, Cloudflare | Grok 4.6 flagship released 2026-08-12 00:00 UTC ⭐ at $2.00 / $6.00 (<200K ctx, 2x above); Grok 4.3 remains $1.25 / $2.50; official site and docs now use the SpaceXAI brand |
@@ -444,7 +480,9 @@ Self-hostable models with permissive licenses or open weights for privacy, cost 
 
 | Model | Company | Params | Context | License |
 |-------|---------|--------|---------|---------|
-| **DeepSeek-V4-Flash** | DeepSeek | 304B (MoE) | 1M | MIT |
+| **DeepSeek-V4.1-Flash** ⭐ | DeepSeek | 552B (MoE, 8B/16B active) | 1M | MIT |
+| **GLM-5.3-Flash** ⭐ | Zhipu AI (Z.ai) | 320B / 18B active (MoE) | 1M | MIT |
+| **GLM-5.3** ⭐ | Zhipu AI (Z.ai) | 753B / 40B active (MoE) | 1M | GLM-5.3 License (custom) |
 | **Qwen3.5-Max** | Alibaba | 397B / 17B active (MoE) | 262K | Apache 2.0 |
 | **Qwen3-Max-Thinking** | Alibaba | 1T+ | 128K | Apache 2.0 |
 | **Qwen3.6-27B** | Alibaba | 27B dense | 262K | Apache 2.0 |
@@ -537,7 +575,7 @@ Specialized AI models optimized for software development tasks.
 | #17 | **MiniMax-M2.5** | MiniMax | 80.2% |
 | #18 | **GPT-5.2** | OpenAI | 80.0% |
 | #19 | **Claude Sonnet 4.6** | Anthropic | 79.6% |
-| #20 | **DeepSeek-V4-Flash (Max)** | DeepSeek | 79.0% |
+| #20 | **DeepSeek-V4-Flash (Max)** *(retired)* | DeepSeek | 79.0% (score predates 2026-09-10 retirement; superseded by V4.1-Flash, not yet independently benchmarked) |
 | #21 | **Qwen3.6 Plus** | Alibaba | 78.8% |
 | #22 | **Kimi K2.7 Code** | Moonshot AI | 78.2% |
 | #23 | **Gemini 3 Flash** | Google | 78.0% |
@@ -554,18 +592,19 @@ Specialized AI models optimized for software development tasks.
 | **Claude Fable 5.1** ⭐ | Anthropic | $10.00 / $50.00 per 1M (cache reads $0.25) | Mythos-class coding update; 95.0%+ SWE-bench; 52.6% Terminal-Bench-Science; 55.8% Terminal-Bench 4.0; cache reads 75% cheaper; released 2026-09-01 00:00 UTC ⭐ |
 | **Claude Mythos 5.1** ⭐ ⚠️ | Anthropic | $10.00 / $50.00 per 1M (cache reads $0.25) | Restricted to Glasswing/CVP/LSVP partners; 60.9% Terminal-Bench 4.0; same model as Fable 5.1; released 2026-09-01 00:00 UTC ⭐ |
 | **Mercury 2.5 Preview** ⭐ | Inception Labs | $0.04 / $0.15 per 1M | Fastest reasoning diffusion LLM; ~1,107 tok/s; 260K context; OpenAI-compatible; released 2026-08-31 00:00 UTC ⭐ |
+| **GPT-6 Astra** ⭐ | OpenAI | $10.00 / $50.00 per 1M | Successor to GPT-5.6 Sol; 1.05M context; 96.0% GPQA Diamond; 97.6% FrontierMath Tier 4 v2; 74.1% DeepSWE v1.1; released 2026-09-03 00:00 UTC ⭐ |
 | **Tencent Hy4 preview** ⭐ | Tencent Hunyuan | Open weights (Apache 2.0); API on Tencent Cloud | 770B/49B MoE; 1M context; outperformed GLM 5.3 and Kimi K3 in Tencent's internal engineering eval; released 2026-08-28 00:00 UTC ⭐ |
 | **Claude Opus 5** | Anthropic | $5.00 / $25.00 per 1M | Complex agentic coding and enterprise work; 96.0% SWE-bench Verified; 1M context; released 2026-07-24 00:00 UTC |
 | **Claude Opus 4.8** | Anthropic | $5.00 / $25.00 per 1M | Agentic coding, complex tasks, best available Opus |
-| **Claude Sonnet 5** ⭐ | Anthropic | $2.00 / $10.00 per 1M intro through 2026-08-31 00:00 UTC | Agentic coding at Sonnet latency and price; 92.4% SWE-bench Verified; 63.2% SWE-bench Pro |
+| **Claude Sonnet 5** | Anthropic | $2.00 / $10.00 per 1M (made permanent; planned 2026-09-01 increase to $3.00/$15.00 cancelled) | Agentic coding at Sonnet latency and price; 92.4% SWE-bench Verified; 63.2% SWE-bench Pro |
 | **Kimi K2.7 Code** | Moonshot AI | $0.95 / $4.00 per 1M | Open-weight coding agent; 30% fewer thinking tokens vs K2.6; now available in GitHub Copilot model picker (July 1, 2026) |
 | **Claude Opus 4.6** | Anthropic | $5.00 / $25.00 per 1M | Agentic coding, complex tasks |
 | **GPT-5.5 Pro** | OpenAI | $30.00 / $180.00 per 1M | Highest benchmark coding |
 | **GPT-5.3-Codex** | OpenAI | $1.75 / $14.00 per 1M | Agentic coding, 7+ hour autonomy |
 | **Claude Haiku 4.5** | Anthropic | $1.00 / $5.00 per 1M | Low-latency coding, sub-agents, computer use |
 | **GLM-5-Code** | Zhipu AI | $1.20 / $5.00 per 1M | Code generation, refactoring |
-| **GLM-5.3** ⭐ | Zhipu AI | $1.40 / $4.40 per 1M | Agentic coding + vulnerability research; post-trained from GLM-5.2 (vendor-claimed 50% coding gain); 1M context; open weights pending; released 2026-08-14 00:00 UTC ⭐ |
-| **MiniMax M3** | MiniMax | $0.30 / $1.20 per 1M | Frontier coding + 1M context + native multimodal; open weights pending |
+| **GLM-5.3** ⭐ | Zhipu AI | $1.40 / $4.40 per 1M | Agentic coding + vulnerability research; post-trained from GLM-5.2 (vendor-claimed 50% coding gain); 1M context; open weights released 2026-08-28 (custom GLM-5.3 license); released 2026-08-14 00:00 UTC ⭐ |
+| **MiniMax M3** | MiniMax | $0.30 / $1.20 per 1M | Frontier coding + 1M context + native multimodal; open weights on Hugging Face (MiniMax Community license) |
 | **MiniMax M2** | MiniMax | $0.30 / $1.20 per 1M | Open-weight MoE (230B/10B active); 1M context; 10x cheaper than Sonnet; released 2026-07-02 |
 | **MiniMax M2.1** | MiniMax | $0.30 / $1.20 per 1M | Open-weight MoE (229B/10B active); 1M context; Apache 2.0; multilingual coding; released 2026-07-02 |
 | **MiniMax M2.7** | MiniMax | $0.30 / $1.20 per 1M | Self-evolution; Agent Teams native; SWE-Pro 56.22%; 205K context; released 2026-03-18 |
@@ -577,7 +616,7 @@ Specialized AI models optimized for software development tasks.
 | **Qwen3.7-Max** | Alibaba | $2.50 / $7.50 per 1M | Agentic coding, long-horizon autonomy, reasoning |
 | **Grok 4.3** | xAI | $1.25 / $2.50 per 1M | Flagship reasoning, lowest hallucination |
 | **MAI-Code-1-Flash** | Microsoft | $0.75 / $4.50 per 1M | GitHub Copilot integration, fast everyday coding |
-| **Meta Muse Spark 1.2** ⭐ | Meta | $1.25 / $4.25 per 1M (Meta Model API) | Coding-focused Muse Spark release; ships inside Muse Code terminal agent; expanded global API access; released 2026-08-05 00:00 UTC ⭐ |
+| **Meta Muse Spark 1.3** ⭐ | Meta | $1.25 / $4.25 per 1M (Meta Model API) | Agentic coding update to 1.2; ~20% fewer tool calls and ~25% fewer tokens per task; ships inside Muse Code terminal agent; released 2026-09-02 00:00 UTC ⭐ |
 
 #### Open-Source Coding Models
 
@@ -608,23 +647,24 @@ Models optimized for step-by-step reasoning, mathematical problem-solving, and c
 
 | Rank | Model | AIME 2025 | ARC-AGI-2 | Notes |
 |------|-------|-----------|-----------|-------|
-| 🥇 #1 | **MAI-Thinking-1** | 97% | — | Microsoft's first in-house reasoning model; private preview |
-| #2 | **Kimi K2.5 (Reasoning)** | 96.1% | — | Moonshot AI reasoning variant |
-| #2 | **Kimi K2.5** | 96.1% | — | Open-weight reasoning |
-| #4 | **GLM-4.7** | 95.7% | — | Zhipu AI open-weight |
-| #5 | **MiMo-V2-Flash** | 94.1% | — | Xiaomi open-weight |
-| #6 | **Claude Sonnet 4.5** | 87% | — | — |
-| #7 | **Exaone 4.0 32B** | 85.3% | — | LG AI Research |
-| #8 | **Nemotron 3 Nano Omni 30B** | 82.1% | — | NVIDIA |
-| #9 | **LFM2.5-8B-A1B** | 42.5% | — | LiquidAI |
-| #10 | **MiniCPM5-1B** | 40.4% | — | OpenBMB |
-| #12 | **Step-3.5-Flash** | 97.3% | — | Best efficiency ratio |
-| #12 | **GLM-5.2** | 99.2% (AIME 2026) | — | Zhipu AI open-weight; leads AIME 2026 leaderboard |
-| #13 | **Kimi K2.6** | 96.4% | — | Strong multimodal reasoning |
-| #14 | **GLM-4.7** | 95.7% | — | Zhipu AI strong performer |
-| #15 | **Claude Sonnet 4.6** | ~95%–95.6% | 58.3% | Near-Opus performance |
-| #16 | **GLM-5** | 92.7% | — | Thinking mode |
-| #17 | **o4-mini** | 92.7% | — | Efficient OpenAI reasoning |
+| 🥇 #1 | **Step-3.5-Flash** | 97.3% | — | StepFun; best efficiency ratio |
+| 🥈 #2 | **MAI-Thinking-1** | 97% | — | Microsoft's first in-house reasoning model; private preview |
+| 🥉 #3 | **Kimi K2.6** | 96.4% | — | Strong multimodal reasoning |
+| #4 | **Kimi K2.5 (Reasoning)** | 96.1% | — | Moonshot AI reasoning variant |
+| #4 | **Kimi K2.5** | 96.1% | — | Open-weight reasoning |
+| #6 | **GLM-4.7** | 95.7% | — | Zhipu AI open-weight |
+| #7 | **Claude Sonnet 4.6** | ~95%–95.6% | 58.3% | Near-Opus performance |
+| #8 | **MiMo-V2-Flash** | 94.1% | — | Xiaomi open-weight |
+| #9 | **GLM-5** | 92.7% | — | Thinking mode |
+| #9 | **o4-mini** | 92.7% | — | Efficient OpenAI reasoning |
+| #11 | **Claude Sonnet 4.5** | 87% | — | — |
+| #12 | **Exaone 4.0 32B** | 85.3% | — | LG AI Research |
+| #13 | **Nemotron 3 Nano Omni 30B** | 82.1% | — | NVIDIA |
+| #14 | **LFM2.5-8B-A1B** | 42.5% | — | LiquidAI |
+| #15 | **MiniCPM5-1B** | 40.4% | — | OpenBMB |
+| — | **GLM-5.2** | 99.2% (AIME 2026) | — | Zhipu AI open-weight; leads the separate AIME 2026 leaderboard, so it isn't ranked against the AIME 2025 rows above |
+
+Frontier models released after mid-2026 (GPT-6 Astra, Claude Opus 5, Claude Fable 5.1, Gemini 3.1 Pro) haven't published AIME 2025 numbers in their official model cards, so they're left off this table rather than guessed.
 
 #### Reasoning Model Details
 
@@ -633,6 +673,7 @@ Models optimized for step-by-step reasoning, mathematical problem-solving, and c
 | **Gemini 3 Deep Think** | Reasoning | 1M+ | Ultra subscription |
 | **Qwen3-Max-Thinking** | Reasoning/Coding | 128K | $1.20 / $6.00 |
 | **o3 / o1-Pro** | Reasoning | 128K | $2-150 / $8-600 |
+| **GPT-6 Astra** ⭐ | Reasoning | 1.05M | $10.00 / $50.00 |
 | **GPT-5.5 Pro** | Reasoning | 1.05M | $30.00 / $180.00 |
 | **Gemini 3 Pro** | General/Multimodal | 1M+ | $2.00 / $12.00 |
 | **DeepSeek-R1** | Reasoning | 128K | $0.50 / $2.15 |
@@ -646,10 +687,10 @@ Models optimized for step-by-step reasoning, mathematical problem-solving, and c
 
 #### Use Cases
 
-- **Mathematical Problem Solving**: Qwen3-Max-Thinking, GPT-5.5 Pro, Gemini 3 Pro
-- **Scientific Analysis**: Claude Opus 5, Claude Sonnet 5, Claude Opus 4.6, GPT-5.5, Gemini 3 Pro
-- **Strategic Planning**: o3/o1-Pro, Claude Sonnet 4.5, DeepSeek-R1
-- **Code Debugging**: Claude Sonnet 5, Claude Sonnet 4.5, GPT-5.3-Codex, DeepSeek-V3.2
+- **Mathematical Problem Solving**: GPT-6 Astra (97.6% FrontierMath Tier 4), GPT-5.5 Pro, Qwen3-Max-Thinking, Gemini 3.1 Pro
+- **Scientific Analysis**: GPT-6 Astra (96.0% GPQA Diamond), Claude Opus 5, Claude Fable 5.1, Claude Sonnet 5, Gemini 3.1 Pro
+- **Strategic Planning**: Claude Opus 5, GPT-5.5 Pro, Claude Sonnet 4.5, DeepSeek-R1
+- **Code Debugging**: Claude Opus 5 (96.0% SWE-bench Verified), Claude Sonnet 5, GPT-5.3-Codex, DeepSeek-V4.1-Flash
 
 ### Multimodal Models 🎨
 
@@ -666,9 +707,9 @@ Models capable of processing and generating multiple types of content: text, ima
 | **Llama 4 Maverick** | Meta | 128K | Open multimodal |
 | **MiniMax M3** | MiniMax | 1M | First open-weight model: frontier coding + 1M context + native image & video understanding |
 | **Kimi K3** | Moonshot AI | 1M | Open-weight frontier model: 2.8T MoE, native vision, $3.00/$15.00 API pricing; released 2026-07-16 |
-| **DeepSeek-V4-Flash-Vision-Exp** ⭐ | DeepSeek | 1M | Experimental vision variant of V4-Flash: image input at no price premium (images up to 384 tokens each), 284B MoE (13B active), document/chart understanding and multimodal agent workflows; released 2026-08-21 ⭐ |
+| **DeepSeek-V4.1-Flash** ⭐ | DeepSeek | 1M | Native multimodal (image input at no price premium): 552B MoE Causal Encoder-Decoder architecture (8B/16B active), document/chart understanding and multimodal agent workflows; supersedes the experimental V4-Flash-Vision-Exp; released 2026-09-10 00:00 UTC ⭐ |
 | **Muse Voice Transcribe** ⭐ | Meta Superintelligence Labs | — | Real-time audio perception (ASR + 20+ speaker diarization + endpointing); 25 verified languages at launch (70+ trained); 3.1% WER on Artificial Analysis streaming STT (rank #1, 2026-09-01); $0.18/audio hour; API + Fn-key dictation in Meta AI Mac; released 2026-09-01 00:00 UTC ⭐ |
-| **Meta Muse Spark 1.2** ⭐ | Meta | 1M | Closed-weights frontier multimodal reasoning model; agentic tool and computer use; API-only ($1.25/$4.25); Spark 1.2 + global Meta Model API expansion released 2026-08-05 ⭐ |
+| **Meta Muse Spark 1.3** ⭐ | Meta | 1M | Closed-weights frontier multimodal reasoning model; agentic tool and computer use; API-only ($1.25/$4.25); agentic coding update to 1.2 with ~20% fewer tool calls; released 2026-09-02 00:00 UTC ⭐ |
 | **Meta Muse Glimmer 30B** ⭐ | Meta | 128K | Open-weights (Apache 2.0) dense 30B multimodal agent model; interleaved text+image input via 1.8B perception encoder; runs on one consumer GPU; released 2026-08-10 ⭐ |
 | **Gemini Omni Flash** | Google | — | Native multimodal (text+image+audio+video input, video generation), any-to-any creation |
 | **Nemotron 3 Nano Omni** | NVIDIA | 30B (3B active) | Vision, audio, language unified, 9x throughput |
@@ -677,9 +718,10 @@ Models capable of processing and generating multiple types of content: text, ima
 
 | Model | MMMU / MMMU-Pro | MathVista | DocVQA |
 |-------|----------------|-----------|--------|
-| **Gemini 3.1 Pro** | 95% (MMMU-Pro) | — | — |
-| **GPT-5.4** | 94% (MMMU-Pro) | — | — |
-| **Gemini 3 Pro** | 81% (MMMU-Pro) | — | — |
+| **GPT-6 Astra** ⭐ | 87% (MMMU-Pro, max effort; #1 on Artificial Analysis 2026-09-09) | — | — |
+| **GPT-5.4** | 81.2% (MMMU-Pro, no tools, xhigh; OpenAI) | — | — |
+| **Gemini 3 Pro** | 81.0% (MMMU-Pro; DeepMind model card) | — | — |
+| **Gemini 3.1 Pro** | 80.5% (MMMU-Pro; DeepMind model card, avg of Standard + Vision) | — | — |
 | **Gemini 3 Flash** | 80% (MMMU-Pro) | — | — |
 | **Claude Sonnet 4.5** | 77.8% (MMMU) | — | — |
 | **Llama 4 Maverick** | 73.4% (MMMU) | — | — |
@@ -694,18 +736,19 @@ Models capable of processing and generating multiple types of content: text, ima
 
 #### Image Generation
 
-| Model | Developer | License | Best For |
-|-------|-----------|---------|----------|
+| Model | Developer | License | Best For | Link |
+|-------|-----------|---------|----------|------|
 | **Gemini 3.1 Flash-Lite Image** | Google | Proprietary | Gemini image model card updated 2026-06-30 00:00 UTC; image + text + audio understanding and generation; output images priced by resolution | <a href="https://deepmind.google/models/model-cards/gemini-3-1-flash-lite-image/" rel="nofollow">🔗</a> |
 | **Nano Banana 2 Lite** | Google | Proprietary | Fastest Gemini Image model; 4s generation; GA 2026-06-30; $0.034 per 1K images; rolling out to Gemini app, Search, NotebookLM, Photos, Stitch, Flow, Ads | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/" rel="nofollow">🔗</a> |
 | **GPT Image 2** | OpenAI | Proprietary | ChatGPT Images 2.0; improved text rendering, multilingual support, advanced visual reasoning; released 2026-04-21; API pricing varies by quality/resolution | <a href="https://openai.com/index/introducing-chatgpt-images-2-0/" rel="nofollow">🔗</a> |
+| **GPT Image 2.5 (Flare / Sunburst)** ⭐ | OpenAI | Proprietary | ChatGPT Images 2.5; API model IDs `gpt-image-2.5-flare` and `gpt-image-2.5-sunburst`; improved photorealism, natural light and richer textures over GPT Image 2; output-token-based pricing (see OpenAI pricing page); released 2026-09-08 00:00 UTC ⭐ | <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a> |
 | **Grok Imagine Image 2.0** ⭐ | xAI | Proprietary | GA 2026-08-07 ⭐ as Quality Mode on grok.com/imagine and via API ($0.04/image); #2 Arena text-to-image and image editing; magic-wand region edits, segmentation, background removal, up to 5 reference images | <a href="https://x.ai/news/grok-imagine-image-2" rel="nofollow">🔗</a> |
 | **MAI-Image-2.6** ⭐ | Microsoft | Proprietary | Released 2026-08-10 ⭐; #2 Arena text-to-image (+79 Elo over MAI-Image-2.5), improved text rendering, portraits, 3D; available in MAI Playground, Microsoft Foundry preview | <a href="https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai/" rel="nofollow">🔗</a> |
-| **Flux 2** | Black Forest Labs | Apache 2.0 (Dev); Proprietary (Pro) | Released Nov 2025; exceptional photorealism + natural language; Flux 2 Pro/Dev/Schnell variants |
-| **Flux.1** | Black Forest Labs | Apache 2.0 | High-fidelity art (original Flux family) |
-| **Stable Diffusion 3.5** | Stability AI | Community License | Fine-tuning; MMDiT architecture, 2.5B params |
-| **GLM-Image** | Zhipu AI (Z.ai) | API | Fast image generation |
-| **CogView-4** | Zhipu AI (Z.ai) | API | Creative image generation |
+| **Flux 2** | Black Forest Labs | Apache 2.0 (Dev); Proprietary (Pro) | Released Nov 2025; exceptional photorealism + natural language; Flux 2 Pro/Dev/Schnell variants | — |
+| **Flux.1** | Black Forest Labs | Apache 2.0 | High-fidelity art (original Flux family) | — |
+| **Stable Diffusion 3.5** | Stability AI | Community License | Fine-tuning; MMDiT architecture, 2.5B params | — |
+| **GLM-Image** | Zhipu AI (Z.ai) | API | Fast image generation | — |
+| **CogView-4** | Zhipu AI (Z.ai) | API | Creative image generation | — |
 | **Firefly AI Assistant** | Adobe | Public Beta (2026-04-27) | Creative agent, 60+ tools, Photoshop/Premiere integration | <a href="https://blog.adobe.com/en/publish/2026/04/27/firefly-ai-assistant-public-beta" rel="nofollow">🔗</a> |
 
 ### Hardware Requirements 🖥️
@@ -729,7 +772,7 @@ Comprehensive hardware specifications for self-hosting AI models.
 
 **Consumer/Entry Level (24-48 GB VRAM):**
 - Phi-4, GPT-OSS-20B, Yi-Coder, Qwen2.5-Coder, Qwen3.8-27B, Muse Glimmer 30B
-- **Recommended GPUs**: RTX 3090 (24GB), RTX 4090 (24GB), RTX 5090 (32GB)
+- **Recommended GPUs**: RTX 3090 (24GB), RTX 4090 (24GB), RTX 5090 (32GB) ⭐. Street prices have climbed well above the $1,999 MSRP (~$5,000+ as of September 2026) because of AI-driven demand, so check current retail pricing before budgeting a build
 
 **Professional (80-160 GB VRAM):**
 - Llama 4 Scout, GPT-OSS-120B, DeepSeek-Coder-V2, Nemotron 3.5 Lightning (single A100/H100 80GB)
@@ -752,7 +795,7 @@ Comprehensive hardware specifications for self-hosting AI models.
 
 ### Comprehensive Benchmark Reference 📈
 
-Detailed benchmark scores across all major evaluations. Scores are percentages (%) unless noted. Arena Elo scores are integers. `—` = not publicly reported. Data as of 2026-09-02 22:30 UTC.
+Detailed benchmark scores across all major evaluations. Scores are percentages (%) unless noted. Arena Elo scores are integers. `—` = not publicly reported. Data as of 2026-09-13 16:30 UTC.
 
 #### Full Benchmark Table
 
@@ -789,7 +832,7 @@ Detailed benchmark scores across all major evaluations. Scores are percentages (
 | **Gemini 3 Flash** | 90.4% | 72% | 1474 | 33.7% | 78.0% | 44% | — | — | — | 80% | 85% | — |
 | **Gemini 3 Deep Think** | ~97% | 81% | — | 48.4% | ~58% | 63% | 58% | — | 84.6% | — | — | — |
 | **DeepSeek-V3.2** | 87.1% | 85.0% | — | 25.1% | 67.8% | — | — | 89.3% | — | — | — | — |
-| **DeepSeek-V4-Flash (Max)** | 88.1% | — | — | — | 79.0% | 52.6% | — | — | — | — | — | — |
+| **DeepSeek-V4-Flash (Max)** ⚠️ | 88.1% | — | — | — | 79.0% | 52.6% | — | — | — | — | — | — |
 | **DeepSeek-R1** | 71.5% | 84.0% | — | 8.5% | 49.2% | — | 63.5% | 70.0% | — | — | — | — |
 | **Qwen3.5-Max** | 89.3% | — | — | — | 76.4% | — | — | 91.3% | — | 79% | — | — |
 | **Qwen3.7-Max** | 92.4% | — | — | 41.4% | 80.4% | — | — | — | — | — | — | — |
@@ -812,6 +855,11 @@ Detailed benchmark scores across all major evaluations. Scores are percentages (
 | **Grok-4.5** | — | — | — | — | — | — | — | — | — | — | — | — |
 | **Llama 4 Maverick** | 69.8% | 80.5% | — | — | — | — | 43.4% | — | — | — | — | — |
 | **Llama 4 Scout** | 57.2% | 74.3% | — | — | — | — | 32.8% | — | — | — | — | — |
+| **GPT-6 Astra** ⭐ | 96.0% | — | — | — | — (not published) | — | — | — | — | — | — | 97.6% |
+| **DeepSeek-V4.1-Flash** ⭐ | 90.9% | 74.1% | — | — | — | — | — | — | — | — | — | — |
+| **Meta Muse Spark 1.3** ⭐ | — | — | — | — | — | — | — | — | — | — | — | — |
+| **Sakana Fugu Ultra v2.0** ⭐ | — | — | — | — | — | — | — | — | — | — | — | — |
+| **Sakana Fugu Max v1.0** ⭐ | — | — | — | — | — | — | — | — | — | — | — | — |
 
 #### FrontierMath Scores
 
@@ -819,6 +867,7 @@ Detailed benchmark scores across all major evaluations. Scores are percentages (
 
 | Model | Tiers 1–3 | Tier 4 | Source |
 |-------|-----------|--------|--------|
+| **GPT-6 Astra** ⭐ | — | 97.6% (Tier 4 v2) | <a href="https://x.com/EpochAIResearch/status/2098103831502708864" rel="nofollow">Epoch AI</a> |
 | **GPT-5.6 Sol** | — | 83.0% (Tier 4 v2) | <a href="https://epoch.ai/benchmarks/frontiermath-tier-4-v2" rel="nofollow">Epoch AI</a> |
 | **GPT-5.4 Pro** | 50% | ~36–38% | <a href="https://epoch.ai/benchmarks/frontiermath-tier-4" rel="nofollow">Epoch AI</a> |
 | **GPT-5.2 Pro** | ~40.3% | 31% | <a href="https://epochai.substack.com/p/new-record-on-frontiermath-tier-4" rel="nofollow">Epoch AI</a> |
@@ -842,7 +891,7 @@ Detailed benchmark scores across all major evaluations. Scores are percentages (
 | **GPQA Diamond** | Graduate-level science questions (PhD difficulty) | Google Research |
 | **MMLU-Pro** | Extended multi-task language understanding (harder than MMLU) | TIGER-Lab |
 | **Arena Elo** | Crowdsourced human preference ranking | <a href="https://lmarena.ai/leaderboard" rel="nofollow">lmarena.ai</a> |
-| **HLE** | Humanity's Last Exam — expert-level questions | <a href="https://lastexam.ai" rel="nofollow">Scale AI</a> |
+| **HLE** | Humanity's Last Exam; expert-level questions | <a href="https://lastexam.ai" rel="nofollow">Scale AI</a> |
 | **SWE-bench Verified** | Real GitHub issue resolution (human-verified subset) | <a href="https://www.swebench.com" rel="nofollow">SWE-bench</a> |
 | **SWE-bench Pro** | More challenging subset of SWE-bench | <a href="https://www.swebench.com" rel="nofollow">SWE-bench</a> |
 | **LiveCodeBench** | Live competitive programming problems (not in training data) | <a href="https://livecodebench.github.io" rel="nofollow">LiveCodeBench</a> |
@@ -885,7 +934,7 @@ Integrated Development Environments with built-in AI capabilities.
 
 | Editor | Platform | Version | Release Date | Pricing | Key Features | GitHub |
 |--------|----------|---------|---------------|---------|--------------|--------|
-| **Zed** ⭐ | macOS, Windows, Linux | 1.16.1 | 2026-08-19 00:00 UTC ⭐ | Free (OSS) + Copilot $10/mo | Fast, collaboration, Zeta AI, Gemini 3.6 Flash support, agent thread history, edit prediction providers, Git panel grouped changes, Mermaid diagram zoom | <a href="https://github.com/zed-industries/zed" rel="nofollow">🔗</a> |
+| **Zed** ⭐ | macOS, Windows, Linux | 1.19.2 | 2026-09-09 00:00 UTC ⭐ | Free (OSS) + Copilot $10/mo | Fast, collaboration, Zeta AI, agent thread history, edit prediction providers; 1.19.2 adds call hierarchy, Git panel multi-select, auto language detection for untitled buffers, CSV/TSV table preview; 1.18 (2026-09-02) added inline debugger values for C/C++ and persistent File Finder history | <a href="https://github.com/zed-industries/zed" rel="nofollow">🔗</a> |
 | **Dyad** | Windows, macOS, Linux | - | - | Free (OSS) | Local generation, BYO keys | <a href="https://github.com/dyad-sh/dyad" rel="nofollow">🔗</a> |
 | **Memex** | macOS, Windows | - | - | Freemium (Free + $10/mo) | Agentic, browser↔desktop | <a href="https://github.com/memextech" rel="nofollow">🔗</a> |
 
@@ -893,21 +942,21 @@ Integrated Development Environments with built-in AI capabilities.
 
 | IDE | Platform | Version | Release Date | Pricing | Autonomous | MCP | GitHub |
 |----------|---------|---------|---------------|---------|------------|-----|--------|
-| **Cursor** ⭐ | Windows, macOS, Linux | 3.12 | 2026-08-19 00:00 UTC ⭐ | Free / Pro $20/mo / Pro+ $60/mo / Ultra $200/mo; event-driven cloud agents, /goal command, subagents in isolated VMs, Origin code hosting (early beta), iPad app | ✅ | ✅ | ❌ |
-| **Devin Desktop (formerly Windsurf)** | Windows, macOS, Linux | Quota plans | 2026-06-02 00:00 UTC | Free / Pro $20/mo / Max $200/mo / Teams from $40 flex seat or $80 full user per month; Cognition rebrand, windsurf.com redirects to devin.ai/desktop, Devin Local agent replaced Cascade | ✅ | ✅ | ❌ |
+| **Cursor** ⭐ | Windows, macOS, Linux | 3.13+ | 2026-09-10 00:00 UTC ⭐ | Free / Pro $20/mo / Pro+ $60/mo / Ultra $200/mo (unchanged post-acquisition); **Projects** (Sep 10): coordinator agent delegates to thousands of cloud subagents with months-long persistent context, keeps running while your device is offline; **Self-hosted machines** (Sep 2): tool execution stays in your own network, dynamic pool scheduling, Linux/Mac computer use, AWS Lambda and Vercel sandbox providers; event-driven cloud agents, /goal command, subagents in isolated VMs, Origin code hosting (early beta), iPad app; **Start from scratch without repo** (Aug 27); **Cloud Agents 3x faster with builds** (Aug 13); **Subscriptions for PR/Slack/scheduled tasks** (Aug 19); Anysphere became a wholly owned SpaceX subsidiary under SpaceXAI 2026-08-14 ⭐ ($60B all-stock deal) | ✅ | ✅ | ❌ |
+| **Devin Desktop (formerly Windsurf)** | Windows, macOS, Linux | 3.1 series | 2026-06-02 00:00 UTC (rebrand) | Free / Pro $20/mo / Max $200/mo / Teams from $40 flex seat or $80 full user per month; Cognition rebrand complete 2026-06-02, windsurf.com redirects to devin.ai/desktop; **3.1 series** (Aug 2026): smoother Agent/Editor experience, Devin Local improvements, Agent/Editor switch in titlebar, unified search icon; Agent Command Center (Spaces, Kanban, multi-agent mgmt) as default surface | ✅ | ✅ | ❌ |
 | **Trae** | macOS, Windows | - | - | Free | ❌ | ❌ | <a href="https://github.com/Trae-AI/TRAE" rel="nofollow">🔗</a> |
 | **PearAI** | Windows, macOS, Linux | - | - | Free (OSS) | ✅ | ❌ | <a href="https://github.com/trypear/pearai-app" rel="nofollow">🔗</a> |
 | **Void** | Windows, macOS, Linux | - | - | Free (OSS) | ✅ | ✅ | <a href="https://github.com/voideditor/void" rel="nofollow">🔗</a> |
 | **Kiro** ⭐ | Windows, macOS, Linux | 1.0.337 | 2026-08-18 00:00 UTC ⭐ | Free preview; ignored files excluded from search, refined filesystem and command permission rules, agent commands run in the configured Windows terminal profile, auto-updates re-enabled 2026-08-18 | ✅ | ✅ | <a href="https://kiro.dev/changelog/ide/" rel="nofollow">🔗</a> |
 | **VS Code Agents** | Windows, macOS, Linux | Insiders | 2026-04-21 | Free | ✅ | ✅ | <a href="https://code.visualstudio.com/updates/v1_115#_visual-studio-code-agents-preview" rel="nofollow">🔗</a> |
 
-> **Cursor vs. Windsurf Pricing (July 2026):** Cursor Pro is $20/month, Pro+ is $60/month, and Ultra is $200/month. Windsurf Pro is $20/month and Max is $200/month, with Teams offering $40 flex seats or $80 full users per month. Cursor's current differentiator is broader cloud-agent and customization surface, while Devin Desktop's (formerly Windsurf) post-March 2026 quota plans simplify spend predictability. For a full alternatives analysis, see [Cursor Alternatives & Better Value ↓](#cursor-alternatives--better-value-).
+> **Cursor vs. Devin Desktop Pricing (August 2026):** Cursor Pro is $20/month, Pro+ is $60/month, and Ultra is $200/month. Devin Desktop Pro is $20/month and Max is $200/month, with Teams offering $40 flex seats or $80 full users per month. Cursor's current differentiator is broader cloud-agent and customization surface, while Devin Desktop's (formerly Windsurf) post-March 2026 quota plans simplify spend predictability. For a full alternatives analysis, see [Cursor Alternatives & Better Value ↓](#cursor-alternatives--better-value-).
 
 #### Cursor Alternatives & Better Value 🎯
 
 Cursor Pro is $20/month, while several official pricing pages and product docs show lower-cost or BYOK alternatives with similar agent workflows, local-model support, or broader IDE coverage.
 
-##### Pricing Reality Check (July 2026)
+##### Pricing Reality Check (August 2026)
 
 | Tool | Free Tier | Pro / Paid | Premium / Max | Notes |
 |------|-----------|-----------|----------------|-------|
@@ -915,7 +964,7 @@ Cursor Pro is $20/month, while several official pricing pages and product docs s
 | **Claude Code** | Limited | $20/mo (Pro) | $100/mo (Max 5x) / $200/mo (Max 20x) | Significantly higher limits than Cursor Pro at same price |
 | **GitHub Copilot** | Limited AI Credits | $10/mo base + $5 included AI Credits (Pro) | $39/mo base + $31 included AI Credits (Pro+) / $39/user (Enterprise) | Usage-based billing since June 1, 2026; bundled credits are consumed by chat, agent mode, cloud agent, CLI, and apps |
 | **Cline (BYOK)** | Free (bring API key) | Free (pay API costs ~$5–15/mo) | Unlimited | 5M+ installs; zero subscription cost |
-| **Devin Desktop (formerly Windsurf)** | Light quota | $20/mo (Pro) / Teams from $40 flex seat or $80 full user | $200/mo (Max) | Rebranded by Cognition 2026-06-02; quota-based plans replaced older credit plans in March 2026 |
+| **Devin Desktop (formerly Windsurf)** | Light quota | $20/mo (Pro) / Teams from $40 flex seat or $80 full user | $200/mo (Max) | Rebranded by Cognition 2026-06-02; quota-based plans replaced older credit plans in March 2026; 3.1 series Aug 2026 |
 | **Continue.dev** | Free (OSS) | Free (BYOK) | Unlimited | No subscription; supports Ollama, LM Studio, all cloud APIs |
 | **Void** | Free (OSS) | Free (BYOK) | Unlimited | VS Code fork + MCP; privacy-first, no telemetry |
 | **Aider** | Free (BYOK) | Free (BYOK) | Unlimited | Git-native; used by serious OSS contributors |
@@ -939,22 +988,22 @@ This comparison uses official pricing pages, official changelogs, official exten
 
 ##### Why Specific Alternatives Beat Cursor
 
-**🥇 Cline (BYOK) — Best Overall Value**
-Free VS Code extension with zero subscription cost. You pay only for your API usage (~$5–15/month for typical developer workloads). Achieved **80.8% SWE-bench Verified** — identical to Claude Code. Supports 100+ providers including local Ollama/LM Studio models, meaning you can run it for **$0/month** with a local model like Qwen3-Coder or DeepSeek-Coder. Over **5 million installs** make it the most-adopted free agent tool. Full MCP support.
+**🥇 Cline (BYOK): best overall value**
+Free VS Code extension with no subscription. You pay only for the API tokens you burn, which lands around $5-15 a month for a typical developer. It supports 100+ providers, including local Ollama and LM Studio models, so you can run it for $0 a month with something like Qwen3-Coder or DeepSeek-Coder if your GPU can carry it. Over 5 million installs, full MCP support.
 
-**🥈 Claude Code — Best Paid Alternative**
-Anthropic's purpose-built autonomous coding CLI. At $20/mo (Pro), usage limits are substantially higher than Cursor Pro at the same price. **Max 5×** ($100/mo) offers more headroom than **Cursor Ultra** ($200/mo) at half the cost. Claude Code produces code described as ~30% less rework vs. Cursor. Won 67% of blind quality comparisons against Cursor. Integrates natively into VS Code and JetBrains via extension, plus terminal. Multi-session support, computer use (research preview), sub-agents.
+**🥈 Claude Code: best paid alternative**
+Anthropic's autonomous coding CLI. At $20/mo (Pro) the usage limits are a lot higher than Cursor Pro at the same price, and Max 5x ($100/mo) gives you more headroom than Cursor Ultra ($200/mo) for half the money. It plugs into VS Code and JetBrains through an extension and runs in the terminal on its own, with multi-session support, sub-agents and computer use (research preview). Since 2026-06-15 the Agent SDK, `claude -p` and GitHub Actions bill against separate metered credits, which is worth knowing before you script it.
 
-**🥉 GitHub Copilot — Best for Teams & IDE-Native Work**
-At **$10/month base with $5 in bundled AI Credits** (Pro), GitHub Copilot requires no fork, no new editor, and no learning curve. Works inside existing VS Code, JetBrains, Vim, Neovim, and more. Since June 1, 2026, billing switched to usage-based AI Credits; chat, agent mode, cloud agent, CLI, and apps all consume the same credit pool. Pro+ starts at $39/month base with larger included credits. Best for developers who want AI assistance without changing their workflow.
+**🥉 GitHub Copilot: best for teams and IDE-native work**
+At $10/month base with $5 in bundled AI Credits (Pro), Copilot needs no fork, no new editor and no learning curve. It works inside the VS Code, JetBrains, Vim and Neovim you already have. Since June 1, 2026 billing is usage-based, and chat, agent mode, cloud agent, CLI and apps all draw from the same credit pool. Pro+ starts at $39/month base with larger included credits. Pick it if you want help without changing how you work.
 
-**Continue.dev — Best Free Fully-Featured Option**
-100% open-source, works in VS Code and JetBrains. BYOK means no subscription cost ever. Supports Ollama, LM Studio, and all major cloud APIs. Chat, autocomplete, and agent mode. Active development community. No telemetry by default.
+**Continue.dev: best free fully-featured option**
+100% open source, works in VS Code and JetBrains, BYOK so there's never a subscription. Supports Ollama, LM Studio and all the major cloud APIs, with chat, autocomplete and an agent mode. No telemetry by default.
 
-**Void — Best Privacy-First Fork**
-Open-source VS Code fork with full MCP support, BYOK, and no telemetry. Feature-comparable to Cursor with zero subscription cost. Best for teams that need data sovereignty or work in air-gapped environments.
+**Void: best privacy-first fork**
+Open-source VS Code fork with full MCP support, BYOK and no telemetry. It's close to Cursor feature for feature at zero subscription cost, and it's the one to look at if you need data sovereignty or work air-gapped.
 
-> **🎯 Bottom Line for Sharif's Use Case:** If you use LM Studio and prefer local models, **Cline** or **Continue.dev** (both BYOK, both free) give you unlimited usage at zero subscription cost. For cloud-based work, **Claude Code Pro ($20)** remains the strongest autonomy-first alternative at the same entry price as **Cursor Pro ($20)**. **GitHub Copilot** is still the easiest low-friction option if you want to stay inside your current IDE and manage against a usage-credit budget.
+> **🎯 Bottom line for a local-first developer:** If you run models in LM Studio and prefer local, **Cline** or **Continue.dev** (both BYOK, both free) give you unlimited usage at no subscription cost. For cloud work, **Claude Code Pro ($20)** is still the strongest autonomy-first option at the same entry price as **Cursor Pro ($20)**. **GitHub Copilot** stays the easiest low-friction choice if you'd rather stay in your current IDE and budget against usage credits.
 
 #### Web-Based IDEs
 
@@ -968,8 +1017,8 @@ Open-source VS Code fork with full MCP support, BYOK, and no telemetry. Feature-
 | **Gitpod** | Web | - | - | Free + Paid | ❌ | Cloud dev environments | ❌ |
 | **Rork** | Web | - | - | Free & Paid (credits) | ❌ | Mobile apps (iOS/Android) | ❌ |
 | **Google Stitch** | Web | - | 2026-03 | Free (Google account, 550 gen/mo) | ❌ | UI design, Figma/React export | ❌ |
-| **Google Antigravity 2.0** | Windows, macOS, Linux (CLI), Web (IDE) | 2.0 | 2026-05-19 00:00 UTC | Google AI Pro $19.99/mo / Ultra $99.99/mo (5×) or $200/mo (20×) | Agent-first platform: desktop app + CLI (`agy`) + SDK + Managed Agents API; multi-agent orchestration, parallel tasks, voice control | <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/" rel="nofollow">🔗</a> |
-| **Jules** | Web | - | 2025-05-20 00:00 UTC | Free beta, higher limits on Google AI Pro / Ultra | Async repo agent, reviewable diffs, GitHub integration | ❌ |
+| **Google Antigravity 2.0** | Windows, macOS, Linux (CLI), Web (IDE) | 2.0 | 2026-05-19 00:00 UTC | Google AI Pro $19.99/mo / Ultra $99.99/mo (5×) or $200/mo (20×) | ❌ | Agent-first platform: desktop app + CLI (`agy`) + SDK + Managed Agents API; multi-agent orchestration, parallel tasks, voice control | <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/" rel="nofollow">🔗</a> |
+| **Jules** | Web | - | 2025-05-20 00:00 UTC | Free beta, higher limits on Google AI Pro / Ultra | ❌ | Async repo agent, reviewable diffs, GitHub integration | ❌ |
 
 ### CLI Tools 🖥️
 
@@ -980,13 +1029,13 @@ Command-line AI tools for autonomous coding and terminal enhancement.
 | Tool | Platform | Pricing | Key Features | GitHub |
 |------|----------|---------|--------------|--------|
 | **Aider** | Windows, macOS, Linux | Free | Gold standard, Architect mode, thinking tokens | <a href="https://github.com/Aider-AI/aider" rel="nofollow">🔗</a> |
-| **Claude Code** ⭐ | macOS, Linux, Windows | Free + API | v2.1.258 (2026-09-01 ⭐); Claude Fable 5.1 (`claude-fable-5-1`, 1M context, cache reads $0.25) is the default Fable model since v2.1.257 (2026-09-01); Claude Opus 5 (`claude-opus-5`) default Opus since v2.1.219 (2026-07-24); cost estimates (/cost, --max-budget-usd); built-in Concise output style; auto-continues sessions when usage limits reset; self-hosted runners; plan mode, computer use (research preview), CLAUDE.md skills & sub-agents; `--system-prompt-snapshot` flag; time/timeZone settings | <a href="https://github.com/anthropics/claude-code" rel="nofollow">🔗</a> |
-| **Codex CLI** ⭐ | Windows, macOS, Linux | Included with ChatGPT Plus/Pro/Business/Edu/Enterprise or API key | Rust-native local coding agent; sandbox, approval modes, subagents; v0.149.2 (2026-09-01 ⭐) bug fixes; v0.149.1 (2026-08-24 ⭐) patch; v0.149.0 (2026-08-20 ⭐) interactive `codex agents` dashboard, `codex queue` messaging, /cd /pwd /cwd, expanded Vim motions; v0.148.0 (2026-08-18 ⭐) /export to Markdown, session forking, Amazon Bedrock support | <a href="https://developers.openai.com/codex/changelog" rel="nofollow">🔗</a> |
+| **Claude Code** ⭐ | macOS, Linux, Windows | Free + API | v2.1.270 (2026-09-12 ⭐) read-only git permission regression fix; v2.1.269 (2026-09-11) `claude plugin eval`, `/output-style`, Bash edit diffs, `CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS`; v2.1.268 (2026-09-10) gateway pricing sync, `claude plugin ... --json`; v2.1.267 (2026-09-09) `maxEffortLevel`, `--system-prompt-snapshot off`; v2.1.265 (2026-09-08) `--plugin-dir` folders, 1 GB tool-result cap; v2.1.263 (2026-09-06); Claude Fable 5.1 (`claude-fable-5-1`, 1M context, cache reads $0.25) default Fable since v2.1.257; Claude Opus 5 (`claude-opus-5`) default Opus since v2.1.219; cost estimates (/cost, --max-budget-usd); Concise output style; auto-continues sessions; self-hosted runners; plan mode, computer use (research preview), CLAUDE.md skills & sub-agents; `--system-prompt-snapshot`; time/timeZone settings | <a href="https://github.com/anthropics/claude-code" rel="nofollow">🔗</a> |
+| **Codex CLI** ⭐ | Windows, macOS, Linux | Included with ChatGPT Plus/Pro/Business/Edu/Enterprise or API key | Rust-native local coding agent; sandbox, approval modes, subagents; v0.154.0 (2026-09-09 ⭐) experimental `--worktree` isolated checkouts, inline questions while working, shared background server on Windows, Vim `R` replace mode, `/copy`, `codex mcp-server` entry point removed; v0.153.4 (2026-09-04 ⭐) GPT-6 Astra in bundled picker; v0.153.3 (2026-09-04) Astra on Amazon Bedrock; v0.153.2 (2026-09-03) Astra Fast tier fix; v0.153.1 (2026-09-03) Astra config support; v0.153.0 (2026-09-01) remote plugins, scoped MCP approvals, safer workflows; v0.152.1 (2026-09-01) Guardian Node REPL policies; v0.152.0 (2026-09-01) planning tool disabled by default; v0.151.0 (2026-08-29) telemetry for stdin reviews, remote MCP discovery; v0.150.1 (2026-08-27) retained-image compaction budgeting; v0.150.0 (2026-08-26) cross-task mentions, safer agents; v0.149.1 (2026-08-24 ⭐) patch; v0.149.0 (2026-08-20 ⭐) interactive `codex agents` dashboard, `codex queue`, expanded Vim motions; v0.148.0 (2026-08-18 ⭐) /export, session forking, Bedrock support | <a href="https://developers.openai.com/codex/changelog" rel="nofollow">🔗</a> |
 | **Junie CLI** | Windows, macOS, Linux | Free (BYOK) | LLM-agnostic, JetBrains IDE integration (ACP), GA 2026-06-17, agentic debugging, PR review, local model support (LiteLLM/LMStudio/Ollama) | <a href="https://www.jetbrains.com/junie" rel="nofollow">🔗</a> |
 | **Goose** ⭐ | Windows, macOS, Linux | Free (Apache-2.0) | MCP, extensible, desktop app, 25+ providers; v1.47.0 (2026-08-21 ⭐): git branch indicator, streaming shell output, per-message token/cost stats | <a href="https://github.com/block/goose" rel="nofollow">🔗</a> |
 | **Grok Build** | Windows, macOS, Linux | $300/mo (SuperGrok/X Premium Plus) | Plan mode, Arena mode, 2M context window, security-focused | ❌ |
 | **GPT-Pilot** | Windows, macOS, Linux | Free | Full dev team simulation | <a href="https://github.com/Pythagora-io/gpt-pilot" rel="nofollow">🔗</a> |
-| **OpenHands** | Windows, macOS, Linux | Free | Cloud agents, MCP | <a href="https://github.com/All-Hands-AI/OpenHands" rel="nofollow">🔗</a> |
+| **OpenHands** ⭐ | Windows, macOS, Linux | Free | v1.18.0 (2026-09-11 ⭐); v1.17.0 (2026-09-09); cloud agents, MCP, automations with per-creator on/off permissions | <a href="https://github.com/All-Hands-AI/OpenHands" rel="nofollow">🔗</a> |
 | **Mentat** | Windows, macOS, Linux | Free | Multi-file coordination | <a href="https://github.com/AbanteAI/mentat" rel="nofollow">🔗</a> |
 | **SERA** | Linux, macOS | Free (Apache 2.0) | Open-source coding agent, 200K synthetic trajectories | <a href="https://github.com/Ai2Labs/SERA" rel="nofollow">🔗</a> |
 | **Kimi K2.7 Code** | Windows, macOS, Linux | $0.95 / $4.00 per 1M | Coding-focused agent; 30% fewer thinking tokens vs K2.6; Modified MIT; 262K context; released 2026-06-12 | <a href="https://github.com/MoonshotAI/Kimi-K2.7-Code" rel="nofollow">🔗</a> |
@@ -994,12 +1043,12 @@ Command-line AI tools for autonomous coding and terminal enhancement.
 | **Hermes Agent v0.17.0** | Windows, macOS, Linux | Free (OSS) | Major desktop app update; live subagent watch-windows; VS Code theme support; 199K GitHub stars; released 2026-06-19 | <a href="https://github.com/NousResearch/hermes-agent" rel="nofollow">🔗</a> |
 | **Kimi Code CLI** ⭐ | Windows, macOS, Linux | Free (MIT) | TypeScript CLI by Moonshot AI; successor to kimi-cli; subagent support (coder/explore/plan); 262K context; ACP (Zed, JetBrains); v0.38.0 (2026-08-20 ⭐) dual OAuth login (kimi.ai/kimi.com) + WaitFor tool; v0.33.0 (2026-08-05 ⭐) built-in Computer Use, v2 engine default | <a href="https://github.com/MoonshotAI/kimi-code" rel="nofollow">🔗</a> |
 | **MiMo Code** | Windows, macOS, Linux | Free (MIT) | Xiaomi open-source terminal coding agent; 62% SWE-bench Pro; integrated with Claude Code, OpenClaw, Hermes; released 2026-06-11 | <a href="https://github.com/XiaomiMiMo/MiMo-Code" rel="nofollow">🔗</a> |
-| **Muse Code (beta)** ⭐ | macOS, Linux | $1.25 / $4.25 per 1M (Muse Spark 1.2); Contributor tier $0.10 / $0.20 | Meta terminal coding agent powered by Muse Spark 1.2; persistent async background subagents; append-only event log for crash-safe replay; bundled /plan, /grill, /goal skills; released 2026-08-05 ⭐ | <a href="https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2" rel="nofollow">🔗</a> |
+| **Muse Code (beta)** ⭐ | macOS, Linux | $1.25 / $4.25 per 1M (Muse Spark 1.3); Contributor tier $0.10 / $0.20 | Meta terminal coding agent powered by Muse Spark 1.3; persistent async background subagents; append-only event log for crash-safe replay; bundled /plan, /grill, /goal skills; released 2026-08-05 ⭐; updated to Spark 1.3 2026-09-02 | <a href="https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2" rel="nofollow">🔗</a> |
 | **Crush** ⭐ | Windows, macOS, Linux | Free (FSL-1.1-MIT) | Charm terminal coding agent; multi-model via OpenAI/Anthropic-compatible APIs with mid-session model switching; LSP context; MCP (http/stdio/sse); session management; v0.91.0 (2026-08-22 ⭐) | <a href="https://github.com/charmbracelet/crush" rel="nofollow">🔗</a> |
 | **Vibe** (Mistral) | Windows, macOS, Linux | Free (Le Chat) / API | Agentic coding + work agent, multi-model Mistral harness, VS Code extension, Code Mode web surface, parallel sessions | <a href="https://mistral.ai/news/vibe-agent/" rel="nofollow">🔗</a> |
 | **Google Agents CLI** | Windows, macOS, Linux | Free | Unified ADLC for Google Cloud Agent Platform; scaffold/run/evaluate/deploy agents; released 2026-04-22 | <a href="https://developers.googleblog.com/agents-cli-in-agent-platform-create-to-production-in-one-cli/" rel="nofollow">🔗</a> |
 | **Peri** | Windows, macOS, Linux | Free (Apache-2.0) | Rust terminal coding agent; Claude Code compatible; multi-LLM; MCP & ACP support; 95%+ prompt cache; released 2026-03-20 | <a href="https://github.com/KonghaYao/peri" rel="nofollow">🔗</a> |
-| **AI Dev Kit** | Cross-platform | Free | 59 skills, 33 agents, TDD, security audit, CI/CD | <a href="https://github.com/noah-sheldon/ai-dev-kit" rel="nofollow">🔗</a> |
+| **AI Dev Kit** | Cross-platform | Free (OSS) | 59 skills, 33 agents, TDD, security audit, CI/CD | <a href="https://github.com/noah-sheldon/ai-dev-kit" rel="nofollow">🔗</a> |
 
 #### Assisted CLI Tools
 
@@ -1009,11 +1058,11 @@ Command-line AI tools for autonomous coding and terminal enhancement.
 | **Antigravity CLI (`agy`)** ⭐ | Google | Free (~20 req/day) / Pro/Ultra higher limits | Agentic coding, multi-agent orchestration, Go-based replacement for Gemini CLI; v2.9.1 (2026-08-20 ⭐) Remote Control to drive local agent sessions from any browser; GEMINI_API_KEY auth without sign-in; `--output-format` text/json/stream-json in print mode | <a href="https://antigravity.google/changelog" rel="nofollow">🔗</a> |
 | **Google Colab CLI** | Google | Free (Colab account) | Run Python on remote Colab GPUs/TPUs from local terminal; AI agent compatible; released 2026-06-06 | <a href="https://github.com/googlecolab/colab-cli" rel="nofollow">🔗</a> |
 
-> **⚠️ Anthropic June 15 Billing Split:** As of 2026-06-15, Anthropic moved Claude Agent SDK, `claude -p`, and Claude Code GitHub Actions to separate metered credits billed at full API rates. Pro subscribers get $20/mo credit; Max 20x gets $200/mo. Interactive Claude Code and Claude.ai remain on standard subscription. Fable 5 was included on Pro/Max/Team/Enterprise subscription plans at no extra cost through June 22; after that date, usage credits are required.
-
 | **Cursor CLI** | Cursor | Free tier | Terminal + IDE bridge | <a href="https://github.com/getcursor/cursor" rel="nofollow">🔗</a> |
 | **Qwen Code** ⭐ | Alibaba | Free | Qwen optimization; v0.21.11 (2026-08-13 ⭐): phone session takeover via Local Control QR, Agent Plugins v1; Qwen Code Desktop v0.1.0 (2026-08-06 ⭐) with macOS/Windows/Linux installers | <a href="https://github.com/QwenLM/qwen-code" rel="nofollow">🔗</a> |
 | **Qodo CLI** | Qodo | Free tier | Testing, review & agent workflows | <a href="https://github.com/qodo-ai/command" rel="nofollow">🔗</a> |
+
+> **⚠️ Anthropic June 15 Billing Split:** As of 2026-06-15, Anthropic moved Claude Agent SDK, `claude -p`, and Claude Code GitHub Actions to separate metered credits billed at full API rates. Pro subscribers get $20/mo credit; Max 20x gets $200/mo. Interactive Claude Code and Claude.ai remain on standard subscription. Fable 5 was included on Pro/Max/Team/Enterprise subscription plans at no extra cost through June 22; after that date, usage credits are required.
 
 > **Gemini CLI (deprecation & security notes):** As of **June 18, 2026**, Gemini CLI and the Gemini Code Assist IDE extensions have **stopped serving requests** for Google AI Pro, Ultra, and free Gemini Code Assist for individuals, per Google's official announcement. Google ecosystem users should migrate agentic workflows to <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/" rel="nofollow">Antigravity CLI (`agy`)</a>. Enterprise Code Assist Standard/Enterprise licensees retain access. Current CLI generations add offline search, bundled ripgrep, optional color-accessible themes, interactive shell tool invocation, and an <a href="https://github.com/google/A2A" rel="nofollow">A2A</a>-style agent registry surface in the tool (latest OSS stable **v0.55.1**, 2026-08-11; see <a href="https://geminicli.com/docs/changelogs/" rel="nofollow">Gemini CLI changelogs</a>). Treat upgrades through **v0.39.1+** as mandatory maintenance: public advisories described a critical remote-code path affecting earlier builds (widely reported as CVSS 10.0); confirm your installed build against the release notes for your package channel. Source: <a href="https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/" rel="nofollow">Google Developers Blog</a>
 
@@ -1057,13 +1106,12 @@ Purpose-built CLI tools for coding across specific languages or polyglot multi-s
 
 #### Terminal Enhancers
 
-| Tool | Platform | Pricing | Key Features |
-|------|----------|---------|--------------|
-| **Warp Terminal** ⭐ | macOS, Linux, Windows | Free | AI Agents, workflow sharing, Warp Drive automation; Warp Factories Early Access + built-in Factory MCP server (2026-08-19 ⭐); native oh-my-pi CLI agent integration (2026-07-23) |
-| **Microsoft Intelligent Terminal** | Windows | Free (MIT) | AI agent pane (Agent Client Protocol), automatic error detection, GitHub Copilot CLI default, Windows Terminal fork — 2026-06-02 |
+| Tool | Platform | Pricing | Key Features | GitHub |
+|------|----------|---------|--------------|--------|
+| **Warp Terminal** ⭐ | macOS, Linux, Windows | Free | AI Agents, workflow sharing, Warp Drive automation; Warp Factories Early Access + built-in Factory MCP server (2026-08-19 ⭐); native oh-my-pi CLI agent integration (2026-07-23) | <a href="https://github.com/warpdotdev/Warp" rel="nofollow">🔗</a> |
+| **Microsoft Intelligent Terminal** | Windows | Free (MIT) | AI agent pane (Agent Client Protocol), automatic error detection, GitHub Copilot CLI default, Windows Terminal fork; released 2026-06-02 | <a href="https://github.com/microsoft/terminal" rel="nofollow">🔗</a> |
 | **Starship** | Cross-platform | Free (OSS) | Fast cross-shell prompt; rich plugins & AI-adjacent ecosystem | <a href="https://github.com/starship/starship" rel="nofollow">🔗</a> |
-| **Fig** | macOS, Linux | Free | Autocomplete, AI suggestions |
-| **Google Colab CLI** | Cross-platform | Free (Colab account) | Run Python on remote Colab GPUs/TPUs from local terminal; AI agent compatible; released 2026-06-06 | <a href="https://github.com/googlecolab/colab-cli" rel="nofollow">🔗</a> |
+| **Fig** | macOS, Linux | Free | Autocomplete, AI suggestions | ❌ |
 
 ### IDE Add-ons 🧩
 
@@ -1085,7 +1133,7 @@ Extensions and plugins that add AI capabilities to existing IDEs.
 
 | Add-on | Pricing | Autonomous | MCP | Best For | GitHub |
 |--------|---------|------------|-----|----------|--------|
-| **Codex** | Free (with ChatGPT Plus $20/mo or Pro $200/mo) | ✅ | ✅ | OpenAI's official coding agent | <a href="https://github.com/openai/codex" rel="nofollow">🔗</a> |
+| **Codex** | Free (with ChatGPT Plus $20/mo or Pro $100/$200/mo) | ✅ | ✅ | OpenAI's official coding agent | <a href="https://github.com/openai/codex" rel="nofollow">🔗</a> |
 | **Cline** | Free | ✅ | ✅ | Full agent | <a href="https://github.com/cline/cline" rel="nofollow">🔗</a> |
 | **GitHub Copilot (Agent Mode)** | Usage-based AI Credits since June 1, 2026 | ⚠️ | ❌ | Guided agent workflows; auto-opens PRs with self-review; Kimi K2.7 Code available; Copilot CLI in GitHub Actions now supports `GITHUB_TOKEN` with `copilot-requests: write` | <a href="https://github.blog/changelog/2026-07-02-copilot-cli-no-longer-needs-a-personal-access-token-in-github-actions/" rel="nofollow">🔗</a> |
 | **RooCode** | Free/Pro | ⚠️ | ❌ | Complex tasks | <a href="https://github.com/RooCodeInc/Roo-Code" rel="nofollow">🔗</a> |
@@ -1120,7 +1168,7 @@ Services for accessing AI models via API. This pass prioritizes the cheapest ver
 |----------|--------------------------------------|--------------|----------------------|-------|--------|
 | **Groq** | Llama 3.1 8B Instant | $0.05 input / $0.08 output | GroqCloud Free plan ($0) | Lowest verified public direct text API price in this pass | <a href="https://groq.com/pricing" rel="nofollow">🔗</a>, <a href="https://groq.com/groqcloud" rel="nofollow">🔗</a> |
 | **Google Gemini** | Gemini 2.5 Flash-Lite | Free tier: free of charge; paid tier $0.10 / $0.40 | Gemini Developer API free tier | Batch and Flex drop to $0.05 / $0.20; still cheaper than the newer Gemini 3.5 Flash-Lite ($0.30 / $2.50) | <a href="https://ai.google.dev/gemini-api/docs/pricing" rel="nofollow">🔗</a> |
-| **DeepSeek** | DeepSeek-V4-Flash | $0.22 input / $0.66 output (off-peak); $0.44 / $1.32 (peak) | No standing free tier listed on pricing page | Peak/off-peak pricing (2026-08-21); off-peak is 50% of peak (peak 01:00-04:00 and 06:00-10:00 UTC Mon-Fri); cache-hit input $0.007 / $0.014; V4-Flash-Vision-Exp same price | <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">🔗</a> |
+| **DeepSeek** | DeepSeek-V4.1-Flash ⭐ | $0.15 input / $0.60 output (off-peak); $0.30 / $1.20 (peak) | No standing free tier listed on pricing page | Supersedes V4-Flash and V4-Flash-Vision-Exp, released 2026-09-10; off-peak is 50% of peak (peak 01:00-04:00 and 06:00-10:00 UTC Mon-Fri); cache-hit input $0.003 / $0.006 | <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">🔗</a> |
 | **Mistral AI** | Mistral Small 4 | $0.15 input / $0.60 output | Free mode enabled by default, no credit card required | Good low-cost coding and multimodal option | <a href="https://docs.mistral.ai/models/model-cards/mistral-small-4-0-26-03" rel="nofollow">🔗</a>, <a href="https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key" rel="nofollow">🔗</a> |
 | **Cohere** | Command R | $0.15 input / $0.60 output | Trial API keys are free but limited; Command A+ is free until rate limits are reached | Low-cost RAG and tool use option | <a href="https://docs.cohere.com/docs/command-r" rel="nofollow">🔗</a>, <a href="https://docs.cohere.com/docs/how-does-cohere-pricing-work" rel="nofollow">🔗</a>, <a href="https://docs.cohere.com/docs/command-a-plus" rel="nofollow">🔗</a> |
 | **OpenAI** | GPT-5.6 Luna | $0.20 input / $1.20 output | OpenAI quickstart includes one free test API request | Repriced 2026-07-30; Batch and Flex drop to $0.10 / $0.60; GPT-5.4 nano remains $0.20 / $1.25 | <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a>, <a href="https://developers.openai.com/api/docs/quickstart" rel="nofollow">🔗</a> |
@@ -1132,13 +1180,13 @@ Services for accessing AI models via API. This pass prioritizes the cheapest ver
 
 #### Unified APIs & Aggregators
 
-| Provider | Models | Key Features |
-|----------|--------|--------------|
-| **OpenRouter** ⭐ | 500+ (80+ providers) | Unified API, crypto/fiat, model rankings, fallback routing, Speech & Transcription APIs, Model Fusion, dedicated Image API (2026-08-19 ⭐), team Analytics + Analytics API (2026-08-19), Web Search Leaderboards (2026-08-17); agreement to be acquired by Stripe announced 2026-08-21 ⭐; recent models include Gemini 3.7 Flash and GPT-5.6 Sol |
-| **Hugging Face** | Thousands | Serverless inference, free tier |
+| Provider | Models | Key Features | Source |
+|----------|--------|--------------|--------|
+| **OpenRouter** ⭐ | 500+ (80+ providers) | Unified API, crypto/fiat, model rankings, fallback routing, Speech & Transcription APIs, Model Fusion, dedicated Image API (2026-08-19 ⭐), team Analytics + Analytics API (2026-08-19), Web Search Leaderboards (2026-08-17); **agreed to be acquired by Stripe** announced 2026-08-19 ⭐ (~$7.5B); 10+ trillion tokens/day, 10M users; recent models include Gemini 3.7 Flash, GPT-5.6 Sol, GPT-6 Astra | <a href="https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe" rel="nofollow">🔗</a> |
+| **Hugging Face** | Thousands | Serverless inference, free tier; NVIDIA acquisition announced 2026-09-03 (platform to remain open) | <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/" rel="nofollow">🔗</a> |
 | **LiteLLM** | 100+ | Open-source proxy; single OpenAI-compatible API for any provider; Auto-Router with 1-click Anthropic/OpenAI presets, Test Routing UI, and Auto-Router Usage cost tab (Aug 2026) | <a href="https://github.com/BerriAI/litellm" rel="nofollow">🔗</a> |
-| **Portkey** | 1,600+ (40+ providers) | Gateway: load balance, fallbacks, caching, observability; Gateway 2.0 fully open source (Apache 2.0) incl. governance, usage policies, and MCP Gateway with OAuth 2.1 |
-| **Cloudflare AI Gateway** ⭐ | 40+ providers | Unified AI control plane with Workers AI (2026-08-07 ⭐): same AI binding/REST API for hosted and third-party models; Identity-Aware Gateway with per-user/team spend limits and User Insights (2026-08-05); caching, logging, billing controls |
+| **Portkey** ⭐ | 1,600+ (40+ providers) | Gateway 2.0 fully open source (Apache 2.0): load balance, fallbacks, caching, observability; **MCP Gateway with OAuth 2.1**, circuit breakers, usage policies, model catalog, metadata governance; 1T tokens/day, 24K+ orgs | <a href="https://portkey.ai/blog/gateway-2-0" rel="nofollow">🔗</a> |
+| **Cloudflare AI Gateway** ⭐ | 40+ providers | Unified AI control plane with Workers AI (2026-08-07 ⭐): same AI binding/REST API for hosted and third-party models; Identity-Aware Gateway with per-user/team spend limits and User Insights (2026-08-05); caching, logging, billing controls | <a href="https://developers.cloudflare.com/ai-gateway/" rel="nofollow">🔗</a> |
 
 #### Model Router Services 🔀
 
@@ -1151,7 +1199,7 @@ Services that aggregate multiple models through a unified API, often with load b
 | **Groq** | 20+ | $0.05-$0.90/1M | Fastest LPU inference: 476 tok/s on 120B, <100ms TTFT, deterministic latency |
 | **Cerebras** | 10+ | $0.10-$1.00/1M | Wafer-scale engine: ~3,000 tok/s, 5× faster than NVIDIA Blackwell, 80–150ms TTFT |
 | **NVIDIA NIM** | 91+ | Free (cloud endpoints) / self-host | Broadest model variety: LLMs + vision + audio + bio + climate; self-hostable Docker containers |
-| **Vercel AI Gateway** ⭐ | 100+ | $5/mo free credits; paid credits at provider list rates, zero markup | Available on all plans; unified API for text, image, video, realtime, speech, embeddings, and reranking; BYOK on paid tier; model fallbacks, provider preferences, budgets, observability, and Routing Rules beta; DeepSeek V4 Flash vision support and 50% gateway discount on repriced GPT-5.6 Sol (2026-08-21 ⭐) |
+| **Vercel AI Gateway** ⭐ | 100+ | $5/mo free credits; paid credits at provider list rates, zero markup | Available on all plans; unified API for text, image, video, realtime, speech, embeddings, and reranking; BYOK on paid tier; model fallbacks, provider preferences, budgets, observability, Routing Rules beta; **GPT-6 Astra** (Sep 4), **Muse Spark 1.3** (Sep 3), **GLM-5.3 50% off via DigitalOcean** (Sep 3), **Gemini 3.8 Flash** (Sep 3), **Ling 3.0 Flash free** (Sep 4), **Cursor Cloud Agents in Vercel Sandbox** (Sep 3), **Qwen 3.8 Max** (Aug 2); DeepSeek V4 Flash vision support and 50% gateway discount on repriced GPT-5.6 Sol (2026-08-21 ⭐) |
 | **Mercury 2.5 Preview** (Inception Labs) | 1 | $0.04 / $0.15 per 1M | Diffusion reasoning LLM; 260K context; ~1,107 tok/s; tunable reasoning; tool use + structured output; OpenAI-compatible endpoint; released 2026-08-31 00:00 UTC ⭐ |
 | **Anyscale** | 100+ | $0.20-$2.00/1M | OpenAI-compatible, HIPAA/SOC 2/EU data residency, enterprise contracts |
 | **Replicate** | 50+ | $0.20-$2.00/1M | Model-as-a-service, versioning, GPU rental |
@@ -1173,24 +1221,24 @@ Services that aggregate multiple models through a unified API, often with load b
 
 #### GPU Clouds
 
-| Provider | Type | A100 80GB ($/hr) | H100 80GB ($/hr) | Best For |
-|----------|------|-------------------|-------------------|----------|
-| **Vast.ai** | GPU Marketplace | ~$0.09–$0.59 | ~$0.50–$1.50 | Cheapest market pricing, diverse GPU options |
-| **RunPod** | GPU Rental | $0.34–$0.74 (RTX 4090) / $1.19–$1.59 (A100) | $1.99–$3.29 | Flexibility, per-second billing, cost-effective fine-tuning & inference |
-| **Lambda Labs** | Cloud GPU | $1.99–$2.79 | $3.29–$3.99 | Reliable on-demand, academic discounts, 1-Click Clusters |
-| **DigitalOcean** | GPU Droplets | $1.29 | $2.99 | Simple fine-tuning workflows |
-| **Vultr** | Global Cloud | $1.29–$2.80 | $1.99–$2.99 | Hourly GPU instances, global regions |
-| **Hyperbolic** | Decentralized | ~$1.50 | ~$3.50 | Crypto/Fiat payments |
-| **Cerebrium** | Serverless GPU | ~$2.10 | ~$3.40 | Python-native ML inference & fine-tuning |
-| **Modal Labs** | Serverless GPU | ~$2.50–$3.40 | ~$3.95 | Fine-tuning with LoRA, distributed training; per-second billing |
-| **Replicate** | Model-as-a-Service | $5.04 | $5.49 | Quick deployment, serverless inference |
-| **Together AI** | AI-Native Cloud | — | — | Fast inference & fine-tuning for open models |
-| **Fireworks AI** | Inference & Fine-tuning | — | $7.00 | Fast inference, RFT for model shaping |
-| **CoreWeave** | Enterprise GPU Cloud | ~$2.70 | ~$6.16 | Enterprise-grade, dedicated GPUs, Kubernetes-native |
-| **Databricks Mosaic AI** | Integrated ML Platform | — | — | Enterprise fine-tuning, governed serving, RAG |
-| **NVIDIA DGX Cloud** | Managed AI Training | Custom | Custom | Co-engineered clusters, maximum ROI for training |
+| Provider | Type | A100 80GB ($/hr) | H100 80GB ($/hr) | H200 ($/hr) | B200 ($/hr) | Best For |
+|----------|------|-------------------|-------------------|-------------|-------------|----------|
+| **Vast.ai** | GPU Marketplace | ~$0.09–$0.59 | ~$0.50–$1.50 | ~$3.00–$4.00 | ~$5.00–$6.00 | Cheapest market pricing, diverse GPU options |
+| **RunPod** | GPU Rental | $0.34–$0.74 (RTX 4090) / $1.19–$1.59 (A100) | $1.99–$3.29 | $3.59–$4.59 | $5.98–$6.79 | Flexibility, per-second billing, cost-effective fine-tuning & inference; RTX 5090 $0.69/hr; B200/H200 community & secure cloud |
+| **Lambda Labs** | Cloud GPU | $1.99–$2.79 | $3.29–$3.99 | $4.09–$4.29 | $6.69–$6.99 | Reliable on-demand, academic discounts, 1-Click Clusters; B200 SXM6 $6.69/hr (8x), $6.79/hr (4x), $6.89/hr (2x), $6.99/hr (1x) |
+| **DigitalOcean** | GPU Droplets | $1.29 | $2.99 | $4.47 | — | Simple fine-tuning workflows |
+| **Vultr** | Global Cloud | $1.29–$2.80 | $1.99–$2.99 | — | — | Hourly GPU instances, global regions |
+| **Hyperbolic** | Decentralized | ~$1.50 | ~$3.50 | ~$3.99 | ~$5.99 | Crypto/Fiat payments |
+| **Cerebrium** | Serverless GPU | ~$2.10 | ~$3.40 | ~$4.54 | ~$6.25 | Python-native ML inference & fine-tuning |
+| **Modal Labs** | Serverless GPU | ~$2.50–$3.40 | ~$3.95 | ~$4.54 | ~$6.25 | Fine-tuning with LoRA, distributed training; per-second billing; production 3.75x base |
+| **Replicate** | Model-as-a-Service | $5.04 | $5.49 | — | — | Quick deployment, serverless inference |
+| **Together AI** | AI-Native Cloud | — | — | — | $9.00 | Fast inference & fine-tuning for open models |
+| **Fireworks AI** | Inference & Fine-tuning | — | $7.00 (until 2026-08-31) / $8.00 (from 2026-09-01) | $7.00 / $8.00 | $10.00 | Fast inference, RFT for model shaping; H100/H200 price increase Sep 1 |
+| **CoreWeave** | Enterprise GPU Cloud | ~$2.70 | ~$6.16 | ~$6.31 | ~$8.60 | Enterprise-grade, dedicated GPUs, Kubernetes-native; H200/B200 from 8-GPU nodes |
+| **Databricks Mosaic AI** | Integrated ML Platform | — | — | — | — | Enterprise fine-tuning, governed serving, RAG |
+| **NVIDIA DGX Cloud** | Managed AI Training | Custom | Custom | Custom | Custom | Co-engineered clusters, maximum ROI for training |
 
-> GPU pricing as of August 2026. RunPod/Vast.ai prices vary by community vs. secure cloud and spot vs. on-demand. RTX 4090 pricing from RunPod starts at $0.34/hr (community); RTX 5090 from $0.69/hr. Modal Labs production workloads cost 3.75x base rates (3x non-preemptible multiplier x 1.25x US regional multiplier). CoreWeave A100/H100 pricing normalized from 8-GPU nodes; per-GPU H200 ~$6.31/hr and B200 ~$8.60/hr on-demand, with spot at roughly 40-50% of on-demand. Lambda Labs A100 40GB PCIe at $1.99/hr, A100 80GB SXM at $2.79/hr, H100 PCIe at $3.29/hr, H100 SXM at $3.99/hr, B200 SXM6 at $6.69/hr. RunPod H200 at $3.59-$4.59/hr and B200 at $5.98-$6.79/hr (community/secure). Modal H200 ~$4.54/hr and B200 ~$6.25/hr. Fireworks on-demand H100/H200 at $7.00/hr through 2026-08-31 ($8.00/hr from 2026-09-01), B200 at $10.00/hr. Vast.ai prices are market-set medians.
+> GPU pricing as of September 2026. RunPod/Vast.ai prices vary by community vs. secure cloud and spot vs. on-demand. RTX 4090 pricing from RunPod starts at $0.34/hr (community); RTX 5090 from $0.69/hr. Modal Labs production workloads cost 3.75x base rates (3x non-preemptible multiplier x 1.25x US regional multiplier). CoreWeave A100/H100 pricing normalized from 8-GPU nodes; per-GPU H200 ~$6.31/hr and B200 ~$8.60/hr on-demand, with spot at roughly 40-50% of on-demand. Lambda Labs A100 40GB PCIe at $1.99/hr, A100 80GB SXM at $2.79/hr, H100 PCIe at $3.29/hr, H100 SXM at $3.99/hr, B200 SXM6 at $6.69/hr. RunPod H200 at $3.59-$4.59/hr and B200 at $5.98-$6.79/hr (community/secure). Modal H200 ~$4.54/hr and B200 ~$6.25/hr. Fireworks on-demand H100/H200 at $7.00/hr through 2026-08-31 ($8.00/hr from 2026-09-01), B200 at $10.00/hr. Vast.ai prices are market-set medians.
 
 #### Inference Clouds
 
@@ -1204,11 +1252,11 @@ Services that aggregate multiple models through a unified API, often with load b
 
 #### Hosted Open Source Models 🆓
 
-Services that provide hosted access to open source models with API endpoints, offering easier deployment than self-hosting.
+Services that provide hosted access to open source models with API endpoints, offering easier deployment than self-hosting. *Prices as of September 2026.*
 
 | Provider | Models | Pricing | Best For |
 |----------|--------|---------|----------|
-| **Hugging Face Inference** | 1000+ | Free tier + $0.10-1.00/1M | Largest selection, easy deployment |
+| **Hugging Face Inference** ⭐ | 1000+ | Free tier + $0.10-1.00/1M | Largest selection, easy deployment; NVIDIA agreed to acquire Hugging Face for $12.93B on 2026-09-03 ⭐ (close expected H1 2027), with a written pledge that the hub stays open to every model builder, cloud and accelerator |
 | **Replicate** | 50+ | Free tier + $0.20-2.00/1M | Model-as-a-service, versioning |
 | **Together AI** | 30+ | $0.20-3.00/1M | Optimized for open models |
 | **Fireworks AI** | 25+ | Free tier + $0.10-1.50/1M | Low-latency, 6 free models |
@@ -1231,15 +1279,19 @@ Services that provide hosted access to open source models with API endpoints, of
 | **Vercel AI Gateway** | $5/month included on the free tier for eligible models | Paid credits use provider list rates with zero markup | Multi-provider testing behind one endpoint | <a href="https://vercel.com/docs/ai-gateway/pricing" rel="nofollow">🔗</a> |
 | **OpenAI** | Developer quickstart includes one free test API request | Standard API pricing starts with GPT-5.4 nano at $0.20 / $1.25 | SDK evaluation and first-request testing | <a href="https://developers.openai.com/api/docs/quickstart" rel="nofollow">🔗</a>, <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a> |
 
+> **Free Tier Verification (September 2026):** Eight providers offer standing free tiers: Google Gemini (Flash models free, no card), Groq (30 req/min, 131K context on gpt-oss-120b), OpenRouter (14 free models, up to 1M context, 50 req/day), Cloudflare Workers AI (10,000 Neurons/day across 82 models), Cerebras, NVIDIA NIM (build.nvidia.com), Cohere Command A+ (until rate limits), Mistral Free mode (default, no card).
+
 ## Automation 🤖
 
 AI-powered tools for automating browser and desktop tasks.
 
 ### Browser Automation 🌐
 
-Tools and frameworks for AI-powered browser automation.
+Tools and frameworks for AI-powered browser automation. *As of September 2026.*
 
 #### Standalone AI Browsers
+
+Full-featured AI-native browsers with built-in agents. *As of September 2026.*
 
 | Browser | Platform | Pricing | Open Source | Local AI | Agent/Computer Use | API Access | Multi-Agent | Parallel Sessions | Best For | GitHub |
 |---------|----------|---------|-------------|----------|--------------------|-----------|:----------:|:--------------:|----------|--------|
@@ -1281,6 +1333,8 @@ Tools and frameworks for AI-powered browser automation.
 
 #### Browser Extensions
 
+AI browser extensions for automation, scraping, and agent control. *As of September 2026.*
+
 | Extension | Pricing | Free | Multi-Agent | Best For | GitHub |
 |-----------|---------|------|-------------|----------|--------|
 | **OpenDia** | Free (OSS) | ✅ | ❌ | Open alternative to Dia/Comet; anti-detection for X/LinkedIn/Facebook; works with Chrome/Firefox/Edge/Brave | <a href="https://github.com/aaronjmars/opendia" rel="nofollow">🔗</a> |
@@ -1294,7 +1348,7 @@ Tools and frameworks for AI-powered browser automation.
 
 #### Developer Libraries
 
-Consumer-focused AI browsers (for example **Perplexity Comet**) typically bundle chat with browsing but enforce **vendor-side quotas** on usage tiers. The stacks below target **developers**: scale via **your LLM keys** (BYOK where offered), **metered cloud APIs**, or **self-hosted / OSS** runtimes so automation limits follow **your** infrastructure and providers—not the same caps as end-user browser apps.
+Consumer-focused AI browsers (for example **Perplexity Comet**) typically bundle chat with browsing but enforce **vendor-side quotas** on usage tiers. The stacks below target **developers**: scale via **your LLM keys** (BYOK where offered), **metered cloud APIs**, or **self-hosted / OSS** runtimes so automation limits follow **your** infrastructure and providers, not the caps set for end-user browser apps. *As of September 2026.*
 
 | Library | Language | Pricing | Best For | API Access | Multi-Agent | Parallel Sessions | GitHub |
 |---------|----------|---------|----------|-----------|:----------:|:--------------:|--------|
@@ -1321,9 +1375,12 @@ Consumer-focused AI browsers (for example **Perplexity Comet**) typically bundle
 
 #### Cloud Automation
 
+Cloud-hosted agent services that run always-on browser, desktop, or sandbox tasks. *As of September 2026.*
+
 | Service | Platform | Pricing | Best For | GitHub |
 |---------|----------|---------|----------|--------|
 | **ChatGPT agent** | ChatGPT | Plus $20/mo / Pro $200/mo / Team | Guided browser tasks, research, forms, spreadsheets, code execution | ❌ |
+| **OpenAI Agents API + hosted sandbox** ⭐ | OpenAI API (public beta) | No API fee; model tokens at list rates, hosted sandboxes at container rates | Runs the Codex harness as a managed cloud agent: long-running sessions, automatic context compaction, configurable concurrent subagents (quickstart uses 4), HTTP MCP servers, code execution and artifacts in an OpenAI-hosted sandbox; `OpenAI-Beta: agents=v1` header; launched 2026-09-10 00:00 UTC ⭐ | <a href="https://developers.openai.com/api/docs/guides/agents-api/overview" rel="nofollow">🔗</a> |
 | **Gemini Spark** ⭐ | Google AI Pro / Ultra | Included with Google AI Pro ($19.99/mo) and Ultra ($99.99/mo); 160+ countries since 2026-07-30 ⭐ | 24/7 always-on personal AI agent; runs on Google Cloud VMs while device is off; Chrome auto browse handles web errands with logged-in accounts, payments need confirmation (US first, 2026-07-30 ⭐); MCP connections to Canva, OpenTable, Instacart and more | ❌ |
 | **Claude Cowork** ⭐ | Anthropic (desktop, web, mobile) | Included with Claude paid plans (GA 2026-04-09) | Agent that works in local files & apps, multi-step task completion, Dispatch (assign by text/voice), runs while user is away; web and mobile for all paid plans 2026-08-18 ⭐ with remote sessions synced to the Claude account; also runs in the Claude Chrome extension side panel | ❌ |
 | **Grok Bot** ⭐ | xAI (desktop incl. Linux, iOS) | Beta 2026-08-11 ⭐; included with SuperGrok Plus/Heavy, Cursor Pro+/Ultra, and Cursor Teams plans | Always-on AI teammates, each with its own persistent cloud computer (browser, filesystem, terminal); signs into your existing tools, finishes multi-step jobs end to end, surfaces only for approvals; named Bots keep memory, files, and browser sessions across turns | ❌ |
@@ -1333,6 +1390,7 @@ Consumer-focused AI browsers (for example **Perplexity Comet**) typically bundle
 | **Amazon Nova Act** | API (AWS) | Pay-per-use | Autonomous web agent, multi-step browser workflows | ❌ |
 | **Amazon Bedrock AgentCore** | AWS | Pay-per-use | Platform for building, connecting, securing, tracing, and operating production agents with any model or framework; includes Runtime, Gateway, Memory, Browser tool, Code Interpreter, Identity, and Observability; runtime instances on customer EC2 now GA, temporal policies and rate limiting added August 2026 | <a href="https://aws.amazon.com/bedrock/agentcore/" rel="nofollow">🔗</a> |
 | **Vercel Sandbox** | Vercel | Usage-based Vercel platform | Agent/runtime sandbox for code execution; FUSE mounts for S3, network, and custom filesystems added 2026-07-03; pairs with AI SDK and eve workflows | <a href="https://vercel.com/changelog/vercel-sandbox-now-supports-fuse-based-filesystems" rel="nofollow">🔗</a> |
+| **Cloudflare Sandboxes (Cursor Cloud Agents)** ⭐ | Cloudflare | Usage-based Cloudflare platform | Announced 2026-09-02 ⭐; runs Cursor Cloud Agents in customer-controlled Cloudflare Sandboxes — Cursor handles planning/orchestration while terminal, filesystem, browser, repos, build caches, and secrets stay in the customer's environment; joins existing Devin Outposts and Claude Managed Agents support | <a href="https://www.cloudflare.com/press/press-releases/2026/cloudflare-expands-support-for-ai-coding-agents-with-cursor-cloud-agents-on-cloudflare-sandboxes/" rel="nofollow">🔗</a> |
 | **OpenAI Workspace Agents** | ChatGPT Business, Enterprise, Edu, Teachers | Credit-based after preview | Research-preview workplace agents usable in ChatGPT and Slack channels; role-based admin controls | <a href="https://openai.com/index/introducing-workspace-agents-in-chatgpt/" rel="nofollow">🔗</a> |
 | **Claude Science** | Anthropic | Applications through 2026-07-15 00:00 UTC | AI workbench for scientists; auditable artifacts, package/tool integration, flexible compute access, up to $30K Claude credits for selected projects | <a href="https://www.anthropic.com/news/claude-science-ai-workbench" rel="nofollow">🔗</a> |
 | **Databricks Genie One** | Databricks | Free $10/user/mo | GA 2026-06-16; data-smart agentic coworker; iOS/Android/web; 50+ app integrations; Genie Ontology context layer | ❌ |
@@ -1350,7 +1408,7 @@ Consumer-focused AI browsers (for example **Perplexity Comet**) typically bundle
 
 ### Autonomous Agents — Plain English Prompts 🤖
 
-Control a computer or cloud sandbox using plain English text — no coding required. Just describe the task and the agent handles everything: clicking, typing, navigating, running code, and completing multi-step workflows.
+Control a computer or cloud sandbox with plain English. You don't write code, you describe the task, and the agent does the clicking, typing, navigating, code running and multi-step follow-through.
 
 > **Legend:** 🖥️ = runs on your physical computer | ☁️ = cloud/sandbox computer | 🌐 = controls a browser | 🔁 = multi-agent/parallel | 💬 = simple English prompt | 🔓 = free/open-source | 💰 = paid
 
@@ -1358,7 +1416,7 @@ Control a computer or cloud sandbox using plain English text — no coding requi
 
 #### ☁️ Cloud Sandbox Computer Use (English Prompts)
 
-These services run in a cloud sandbox (virtual Linux/Windows desktop), control the computer for you, and are driven purely by natural language instructions.
+These services run in a cloud sandbox (virtual Linux/Windows desktop), control the computer for you, and are driven purely by natural language instructions. *As of September 2026.*
 
 | Agent | Interface | Pricing | Multi-Agent | Parallel Sessions | Local LLM | English Prompt | GitHub |
 |-------|-----------|---------|:-----------:|:--------------:|:---------:|:--------------:|--------|
@@ -1367,6 +1425,7 @@ These services run in a cloud sandbox (virtual Linux/Windows desktop), control t
 | **Manus AI** | Web dashboard | Free (300 credits/day) / Plus $20/mo / Pro $200/mo | ✅ | ✅ | ❌ | ✅ | ❌ |
 | **ChatGPT Agent** | ChatGPT Web/App | Plus $20/mo / Pro $200/mo | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **Gemini Computer Use** | API / AI Studio | Gemini Pro $19.99/mo / API metered | ❌ | ❌ | ❌ | ✅ | ❌ |
+| **Gemini Enterprise Agent Platform (Computer Use)** ⭐ | Google Cloud (Preview) | Google Cloud pay-per-use | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **Devin** | Web dashboard | Core $20/mo ($2.25/ACU) / Team $500/seat/mo | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **OpenHands** | Web UI / CLI | Free OSS / Cloud Individual free | ✅ | ✅ | ✅ (any API) | ✅ | <a href="https://github.com/All-Hands-AI/OpenHands" rel="nofollow">🔗</a> |
 | **E2B Desktop Sandbox** | API / SDK | Hobby free / Pro $150/mo | ❌ | ✅ (via code) | ✅ | ✅ | <a href="https://github.com/e2b-dev/desktop" rel="nofollow">🔗</a> |
@@ -1378,17 +1437,17 @@ These services run in a cloud sandbox (virtual Linux/Windows desktop), control t
 | **Project Mariner** | Google AI Ultra | Included ($100/mo Ultra 5× plan) | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **Perplexity Computer** | Web dashboard | Perplexity Pro $20/mo | ❌ | ❌ | ❌ | ✅ | ❌ |
 | **OpenAI Computer Use (API)** | API / ChatGPT | $15/M input, $60/M output | ✅ | ✅ | ❌ | ✅ | ❌ |
-| **OpenHands Agent Canvas** | Web / Self-hosted | Free (OSS) | Workspace for creating automations integrating Slack/GitHub; self-hostable; released 2026-06-16 | <a href="https://github.com/All-Hands-AI/OpenHands" rel="nofollow">🔗</a> |
+| **OpenHands Agent Canvas** | Web / Self-hosted | Free (OSS) | ✅ | ✅ | ✅ (any API) | ✅ | Workspace for creating automations integrating Slack/GitHub; self-hostable; released 2026-06-16 — <a href="https://github.com/All-Hands-AI/OpenHands" rel="nofollow">🔗</a> |
 
 ---
 
 #### 🖥️ Local Machine / Physical Computer Use
 
-These agents run on your own machine, see your screen, and control your keyboard/mouse — no cloud required.
+These agents run on your own machine, see your screen, and control your keyboard and mouse. No cloud required. *As of September 2026.*
 
 | Agent | Windows | macOS | Linux | Dashboard/UI | CLI | API/LLM | Multi-Agent | Parallel Sessions | Pricing | GitHub |
 |-------|:-------:|:-----:|:-----:|:------------:|:---:|:-------:|:----------:|:--------------:|---------|--------|
-| **Claude Computer Use** | ✅ | ✅ | ✅ | ❌ | ✅ (API) | Claude API ($3–$15/M) | ❌ | ❌ | Claude API ($3–$15/M tokens) | Commercial | ❌ |
+| **Claude Computer Use** | ✅ | ✅ | ✅ | ❌ | ✅ (API) | ❌ | ❌ | Claude API ($3–$15/M tokens) | Commercial | ❌ |
 | **Agent TARS** (ByteDance) | ✅ | ✅ | ✅ | ✅ Web UI | ✅ `npx @agent-tars/cli@latest` | Any LLM | ❌ | ✅ | Free (OSS) | <a href="https://github.com/bytedance/UI-TARS-desktop" rel="nofollow">🔗</a> |
 | **Aiden** | ❌ | ❌ | ✅ | ✅ Desktop | ✅ | Local / BYO API | ❌ | ❌ | Free (OSS) | <a href="https://github.com/taracodlabs/aiden" rel="nofollow">🔗</a> |
 | **Simular Agent S2** | ✅ | ✅ | ✅ | ❌ | ✅ | Any LLM API | ❌ | ❌ | Free (OSS) | <a href="https://github.com/simular-ai/Agent-S" rel="nofollow">🔗</a> |
@@ -1408,7 +1467,7 @@ These agents run on your own machine, see your screen, and control your keyboard
 
 #### 🌐 Browser-Only Agents
 
-Control a browser with natural language — click, fill forms, scrape, automate. No script writing needed.
+Control a browser with natural language: click, fill forms, scrape, automate. No script writing needed. *As of September 2026.*
 
 | Agent | Type | Pricing | Dashboard | CLI | Multi-Agent | Parallel Sessions | Local LLM | GitHub |
 |-------|------|---------|:---------:|:---:|:-----------:|:--------------:|:---------:|--------|
@@ -1425,7 +1484,7 @@ Control a browser with natural language — click, fill forms, scrape, automate.
 
 #### 🔁 Multi-Agent / Parallel Agent Platforms (Plain English Orchestration)
 
-Coordinate multiple AI agents in parallel to complete complex workflows — driven by plain English goals.
+Coordinate multiple AI agents in parallel to complete complex workflows, driven by plain English goals. *As of September 2026.*
 
 | Platform | Type | Dashboard | CLI | Cloud | Local LLM | Parallel | Pricing | GitHub |
 |----------|------|:---------:|:---:|:-----:|:---------:|:--------:|---------|--------|
@@ -1438,7 +1497,7 @@ Coordinate multiple AI agents in parallel to complete complex workflows — driv
 | **n8n** | Workflow + AI agents | ✅ Visual canvas | ✅ `n8n` | ✅ Cloud | ✅ (Ollama node) | ✅ | Free OSS / Starter $24/mo / Pro $60/mo | <a href="https://github.com/n8n-io/n8n" rel="nofollow">🔗</a> |
 | **Devin** | Software engineering | ✅ Web | ❌ | ✅ | ❌ | ❌ | Core $20/mo ($2.25/ACU) / Team $500/seat | ❌ |
 | **Smolagents** (HuggingFace) | Lightweight code agents | ❌ | ✅ Python | ❌ | ✅ | ⚠️ | Free (OSS) | <a href="https://github.com/huggingface/smolagents" rel="nofollow">🔗</a> |
-| **C3 Code** (C3 AI) | Enterprise AI dev platform | ✅ Web | ❌ | ✅ | ❌ | ✅ | Enterprise pricing | Full SDLC agents, governed deployment, natural language to production apps | <a href="https://c3.ai/c3-ai-announces-c3-code/" rel="nofollow">🔗</a> |
+| **C3 Code** (C3 AI) | Enterprise AI dev platform | ✅ Web | ❌ | ✅ | ❌ | ✅ | Enterprise pricing; full SDLC agents, governed deployment, natural language to production apps | <a href="https://c3.ai/c3-ai-announces-c3-code/" rel="nofollow">🔗</a> |
 | **Dify** | Visual LLM platform | ✅ Web UI | ✅ | ✅ Cloud | ✅ | ✅ | Free OSS / Cloud plans | <a href="https://github.com/langgenius/dify" rel="nofollow">🔗</a> |
 | **OpenAI Agents SDK** | Agent handoffs + tool orchestration | ❌ | ✅ Python / TS | ✅ OpenAI API | ❌ | ✅ | Free (OSS) / OpenAI API costs | <a href="https://github.com/openai/openai-agents-python" rel="nofollow">🔗</a> |
 | **Google ADK** | Hierarchical agent tree, A2A protocol | ✅ Vertex AI | ✅ Python | ✅ Vertex AI | ❌ | ✅ | Free (OSS) / Vertex AI pay-per-token | <a href="https://github.com/google/adk-python" rel="nofollow">🔗</a> |
@@ -1466,10 +1525,13 @@ Coordinate multiple AI agents in parallel to complete complex workflows — driv
 
 #### Multi-Agent & Parallel Execution Summary
 
+Summary of parallel execution, local execution, browser execution, MCP support, and enterprise controls across agent platforms. *As of September 2026.*
+
 Tools supporting parallel agent orchestration (✅) vs single-agent only (❌):
 
 | Category | Supports Parallel Agents | Tools |
 |----------|:-----------------------:|-------|
+| **Cloud Automation** | ✅ | OpenAI Agents API + hosted sandbox (concurrent subagents), Cloudflare Sandboxes (Cursor Cloud Agents), Vercel Sandbox, Amazon Bedrock AgentCore, Claude Managed Agents |
 | **Cloud Sandbox** | ✅ | Manus AI, OpenHands, E2B Desktop Sandbox, Cua (trycua), Airtop, Skyvern Cloud, Amazon Nova Act, Perplexity Computer, OpenAI Computer Use (API) |
 | **Cloud Sandbox** | ❌ | ChatGPT Agent, Gemini Computer Use, Devin, Convergence Proxy, Project Mariner |
 | **Local Machine** | ✅ | Agent TARS, E2B Desktop Sandbox, Cua (trycua) |
@@ -1485,11 +1547,11 @@ Tools supporting parallel agent orchestration (✅) vs single-agent only (❌):
 
 ## AI Infrastructure 🏗️
 
-Tools, frameworks, and specialized models for building production AI systems — from embeddings and video generation to safety, evaluation, and model routing.
+Tools, frameworks, and specialized models for building production AI systems, from embeddings and video generation to safety, evaluation, and model routing.
 
 ### Embedding & Reranking Models 🧲
 
-Specialized models for converting text (or images) into dense vector representations and for reranking retrieval results. Essential infrastructure for RAG pipelines and semantic search. *Prices as of July 2026.*
+Specialized models for converting text (or images) into dense vector representations and for reranking retrieval results. Essential infrastructure for RAG pipelines and semantic search. *Prices as of September 2026.*
 
 #### Embedding Models
 
@@ -1528,7 +1590,7 @@ Specialized models for converting text (or images) into dense vector representat
 
 ### Video Generation Models 🎬
 
-Text-to-video and image-to-video generation models for creating short clips from prompts. The field is moving rapidly — resolutions, durations, and pricing change frequently. *Specs as of July 2026.*
+Text-to-video and image-to-video generation models for creating short clips from prompts. The field moves fast, and resolutions, durations, and pricing change often. *Specs as of September 2026.*
 
 | Model | Developer | Resolution | Duration | Pricing | Open Source | Best For | GitHub |
 |-------|-----------|-----------|---------|---------|-------------|----------|--------|
@@ -1539,7 +1601,7 @@ Text-to-video and image-to-video generation models for creating short clips from
 | Luma Ray3.14 | Luma AI | Up to 1080p | Up to 10s | $29–$99/mo | No | Native 1080p, 4× faster at 720p vs Ray2, 3× lower cost | — |
 | LTX-2 | Lightricks | Up to 4K | Up to 20s @ 50fps | Free (open-source; commercial license for >$10M ARR) | Yes (Apache 2.0) | First open-source 4K audio+video sync model, 19B DiT params, runs on consumer GPU | <a href="https://github.com/Lightricks/LTX-Video" rel="nofollow">🔗</a> |
 | **FLUX 3** ⭐ | Black Forest Labs | 1080p (FHD 1920x1088) | Up to 20s @ 24fps | API pay-per-use | No (open weights planned) | First BFL video model: synchronized multilingual speech with lipsync, keyframe control, video continuation (up to 15s), draft enhance; launched 2026-08-04 ⭐ | — |
-| Runway Gen-4 / Gen-4.5 | Runway | Up to 4K | Up to 16s | $12–$76/mo | No | Professional creative workflows | — |
+| Runway Gen-4 / Gen-4.5 | Runway | Up to 4K | Up to 16s | $12–$76/mo; Team Plan (2026-09-04) 6,900 credits/seat | No | Professional creative workflows; Adobe Premiere Pro / After Effects panel plugins (2026-09-08); Wan 3.0 hosted at 480p-1080p with audio (2026-08-24); Ruby HDR color-grading model (2026-08-20); MCP workflow support (2026-08-20) | <a href="https://runway.com/changelog" rel="nofollow">🔗</a> |
 | Kling 3.0 | Kuaishou | 1080p | Up to 15s | Free / $5.99–$66/mo | No | Multi-Shot Storyboard, best value-for-money; released 2026-02-04 | — |
 | Pika 2.0 | Pika Labs | 1080p | Up to 5s | Free / $8–$58/mo | No | Social media, creative effects | — |
 | MiniMax Video-01 | MiniMax | 720p | Up to 6s | ~$0.40/video | No | Strong text-motion responsiveness | — |
@@ -1552,6 +1614,7 @@ Text-to-video and image-to-video generation models for creating short clips from
 | **Grok Imagine Video 1.5** | xAI | 720p | Up to 15s | $0.06/s ($4.20/min at 720p) | No | #1 Image-to-Video Arena leaderboard (Elo 1,473); native audio+video sync; Fast variant 25s for 6s clip; GA 2026-06-16 | — |
 | **HappyHorse-1.0** | Alibaba (ATH) | 1080p | Up to 5s | Free (open-source) | Yes (open-source) | #1 on Artificial Analysis video leaderboard; unified Transformer; simultaneous audio/video; 15B params; API coming 2026-04-30 | <a href="https://github.com/Alibaba-ATH/HappyHorse" rel="nofollow">🔗</a> |
 | **Seedance 2.1** | ByteDance | 1080p | Up to 16s | API pay-per-use | No | Sharper motion, tighter character consistency; available on Atlas Cloud Day 0 | — |
+| **Seedance 2.5** ⭐ | ByteDance | 4K (10-bit color) | Up to 30s (beta long-video mode to 180s) | API pay-per-use | No | Up to 50 mixed references (vs 15 on 2.0); joint audio-video generation in shared latent space; region editing; ~20% better prompt adherence than 2.0; released 2026-07-31; API on Volcano Engine/BytePlus ModelArk from early August 2026 | — |
 | **Microsoft Mirage** | Microsoft Research | — | — | Free (research) | Research | Video world model with persistent spatial memory; 10.57x faster generation; built on Wan2.2 | <a href="https://github.com/microsoft/mirage" rel="nofollow">🔗</a> |
 | **MoVerse** | Academic/MSFT | — | — | Free (research) | Research | Real-time video world model; panoramic Gaussian scaffold; 8 FPS on RTX 4090 | — |
 | **Echo-Infinity** | JD/Echo Team | — | 24h+ rollouts | Free (research) | Research | Real-time infinite video generation; learnable evolving memory; 1.3M+ frames | <a href="https://github.com/Echo-Team-Joy-Future-Academy-JD/Echo-Infinity" rel="nofollow">🔗</a> |
@@ -1561,26 +1624,27 @@ Text-to-video and image-to-video generation models for creating short clips from
 
 ### Speech & TTS Models 🔊
 
-Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation, transcription, and real-time audio. *Prices as of July 2026.*
+Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation, transcription, and real-time audio. *Prices as of September 2026.*
 
-#### Artificial Analysis Speech Arena — Top 5 (August 2026)
+#### Artificial Analysis Speech Arena — Top 5 (September 2026 ⭐)
 
 | Rank | Model | Elo | Pricing | Languages |
 |------|-------|-----|---------|-----------|
-| 🥇 #1 | **Sonic-3.6** | ~1,283 | Preview (sonic-preview) | 44 |
-| 🥈 #2 | **Qwen-Audio-3.0-TTS-Plus** | — | $27.59 / 1M chars | 16 |
-| 🥉 #3 | **Simba 3.2** | — | $6–$10 / 1M chars | English |
-| #4 | **Gemini 3.1 Flash TTS** | — | $18.30 / 1M chars | 70+ |
-| #5 | **Sonic-3.5** | — | ~$39 / 1M chars | 42 |
+| 🥇 #1 | **Sonic-3.6** ⭐ | 1276 | See Cartesia pricing (GA) | 44 |
+| 🥈 #2 | **Realtime TTS-2** | 1243 | $25–$35 / 1M chars | 100+ |
+| 🥉 #3 | **Simba 3.2** | 1237 | $6–$10 / 1M chars | English |
+| #4 | **Qwen-Audio-3.0-TTS-Plus** | 1234 | $27.59 / 1M chars | 16 |
+| #5 | **Luna TTS** ⭐ | 1228 | — | — |
 
-> Arena Elo scores shift continuously. Treat rankings as point-in-time readings. Source: <a href="https://artificialanalysis.ai/text-to-speech" rel="nofollow">Artificial Analysis</a>, August 2026. Sonic-3.6 (beta via sonic-preview since 2026-08-17 ⭐) leads the arena at Elo ~1,283; Qwen-Audio-3.0-TTS-Plus led the provider-voices arena at its 2026-07-20 launch. Source: <a href="https://www.cartesia.ai/launch" rel="nofollow">🔗</a>
+> Arena Elo scores shift continuously. Treat rankings as point-in-time readings. Source: <a href="https://artificialanalysis.ai/text-to-speech" rel="nofollow">Artificial Analysis</a>, September 2026. Sonic-3.6 graduated from preview to GA within a week, leading both the provider and controlled-voice streaming arenas. Source: <a href="https://www.cartesia.ai/blog/sonic-3.6" rel="nofollow">🔗</a>
 
 #### Text-to-Speech (TTS) — Proprietary & API
 
 | Model | Developer | Languages | Real-time | Open Source | Pricing | Best For | GitHub |
 |-------|-----------|-----------|----------|-------------|---------|----------|--------|
 | **Sonic-3.5** | Cartesia | 42 | Yes (sub-90ms) | No | See Cartesia pricing | Fastest, most natural production Cartesia TTS model; GA in 2026 changelog | <a href="https://docs.cartesia.ai/build-with-cartesia/tts-models/latest" rel="nofollow">🔗</a> |
-| **Sonic-3.6** ⭐ | Cartesia | 44 | Yes | No | See Cartesia pricing | #1 Artificial Analysis Speech Arena (Elo ~1,283); adds Odia and Urdu; beta via sonic-preview 2026-08-17 00:00 UTC ⭐, GA slated Aug 2026 | <a href="https://docs.cartesia.ai/build-with-cartesia/tts-models/latest" rel="nofollow">🔗</a> |
+| **Sonic-3.6** ⭐ | Cartesia | 44 | Yes | No | See Cartesia pricing | #1 on both Artificial Analysis Speech Arenas (Elo 1276); adds Odia and Urdu, better accent adherence for instant clones, locale-aware date/time/number pronunciation; GA (graduated from preview within a week) | <a href="https://www.cartesia.ai/blog/sonic-3.6" rel="nofollow">🔗</a> |
+| **Eleven v3 Conversational** ⭐ | ElevenLabs | 70+ | Yes | No | Subscription / API | Real-time conversational speech model for expressive voice agents; released 2026-09 | <a href="https://elevenlabs.io/docs/changelog" rel="nofollow">🔗</a> |
 | **Gemini 3.1 Flash TTS** | Google | 70+ | Yes | No | $18.30 / 1M chars | Audio tags for granular style/pace control, SynthID watermarking | — |
 | **Realtime TTS-2** (Research Preview) | Inworld AI | 100+ | Yes | No | $25–$35 / 1M chars | Realtime conversation, cross-lingual voice identity, emotional perception | — |
 | **Sonic 4** | Cartesia | 40+ | Yes | No | ~$46.70 / 1M chars | Sonic 4 Turbo ~40ms TTFA (May 2026); 40+ languages, 95% world pop; instant 3s voice clone | — |
@@ -1592,7 +1656,7 @@ Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation,
 | **GPT-Realtime-2** | OpenAI | — | Yes | No | — | Speech-to-speech with GPT-5-class reasoning, tool calls, interruptions — released 2026-05-07 | — |
 | **GPT-Realtime 2.1 / 2.1-mini** | OpenAI | — | Yes | No | — | Newer Realtime API speech-to-speech models with function calling, MCP servers, and SIP; shipped 2026-07-06 | <a href="https://platform.openai.com/docs/guides/realtime" rel="nofollow">🔗</a> |
 | **gpt-realtime-mini** | OpenAI | — | Yes | No | — | Cost-efficient speech-to-speech | — |
-| **GPT-Live-1 / 1 mini** | OpenAI | — | Yes (full-duplex) | No | Bundled in ChatGPT tiers (API pending) | Consumer voice model powering ChatGPT Voice; full-duplex, listens while speaking; GPT-5.5 backend delegates complex work; announced 2026-07-08, API "soon" | <a href="https://openai.com/index/introducing-gpt-live/" rel="nofollow">🔗</a> |
+| **GPT-Live-1 / 1 mini** ⭐ | OpenAI | — | Yes (full-duplex) | No | ChatGPT tiers; API $0.05/min for the voice layer (backend model billed separately) | Full-duplex voice model that listens while speaking and delegates reasoning to a backend model (e.g. GPT-6 Astra or Codex); ChatGPT launch 2026-07-08; **API GA 2026-09-10 00:00 UTC ⭐** with custom voices, tone/pace mirroring, language and response-length controls, and telephony support | <a href="https://openai.com/index/introducing-gpt-live/" rel="nofollow">🔗</a> |
 | **gpt-audio-mini** | OpenAI | — | Yes | No | — | Cost-efficient audio generation | — |
 | **OpenAI TTS / TTS HD** | OpenAI | 57 | Yes | No | $15 / $30 per 1M chars | Enterprise, seamless GPT integration | — |
 | **Grok TTS** | xAI | 25+ | Yes | No | $15.00 / 1M chars | Speech tags, 80+ voices, SOC 2 / HIPAA compliant | — |
@@ -1615,18 +1679,40 @@ Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation,
 | **MiniMax Speech-01-HD** | MiniMax | 17 | Yes | No | API | 300+ pre-built voices; high-fidelity voice cloning from 10s audio; released 2026-06-19 | — |
 | **dots.tts** | RedNote (Xiaohongshu) | — | Yes | Yes (Apache 2.0) | Free | 2B fully continuous AR TTS; 48kHz AudioVAE; no discrete tokens; released 2026-06 | <a href="https://github.com/rednote-hilab/dots.tts" rel="nofollow">🔗</a> |
 | **Qwen-Audio-3.0-TTS (Flash / Plus)** 🇨🇳 | Alibaba | 16 (+20 Chinese dialects) | Yes (Flash ~300ms) | No | $27.59 / 1M chars (Plus) | Hosted via Alibaba Cloud Model Studio; led AA provider-voices arena at launch; natural-language style + tag control; released 2026-07-20 00:00 UTC | <a href="https://www.alibabacloud.com/blog/qwen-audio-3-0-tts-more-multilingual-easier-to-direct_603379" rel="nofollow">🔗</a> |
-| **Deepgram Flux TTS** ⭐ | Deepgram | English | Yes | No | $45 / 1M chars ($0.045/1K; free until 2026-09-12) | Conversation-native TTS for voice agents; cross-turn context, barge-in aware; on-prem, HIPAA/SOC 2; GA 2026-08-12 00:00 UTC ⭐ | <a href="https://deepgram.com/product/text-to-speech/flux" rel="nofollow">🔗</a> |
+| **Deepgram Flux TTS** ⭐ | Deepgram | English | Yes | No | $45 / 1M chars ($0.045/1K; standard pricing from 2026-09-13 ⭐, free trial ended) | Conversation-native TTS for voice agents; cross-turn context, barge-in aware; on-prem, HIPAA/SOC 2; GA 2026-08-12 00:00 UTC | <a href="https://deepgram.com/product/text-to-speech/flux" rel="nofollow">🔗</a> |
 | **Simba 3.2** | SpeechifyAI | English (multilingual planned) | Yes (streaming-native) | No | $6–$10 / 1M chars | Streaming flagship; instant voice cloning; SSML prosody; topped AA Speech Arena July 2026; API release 2026-07-08 00:00 UTC | <a href="https://speechify.ai/blog/simba-3-2-streaming-model" rel="nofollow">🔗</a> |
+
+#### Text-to-Speech (TTS) — Open Source & Self-Hostable
+
+Models with downloadable weights for local inference, fine-tuning, or air-gapped deployment. *Prices as of September 2026.*
+
+| Model | Developer | Params | Languages | Real-time | License | Best For | GitHub |
+|-------|-----------|--------|-----------|----------|---------|----------|--------|
+| **VibeVoice-Realtime-0.5B** | Microsoft | 0.5B | English (9 experimental) | Yes (~300ms) | MIT | Streaming TTS, 10-min robust generation, Qwen2.5 base, <300ms TTFA | <a href="https://github.com/microsoft/VibeVoice" rel="nofollow">🔗</a> |
+| **Qwen3-TTS** 🇨🇳 | Alibaba | — | 10 | Yes (streaming) | Apache 2.0 | Voice design, voice cloning, instruction control, multilingual | <a href="https://github.com/QwenLM/Qwen3-TTS" rel="nofollow">🔗</a> |
+| **Stability Audio 3.0** (small/medium) | Stability AI | — | Music/SFX | Yes | Apache 2.0 | Professional-grade music >6 min, open-weight small/medium variants | <a href="https://techcrunch.com/2026/05/20/stability-ai-release-a-new-audio-model-that-can-create-six-minute-songs/" rel="nofollow">🔗</a> |
+| **Sesame CSM** | Sesame AI Labs | — | English | Yes | Free | Conversational, emotionally expressive (4.7 MOS) | <a href="https://github.com/SesameAILabs/csm" rel="nofollow">🔗</a> |
+| **Chatterbox Multilingual v3** | Resemble AI | 0.5B (Llama backbone) | 25 | Yes | MIT | PerTh watermarking, improved speaker similarity, released 2026-06-10 | <a href="https://github.com/resemble-ai/chatterbox" rel="nofollow">🔗</a> |
+| **MisoTTS** | Miso Labs | 8B | — | Yes | Modified MIT | Emotive TTS, RVQ scales vocabulary, conditions on text + audio, released 2026-06-03 | <a href="https://huggingface.co/miso-labs/misoTTS" rel="nofollow">🔗</a> |
+| **ZONOS2** | Zyphra | 8B MoE | Multilingual | Yes | Apache 2.0 | First open-source MoE TTS, multilingual + code-switched, zero-shot voice cloning, ECAPA-TDNN speaker embeddings, released 2026-06-12 | <a href="https://huggingface.co/Zyphra/zonos-2" rel="nofollow">🔗</a> |
+| **Mistral Voxtral TTS** | Mistral AI | 4B | 9 | Yes | CC BY-NC 4.0 | 70ms latency, voice cloning from 3s audio, released 2026-06-18 | <a href="https://mistral.ai/news/voxtral-tts" rel="nofollow">🔗</a> |
+| **dots.tts** | RedNote (Xiaohongshu) | 2B | — | Yes | Apache 2.0 | Fully continuous AR TTS, 48kHz AudioVAE, no discrete tokens, released 2026-06 | <a href="https://github.com/rednote-hilab/dots.tts" rel="nofollow">🔗</a> |
+| **Kokoro-82M** | Kokoro | 82M | — | Yes | Apache 2.0 | Ultra-lightweight on-device TTS | <a href="https://huggingface.co/hexgrad/Kokoro-82M" rel="nofollow">🔗</a> |
+| **MOSS-TTS-Nano** | Fudan NLP | — | — | Yes | Apache 2.0 | Nano-scale TTS for edge deployment | <a href="https://github.com/OpenMOSS/MOSS-TTS" rel="nofollow">🔗</a> |
+| **IndexTTS-2** | IndexTeam | — | — | Yes | Apache 2.0 | Precise duration control + emotion for video dubbing | <a href="https://github.com/index-tts/IndexTTS" rel="nofollow">🔗</a> |
+| **Fish Audio S2 Pro** | Fish Audio | — | 80+ | Yes | Free (self-host) / API | High-fidelity cloning, studio-grade clarity | <a href="https://github.com/fishaudio/fish-speech" rel="nofollow">🔗</a> |
+| **Voxtral Realtime** (TTS) | Mistral AI | 4B | 13 | Yes | Apache 2.0 | Streaming ASR + TTS combined, 480ms delay | <a href="https://huggingface.co/mistralai/Voxtral-Realtime" rel="nofollow">🔗</a> |
+| **Whisper large-v3** (TTS use) | OpenAI | 1.5B | 100+ | No | MIT | Open-source multilingual baseline (primarily STT) | <a href="https://github.com/openai/whisper" rel="nofollow">🔗</a> |
 
 #### Speech-to-Text (STT / ASR)
 
 | Model | Developer | Languages | Real-time | Open Source | Pricing | Best For | GitHub |
 |-------|-----------|-----------|----------|-------------|---------|----------|--------|
 | **Ink-2** | Cartesia | 40+ | Yes (~100ms) | No | Credit-based | Real-time transcription model paired with Sonic-3.5 for voice-agent workflows; launched 2026-06-30 00:00 UTC | <a href="https://www.cartesia.ai/launch" rel="nofollow">🔗</a> |
-| **Gemini 3.5 Transcribe** ⭐ | Google | 85+ | Yes (live variant) | No | $2.00 / 1M input audio + $12.00 / 1M output text | "Most precise STT yet" — 2.6% avg WER (non-streaming), diarization + word-level timestamps; separate `gemini-3.5-transcribe` (unary) and `gemini-3.5-transcribe-live` (WebSocket); powers Gboard Rambler and Chrome extension; released 2026-08-26 00:00 UTC ⭐ | <a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe" rel="nofollow">🔗</a> |
+| **Gemini 3.5 Transcribe** ⭐ | Google | 85+ | Yes (live variant) | No | $2.00 / 1M input audio + $12.00 / 1M output text | "Most precise STT yet"; 2.6% avg WER (non-streaming), diarization + word-level timestamps; separate `gemini-3.5-transcribe` (unary) and `gemini-3.5-transcribe-live` (WebSocket); powers Gboard Rambler and Chrome extension; released 2026-08-26 00:00 UTC ⭐ | <a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe" rel="nofollow">🔗</a> |
 | **Muse Voice Transcribe** ⭐ | Meta Superintelligence Labs | 25 verified (70+ trained) | Yes (adaptive delay) | No (closed weights) | $3.00 / 1K audio minutes (~$0.18/hr) | First Meta real-time audio perception model; native streaming ASR + 20+ speaker diarization + endpointing in a single model; 3.1% WER on Artificial Analysis streaming STT (rank #1); powers Fn-key dictation in Meta AI Mac and voice input in Muse Code; released 2026-09-01 00:00 UTC ⭐ | <a href="https://research.meta.ai/blog/introducing-muse-voice-transcribe" rel="nofollow">🔗</a> |
 | **MAI-Transcribe-1.5** | Microsoft | 43 | Yes | No | API (Foundry) | SOTA on FLEURS; #3 Artificial Analysis; 5x faster than Gemini 3.1; keyword biasing; 1hr audio in <15s; released 2026-06-02 | — |
-| **Cohere Transcribe** | Cohere | 14 | No | Yes (Apache 2.0) | Free (self-host) / Model Vault | #1 HuggingFace Open ASR Leaderboard (5.42% WER); 2B Conformer; released 2026-03-26 |
+| **Cohere Transcribe** | Cohere | 14 | No | Yes (Apache 2.0) | Free (self-host) / Model Vault | #1 HuggingFace Open ASR Leaderboard (5.42% WER); 2B Conformer; released 2026-03-26 | <a href="https://huggingface.co/CohereLabs/cohere-transcribe-03-2026" rel="nofollow">🔗</a> |
 | **VibeVoice-ASR-7B** | Microsoft | 50+ | Yes (~15s for 60min audio) | Yes (MIT) | Free (self-host) | 60-min single-pass ASR; speaker diarization + timestamps; 50+ languages; structured Who/When/What output; released 2026-01-21; HuggingFace transformers integration 2026-03-06 | <a href="https://github.com/microsoft/VibeVoice" rel="nofollow">🔗</a> |
 | **Cohere Transcribe v2** | Cohere | 14 | Yes | Yes (Apache 2.0) | Free (self-host) | Real-time streaming STT; open-source; released 2026-05 | <a href="https://huggingface.co/CohereLabs/cohere-transcribe-03-2026" rel="nofollow">🔗</a> |
 | **Gladia Solaria-3** | Gladia | 5 (EU) | Yes | No | API | #1 on business audio; optimized for noisy/real-world European languages; released 2026-06-10 | — |
@@ -1638,7 +1724,7 @@ Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation,
 | **Grok STT** | xAI | 25+ | Yes | No | $0.10/hr (batch) / $0.20/hr (streaming) | Entity recognition (medical/legal/financial), diarization, multichannel, SOC 2 / HIPAA | — |
 | **Whisper large-v3** | OpenAI | 100+ | No | Yes (MIT) | $0.006/min (API) | Open-source multilingual baseline | <a href="https://github.com/openai/whisper" rel="nofollow">🔗</a> |
 | **GPT-4o Transcribe** | OpenAI | 50+ | Yes | No | $0.006/min | High-accuracy managed STT | — |
-| **GPT-4o-mini-transcribe** | OpenAI | 50+ | Yes | No | — | Cost-efficient managed STT | — |
+| **GPT-4o-mini-transcribe** | OpenAI | 50+ | Yes | No | $0.003/min | Cost-efficient managed STT | — |
 | **Deepgram Nova-3** | Deepgram | 36+ | Yes | No | $0.0043/min | Ultra-low latency, production STT | — |
 | **Deepgram Nova-3 Fast** | Deepgram | 36+ | Yes | No | — | Lowest-latency Deepgram tier | — |
 | **AssemblyAI Universal-2** | AssemblyAI | Multilingual | Yes | No | $0.0025/min | Accurate, feature-rich transcription | — |
@@ -1659,13 +1745,15 @@ Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation,
 | **Gemini 3.1 Flash TTS** | gemini-3-1-flash-tts | $18.30 | 70+ | ❌ |
 | **Alibaba** | qwen-audio-3.0-tts-plus | $27.59 | 16 | ✅ |
 | **SpeechifyAI** | simba-3.2 | $6–$10 | English | ✅ |
-| **Deepgram** | flux-tts | $45 (free until 2026-09-12) | English | ❌ |
-| **Cartesia** | sonic-3.5 | ~$39 | 40+ | ✅ (instant) |
+| **Deepgram** | flux-tts | $45 (free trial ended 2026-09-12) | English | ❌ |
+| **Cartesia** | sonic-3.6 | ~$39 (credit plans: Free $0, Pro $5, Startup $49, Scale $299/mo) | 40+ | ✅ (instant) |
 | **Deepgram Aura-2** | aura-2 | $30 | 7 | ❌ |
 | **Inworld** | realtime-tts-1.5-max | $35 | 100+ | ✅ |
 | **ElevenLabs** | flash-v2.5 | ~$60 (effective) | 32 | ✅ |
 | **MiniMax** | speech-2.8-turbo | $60 | 40+ | ✅ |
 | **OpenAI** | tts-1-hd | $30 | 57 | ❌ |
+| **OpenAI** | gpt-4o-mini-tts | $0.60 / 1M text tokens in + $12 / 1M audio tokens out (token-billed, not per char) | 57 | ❌ |
+
 #### Use-Case Recommendations
 
 | Use Case | Top Picks |
@@ -1681,7 +1769,7 @@ Text-to-speech (TTS) and speech-to-text (STT / ASR) models for voice generation,
 
 ### AI Safety & Guardrails 🛡️
 
-Tools and frameworks for detecting unsafe content, preventing prompt injection, validating outputs, and enforcing policy compliance in LLM-powered applications. *As of July 2026.*
+Tools and frameworks for detecting unsafe content, preventing prompt injection, validating outputs, and enforcing policy compliance in LLM-powered applications. *As of September 2026.*
 
 | Tool | Developer | Type | Open Source | Pricing | Best For | GitHub |
 |------|-----------|------|-------------|---------|----------|--------|
@@ -1692,8 +1780,8 @@ Tools and frameworks for detecting unsafe content, preventing prompt injection, 
 | Guardrails AI | Guardrails AI | Python validator framework | Yes | Free (OSS) | Output validation, PII detection, hallucination guards | <a href="https://github.com/guardrails-ai/guardrails" rel="nofollow">🔗</a> |
 | Amazon Bedrock Guardrails | AWS | Managed safety layer | No | Pay-per-use (AWS) | AWS-native, zero-ops compliance and content filtering | — |
 | ShieldGemma 2 | Google | Safety classifier (open weights) | Yes (open weights) | Free | Text safety (2B/9B/27B), image safety (4B) | — |
-| LLM Guard | Protect AI | Open-source middleware toolkit | Yes (MIT) | Free | PII + toxicity filtering; chains multiple scanners; drop-in middleware | <a href="https://github.com/protectai/llm-guard" rel="nofollow">🔗</a> |
-| Rebuff | Protect AI | Prompt injection detector | Yes | Free | Self-hardening anti-injection using vector memory | <a href="https://github.com/protectai/rebuff" rel="nofollow">🔗</a> |
+| LLM Guard ⚠️ | Protect AI | Open-source middleware toolkit | Yes (MIT) | Free | PII + toxicity filtering; chains multiple scanners; drop-in middleware. **Archived by owner 2026-07-09 — no longer actively developed or maintained.** | <a href="https://github.com/protectai/llm-guard" rel="nofollow">🔗</a> |
+| Rebuff ⚠️ | Protect AI | Prompt injection detector | Yes | Free | Self-hardening anti-injection using vector memory. **Archived (read-only); was already a prototype, "cannot provide 100% protection."** | <a href="https://github.com/protectai/rebuff" rel="nofollow">🔗</a> |
 | Lakera Guard | Lakera (Check Point) | Managed LLM security API | No | Free tier + Enterprise | Runtime LLM security, <50ms latency, PII + injection; Lakera is now a Check Point company | — |
 | **Sponsio** | Sponsio Labs | Runtime contract enforcement | Yes (Apache 2.0) | Free (OSS) | Deterministic agent safety; trajectory-level policy enforcement; <0.01ms per tool call; OWASP Agentic Top 10 bundles; released 2026-05-06 | <a href="https://github.com/SponsioLabs/Sponsio" rel="nofollow">🔗</a> |
 | **ToolShield** | CHATS-lab (ICML 2026) | Multi-turn safety defense | Yes (MIT) | Free | Training-free MCP tool guard; 30% attack reduction; plug-and-play for 5 coding agents | <a href="https://github.com/CHATS-lab/ToolShield" rel="nofollow">🔗</a> |
@@ -1709,7 +1797,7 @@ Tools and frameworks for detecting unsafe content, preventing prompt injection, 
 
 ### RAG Frameworks 🗂️
 
-Frameworks and libraries for building Retrieval-Augmented Generation (RAG) pipelines — connecting LLMs to external knowledge sources. *As of July 2026.*
+Frameworks and libraries for building Retrieval-Augmented Generation (RAG) pipelines that connect LLMs to external knowledge sources. *As of September 2026.*
 
 | Framework | Developer | Language | Key Features | Open Source | GitHub |
 |-----------|-----------|---------|--------------|-------------|--------|
@@ -1737,7 +1825,7 @@ Frameworks and libraries for building Retrieval-Augmented Generation (RAG) pipel
 
 ### Fine-tuning Platforms ⚙️
 
-Tools and platforms for adapting pre-trained LLMs to specific tasks or domains via supervised fine-tuning, RLHF, LoRA/QLoRA, and related methods. *Prices as of July 2026.*
+Tools and platforms for adapting pre-trained LLMs to specific tasks or domains via supervised fine-tuning, RLHF, LoRA/QLoRA, and related methods. *Prices as of September 2026.*
 
 | Platform | Type | Supported Models | Pricing | Best For | GitHub |
 |----------|------|-----------------|---------|----------|--------|
@@ -1747,9 +1835,9 @@ Tools and platforms for adapting pre-trained LLMs to specific tasks or domains v
 | Google Vertex AI | Managed cloud | Gemini 3.1 Pro/Flash, Gemma 4 | Gemini 3.1 Pro: $25/1M training tokens | GCP-native, Gemini model access | — |
 | SiliconFlow | Managed cloud | 100+ open-source models | Free tier + pay-per-use | Managed fine-tuning + inference; 3-step pipeline (upload→train→deploy); 2.3× faster than avg cloud; H100/H200/MI300 | <a href="https://siliconflow.com" rel="nofollow">🔗</a> |
 | **Unsloth Desktop** ⭐ | Desktop app (Mac/Windows/Linux) | 500+ models (GGUF, MLX, diffusion, audio) | Free (OSS, beta) | No-code local training + inference; successor to Unsloth Studio; released 2026-08-11 ⭐; v0.1.801-beta (2026-08-20 ⭐) adds auto compaction + remote/LAN access | <a href="https://github.com/unslothai/unsloth" rel="nofollow">🔗</a> |
-| **Arkor** | WlyZhang | TypeScript | Open-weight LLMs | Free (alpha) | TypeScript framework for fine-tuning; type-safe configs; local Studio; managed GPUs | <a href="https://github.com/WlyZhang/arkor" rel="nofollow">🔗</a> |
-| **Langtrain** | Langtrain | Python | 20+ open-source models | Free (public beta) | Sovereign AI platform; fine-tune, align, deploy on own infrastructure; no per-token cost | <a href="https://www.langtrain.xyz/" rel="nofollow">🔗</a> |
-| **Tuning Engines** | ShinyLaunch | Python | 100+ models | Free tier + paid | Unified AI control and governance layer; single OpenAI-compatible endpoint; fine-tuning + inference + guardrails | <a href="https://shinylaunch.com/product/tuning-engines" rel="nofollow">🔗</a> |
+| **Arkor** | TypeScript framework (WlyZhang) | Open-weight LLMs | Free (alpha) | TypeScript framework for fine-tuning; type-safe configs; local Studio; managed GPUs | <a href="https://github.com/WlyZhang/arkor" rel="nofollow">🔗</a> |
+| **Langtrain** | Python platform | 20+ open-source models | Free (public beta) | Sovereign AI platform; fine-tune, align, deploy on own infrastructure; no per-token cost | <a href="https://www.langtrain.xyz/" rel="nofollow">🔗</a> |
+| **Tuning Engines** | Python control layer (ShinyLaunch) | 100+ models | Free tier + paid | Unified AI control and governance layer; single OpenAI-compatible endpoint; fine-tuning + inference + guardrails | <a href="https://shinylaunch.com/product/tuning-engines" rel="nofollow">🔗</a> |
 | Predibase / LoRAX | Cloud + OSS server | Llama, Mistral, 50+ HF models | Free tier + per-GPU pricing | Multi-adapter serving: many LoRA adapters on one GPU | <a href="https://github.com/predibase/lorax" rel="nofollow">🔗</a> |
 | PEFT | Hugging Face | All Hugging Face models | Free | LoRA, QLoRA, prefix tuning, prompt tuning — full HF ecosystem | <a href="https://github.com/huggingface/peft" rel="nofollow">🔗</a> |
 | LLaMA-Factory | Community | 100+ models | Free | Web UI, low-code interface, beginner-friendly fine-tuning | <a href="https://github.com/hiyouga/LLaMA-Factory" rel="nofollow">🔗</a> |
@@ -1763,7 +1851,7 @@ Tools and platforms for adapting pre-trained LLMs to specific tasks or domains v
 
 ### Evaluation & Observability 📊
 
-Tools for tracing LLM calls, evaluating output quality, debugging RAG pipelines, and monitoring production AI systems. *Prices as of July 2026.*
+Tools for tracing LLM calls, evaluating output quality, debugging RAG pipelines, and monitoring production AI systems. *Prices as of September 2026.*
 
 | Tool | Developer | Type | Open Source | Pricing | Best For | GitHub |
 |------|-----------|------|-------------|---------|----------|--------|
@@ -1776,12 +1864,12 @@ Tools for tracing LLM calls, evaluating output quality, debugging RAG pipelines,
 | Ragas | Ragas | RAG evaluation framework | Yes | Free | RAG-specific metrics: faithfulness, recall, precision | <a href="https://github.com/explodinggradients/ragas" rel="nofollow">🔗</a> |
 | DeepEval | Confident AI | LLM evaluation framework | Yes | Free (OSS); cloud paid | 14+ built-in metrics, pytest-style eval runner, 50+ research-backed metrics, production anomaly detection | <a href="https://github.com/confident-ai/deepeval" rel="nofollow">🔗</a> |
 | W&B Weave | Weights & Biases | Tracing + evaluation toolkit | Yes (Apache 2.0) | Free (OSS); W&B cloud paid plans | @weave.op auto-tracing of LLM calls, rigorous evals, experimentation-to-production tracking | <a href="https://github.com/wandb/weave" rel="nofollow">🔗</a> |
-| **Laminar** | Open-source observability | Yes (MIT) | Free (OSS); managed platform paid | Rust-based; ultra-fast; OpenTelemetry-native; traces + evals + AI monitoring; YC S24 | <a href="https://github.com/lmnr-ai/lmnr" rel="nofollow">🔗</a> |
-| **Peekr** | Zero-config observability | Yes (MIT) | Free | Auto-instruments OpenAI/Anthropic/LiteLLM; claim-level hallucination detection; HIPAA/GDPR guardrails | <a href="https://github.com/ashwanijha04/peekr" rel="nofollow">🔗</a> |
-| **TraceMind** | Open-source eval + observability | Yes | Free | Self-hosted; automatic quality scoring; eval suites; regression alerts; hallucination detection | <a href="https://github.com/Aayush-engineer/TraceMind" rel="nofollow">🔗</a> |
+| **Laminar** | lmnr-ai | Open-source observability | Yes (MIT) | Free (OSS); managed platform paid | Rust-based; ultra-fast; OpenTelemetry-native; traces + evals + AI monitoring; YC S24 | <a href="https://github.com/lmnr-ai/lmnr" rel="nofollow">🔗</a> |
+| **Peekr** | ashwanijha04 | Zero-config observability | Yes (MIT) | Free | Auto-instruments OpenAI/Anthropic/LiteLLM; claim-level hallucination detection; HIPAA/GDPR guardrails | <a href="https://github.com/ashwanijha04/peekr" rel="nofollow">🔗</a> |
+| **TraceMind** | Aayush-engineer | Open-source eval + observability | Yes | Free | Self-hosted; automatic quality scoring; eval suites; regression alerts; hallucination detection | <a href="https://github.com/Aayush-engineer/TraceMind" rel="nofollow">🔗</a> |
 | **Agentic CLEAR** (ACL 2026) | IBM Research | Multi-level agent eval | Yes (OSS) | Free | Automated multi-level evaluation; dynamic issue discovery; MLflow/Langfuse integration | <a href="https://ibm.github.io/CLEAR/" rel="nofollow">🔗</a> |
-| **Styxx** | Cognitive observability | Yes (MIT) | Free | 9 cognometric instruments; hallucination/refusal/tool-call drift/goal-drift detection; per-step localization | <a href="https://github.com/fathom-lab/styxx" rel="nofollow">🔗</a> |
-| **Aether** | Local-first cognition debugger | Yes | Free | Chrome DevTools for AI; real-time reasoning tree inspection; VS Code extension; hallucination debugging | <a href="https://github.com/Samanyu-dev/Aether" rel="nofollow">🔗</a> |
+| **Styxx** | fathom-lab | Cognitive observability | Yes (MIT) | Free | 9 cognometric instruments; hallucination/refusal/tool-call drift/goal-drift detection; per-step localization | <a href="https://github.com/fathom-lab/styxx" rel="nofollow">🔗</a> |
+| **Aether** | Samanyu-dev | Local-first cognition debugger | Yes | Free | Chrome DevTools for AI; real-time reasoning tree inspection; VS Code extension; hallucination debugging | <a href="https://github.com/Samanyu-dev/Aether" rel="nofollow">🔗</a> |
 | **Dynatrace dt-evals** | Dynatrace | LLM/agent eval from traces | Yes (OSS) | Free (OSS); cloud paid | Eval from real GenAI traces; LLM judge; CI/CD integration; supports OpenAI/Anthropic/Google/AWS/Azure | <a href="https://www.dynatrace.com/news/blog/evaluate-llm-and-agent-quality-in-dynatrace-ai-observability/" rel="nofollow">🔗</a> |
 | **Currai** | Currai | AI observability platform | No | Paid | Prompt tracing; A/B testing; LLM evaluations; cost analytics; OpenTelemetry | — |
 | **tracesage** | Open-source | LangGraph observability | Yes (MIT) | Free | Local-first; interactive graph + timeline UI; MCP tool-source attribution; pytest fixture | <a href="https://github.com/kjgpta/tracesage" rel="nofollow">🔗</a> |
@@ -1816,11 +1904,11 @@ The <a href="https://modelcontextprotocol.io" rel="nofollow">Model Context Proto
 
 ### Agent Skills & Registries 🎯
 
-Modular capability packages that extend AI agents with specialized knowledge, workflows, and procedural instructions — without bloating model context.
+Modular capability packages that extend AI agents with specialized knowledge, workflows, and procedural instructions without bloating model context.
 
 #### skills.sh
 
-**<a href="https://skills.sh" rel="nofollow">skills.sh</a>** is the primary registry and package manager for Agent Skills — an open standard developed by Anthropic for packaging and distributing reusable agent capabilities. Skills follow a **progressive disclosure** pattern: agents load only a skill's name and description at startup, then pull full instructions only when a task matches, keeping context overhead minimal.
+**<a href="https://skills.sh" rel="nofollow">skills.sh</a>** is the primary registry and package manager for Agent Skills, an open standard developed by Anthropic for packaging and distributing reusable agent capabilities. Skills follow a **progressive disclosure** pattern: agents load only a skill's name and description at startup, then pull full instructions only when a task matches, keeping context overhead minimal.
 
 Vercel's official Agent Resources now publish installable skills for React, Next.js, AI SDK, design/UI, browser automation, deployment, commerce, and workflow use cases. Source: <a href="https://vercel.com/docs/agent-resources/skills" rel="nofollow">🔗</a>
 
@@ -1829,7 +1917,7 @@ Vercel's official Agent Resources now publish installable skills for React, Next
 |---------|--------|
 | **Standard** | Agent Skills (open, SKILL.md format) — developed by Anthropic, hosted on GitHub |
 | **Registry URL** | <a href="https://skills.sh" rel="nofollow">skills.sh</a> |
-| **Directory size** | 1,313,350+ skills listed (All Time leaderboard, 2026-08-24 ⭐); top skill at 3.1M installs |
+| **Directory size** | 1,461,594+ skills listed (All Time leaderboard, 2026-09-13 ⭐); top skill at 3.4M installs |
 | **Compatible agents** | Claude Code, Cursor, Windsurf, VS Code Copilot, Continue.dev, Zed, and any MCP-compatible agent |
 | **License** | Open (skills are author-licensed; spec is open standard) |
 
@@ -1837,7 +1925,7 @@ Vercel's official Agent Resources now publish installable skills for React, Next
 
 | Skill | Publisher | Category | Installs |
 |-------|-----------|----------|----------|
-| **find-skills** | vercel-labs/skills | Discovery | 3.1M |
+| **find-skills** | vercel-labs/skills | Discovery | 3.4M |
 | **grill-me** | mattpocock/skills | Code Review | 948.4K |
 | **frontend-design** | anthropics/skills | Design | 811.1K |
 | **grill-with-docs** | mattpocock/skills | Code Review | 807.9K |
@@ -1869,7 +1957,7 @@ Vercel's official Agent Resources now publish installable skills for React, Next
 
 ### Model Routers & Load Balancers 🔀
 
-Tools for routing LLM requests across multiple providers, models, and deployments — optimizing for cost, latency, quality, or reliability. *Prices as of July 2026.*
+Tools for routing LLM requests across multiple providers, models, and deployments, optimizing for cost, latency, quality, or reliability. *Prices as of September 2026.*
 
 | Tool | Developer | Key Features | Open Source | Pricing | GitHub |
 |------|-----------|-------------|-------------|---------|--------|
@@ -1884,11 +1972,12 @@ Tools for routing LLM requests across multiple providers, models, and deployment
 
 ### Small Language Models (SLMs) 📱
 
-Compact models designed for on-device inference, edge deployment, low-latency APIs, and resource-constrained environments. Generally defined as models under ~15B parameters. *Specs as of July 2026.*
+Compact models designed for on-device inference, edge deployment, low-latency APIs, and resource-constrained environments. Generally defined as models under ~15B parameters. *Specs as of September 2026.*
 
 | Model | Developer | Params | Context | License | Best For |
 |-------|-----------|--------|---------|---------|----------|
-| Phi-4 | Microsoft | 14B | 16K | MIT | Reasoning, math, code — STEM benchmark leader at class size |
+| **MiniCPM5-2B** ⭐ | OpenBMB | 2.5B dense | 128K | Apache 2.0 | On-device agents; 53.9 avg over 34 benchmarks vs 51.1 for Qwen3.5-4B (vendor eval); XML-style tool calling; deep-thinking SFT + RL/on-policy distillation from 16 expert models; released 2026-09-08 ⭐ |
+| Phi-4 | Microsoft | 14B | 16K | MIT | Reasoning, math, code; STEM benchmark leader at class size |
 | Phi-4-mini | Microsoft | 3.8B | 128K | MIT | On-device STEM reasoning with long context |
 | Phi-4-multimodal | Microsoft | 5.6B | 128K | MIT | Vision + audio + text multimodal, edge deployment |
 | Gemma 4 31B | Google | 31B dense | 256K | Apache 2.0 | Multimodal (text+image), hybrid-thinking, open-weight reasoning |
@@ -1933,6 +2022,7 @@ Compact models designed for on-device inference, edge deployment, low-latency AP
 - Danube 3: <a href="https://github.com/h2oai/h2o-danube3" rel="nofollow">🔗</a>
 - MobileMoE: <a href="https://github.com/UCBerkeley-MobileMoE/MobileMoE" rel="nofollow">🔗</a>
 - SLM-10M: <a href="https://huggingface.co/liodon-ai/slm-10m" rel="nofollow">🔗</a>
+- MiniCPM5-2B: <a href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="nofollow">🔗</a>
 
 
 ---
@@ -1966,15 +2056,15 @@ A beginner-friendly introduction to AI models and how to start using them effect
 
 | Task | Free Option | Premium Option |
 |------|-------------|----------------|
-| **Chat** | Llama 4 (self-hosted) | Claude Fable 5, GPT-5.5 Instant |
-| **Coding** | GLM-5.2, Qwen3-Coder (self-hosted) | Claude Opus 5 (96.0% SWE-bench Verified), Claude Fable 5 |
-| **Reasoning** | DeepSeek-R1 | Gemini 3 Deep Think, GPT-5.5 Pro |
-| **Long docs** | Llama 4 Scout | Gemini 3 Flash |
-| **Vision** | Llama 4 Maverick | GPT-5.5, Gemini 3.1 Pro |
+| **Chat** | DeepSeek-V4.1-Flash, Llama 4 (self-hosted) | GPT-6 Astra, Claude Fable 5.1 |
+| **Coding** | GLM-5.2, Qwen3-Coder, Kimi K2.7 Code (self-hosted) | Claude Opus 5 (96.0% SWE-bench Verified), Claude Fable 5.1, Claude Sonnet 5 ($2/$10) |
+| **Reasoning** | DeepSeek-R1, GLM-5.2 (99.2% AIME 2026) | GPT-6 Astra (96.0% GPQA Diamond, 97.6% FrontierMath Tier 4), GPT-5.5 Pro |
+| **Long docs** | DeepSeek-V4.1-Flash (1M, self-hosted) | GPT-6 Astra (1.05M), Claude Opus 5 (1M), Gemini 3.1 Pro (1M) |
+| **Vision** | Meta Muse Glimmer 30B, Llama 4 Maverick | GPT-6 Astra (87% MMMU-Pro), Gemini 3.1 Pro |
 
 ### Free Models & APIs for Vibe Coding 💻
 
-Vibe coding — describing what you want in natural language and letting AI generate the code — has exploded in 2026. The ecosystem splits into two tracks: **free AI APIs** you plug into your own editor/agent, and **free vibe coding IDEs/platforms** that bundle everything together.
+Vibe coding, where you describe what you want in plain language and let the model write the code, has exploded in 2026. The ecosystem splits into two tracks: **free AI APIs** you plug into your own editor/agent, and **free vibe coding IDEs/platforms** that bundle everything together.
 
 #### Free AI APIs for Coding
 
@@ -1996,7 +2086,7 @@ These are the raw API endpoints you can use in tools like Cursor (BYOK), Cline, 
 |-------|------|--------------|----------|
 | **Cursor** | AI IDE | Agent Mode, Composer 2, multi-agent workspace | Professional development |
 | **Cline** | VS Code Extension | Open-source, BYOK/Ollama, MCP tools | Self-hosted, unlimited local LLM |
-| **Windsurf (now Devin Desktop)** | AI IDE | Cascade agent, live browser preview | IDE with browser integration |
+| **Windsurf (now Devin Desktop)** | AI IDE | Rebranded 2026-06-02; Devin Local agent (Cascade retired 2026-07-01), live browser preview | IDE with browser integration |
 | **OpenHands** | Docker Agent | Self-hosted, local LLM support, full SDLC | Unlimited local development |
 | **bolt.diy** | Browser IDE | 19+ LLM providers, Ollama, full-stack apps | Free web app building |
 | **Open Interpreter** | CLI | Natural language → code, local LLM | Simple local automation |
@@ -2008,7 +2098,7 @@ Google's **Chrome DevTools MCP** connects AI agents directly to Chrome for debug
 - Run Lighthouse audits, capture performance traces, inspect network requests
 - Works with Claude Code, Cursor, Copilot via MCP
 - Supports BYOK/local LLMs through MCP clients
-- <a href="https://github.com/mcp/chromedevtools" rel="nofollow">GitHub</a> | 37,783+ stars
+- <a href="https://github.com/mcp/chromedevtools" rel="nofollow">GitHub</a> | 51,800+ stars (2026-09-13)
 
 #### Cloudflare Browser Run
 
@@ -2073,8 +2163,8 @@ For installation and usage instructions, refer to the <a href="https://ollama.co
 | Hardware | Good starting point | Notes |
 |----------|---------------------|------|
 | **Consumer GPU (24-32 GB VRAM)** | 7B-32B quantized | e.g., RTX 5090 (32 GB), RTX 4090, RTX 3090 - great for chat/coding |
-| **Pro GPU (48–80 GB VRAM)** | 14B–70B quantized | e.g., A6000, A100 — coding agents, longer contexts |
-| **Multi-GPU (160+ GB VRAM)** | 70B+ quantized | e.g., 2×A100 — larger open-source models |
+| **Pro GPU (48-80 GB VRAM)** | 14B-70B quantized | e.g., A6000, A100; coding agents, longer contexts |
+| **Multi-GPU (160+ GB VRAM)** | 70B+ quantized | e.g., 2×A100; larger open-source models |
 | **CPU-only (32–64 GB RAM)** | 7B–14B quantized | Slower but viable for offline chat; keep context moderate |
 
 #### Deployment Options
@@ -2095,9 +2185,9 @@ Comprehensive pricing comparisons and cost calculations.
 | Tier | Price Range | Models |
 |------|-------------|--------|
 | 🆓 **Free** | $0 | Self-hosted, free tiers |
-| 💸 **Budget** | $0.025 - $0.50/1M | Gemini 3.1 Flash-Lite, GPT-4.1 nano, GLM-4.7-FlashX, GPT-5.4 nano, GPT-5.6 Luna, DeepSeek V4-Flash (off-peak), Grok 4 Fast (aliased to 4.3) |
+| 💸 **Budget** | $0.025 - $0.50/1M | Mercury 2.5 Preview, GLM-5.3-Flash, Gemini 3.1 Flash-Lite, GPT-4.1 nano, GLM-4.7-FlashX, GPT-5.4 nano, GPT-5.6 Luna, DeepSeek V4.1-Flash (off-peak), Grok 4 Fast (aliased to 4.3) |
 | 💰 **Mid-range** | $0.60 - $15.00/1M | GPT-5.4 mini, Claude Haiku 4.5, Kimi K2.6, Sonar, GLM-5.3, GPT-5.4, Claude Sonnet 5, Claude Opus 5, Grok 4.3, Grok 4.6, Qwen 3.8 |
-| 💎 **Premium** | $15.00 - $600.00/1M | Claude Fable 5, GPT-5.5 Pro, Claude Opus 4.8, Claude Opus 4.7, o1-Pro |
+| 💎 **Premium** | $15.00 - $600.00/1M | GPT-6 Astra, Claude Fable 5.1, Claude Fable 5, Sakana Fugu Ultra v2.0, GPT-5.5 Pro, Claude Opus 4.8, Claude Opus 4.7, o1-Pro |
 
 #### Subscription Pricing (Monthly, USD)
 
@@ -2105,7 +2195,7 @@ Comprehensive pricing comparisons and cost calculations.
 
 | Product | Plans (USD) | Notes | Official Source |
 |--------|-------------|-------|:---:|
-| **ChatGPT** | Go **$8**, Plus **$20**, Pro **$200**, Business **$25/seat** (annual) or **$30/seat** (monthly), Enterprise (contact sales) | Consumer prices are US-listed; Go is localized in some markets | <a href="https://openai.com/index/introducing-chatgpt-go/" rel="nofollow">🔗</a> |
+| **ChatGPT** ⭐ | Go **$8**, Plus **$20**, Pro **$100** or **$200**, Business **$25/seat** (annual) or **$30/seat** (monthly), Enterprise (contact sales) | Two distinct Pro tiers since 2026-04-09 (both labeled "Pro" in-app); GPT-6 Astra included on both Pro tiers, Business, and Enterprise (Pro $200: 200 msgs/week; Pro $100: 50 msgs/week shared); Plus gets Astra only in Work/Codex; consumer prices are US-listed, Go localized in some markets | <a href="https://openai.com/chatgpt/pricing/" rel="nofollow">🔗</a> |
 | **Claude** | Pro **$20**, Max **$100** (5×) or **$200** (20×), Team/Enterprise (see pricing) | Prices shown exclude applicable taxes; availability varies by region | <a href="https://www.anthropic.com/max" rel="nofollow">🔗</a> |
 | **Google AI (Gemini)** | Free, Plus **$4.99**, Pro **$19.99**, Ultra **$99.99** (5× limits / 20TB storage) or **$200** (20× limits / 20TB storage) | US pricing; Plus price dropped from $7.99 on June 8, 2026 with storage doubled to 400GB; Ultra reduced from $249.99 at I/O 2026; $99.99 tier added with Gemini 3.5 Flash integration and Antigravity priority access | <a href="https://blog.google/products-and-platforms/products/google-one/google-ai-ultra/" rel="nofollow">🔗</a> |
 | **Perplexity** | Free, Pro **$20**, Max **$200** ($2,000/yr annual), Enterprise (contact sales) | Max includes unlimited Labs and Perplexity Computer credits; annual Max billing is web only | <a href="https://www.perplexity.ai/hub/pricing" rel="nofollow">🔗</a> |
@@ -2116,11 +2206,14 @@ Comprehensive pricing comparisons and cost calculations.
 | Tool | Plans (USD) | Notes | Official Source |
 |------|-------------|-------|:---:|
 | **GitHub Copilot** | Free **$0**, Pro **$10** base + **$5** monthly bundled AI Credits, Pro+ **$39** base + **$31** bundled AI Credits, Business **$19/user**, Enterprise **$39/user** | Usage-based billing since June 1, 2026; chat, agent mode, code review, cloud agent, CLI, and apps draw from GitHub AI Credits | <a href="https://github.com/features/copilot/plans" rel="nofollow">🔗</a> |
+| **Claude Code** | Pro **$20**, Max **$100** (5×) or **$200** (20×), Team/Enterprise (see pricing) | Interactive Claude Code included in the Claude subscription; Agent SDK, `claude -p` and GitHub Actions bill against separate metered credits since 2026-06-15 | <a href="https://www.anthropic.com/max" rel="nofollow">🔗</a> |
+| **Devin Desktop (formerly Windsurf)** | Free (light quota), Pro **$20**, Teams from **$40** flex seat or **$80** full user, Max **$200** | Quota-based plans since March 2026; rebranded by Cognition 2026-06-02 | <a href="https://devin.ai/pricing" rel="nofollow">🔗</a> |
+| **JetBrains AI (AI Assistant + Junie)** | AI Pro **$10/mo**, AI Ultimate **$249/yr**; included in All Products Pack | Junie GA 2026-06-17; BYOK and local models supported | <a href="https://www.jetbrains.com/ai-ides/buy/" rel="nofollow">🔗</a> |
 | **Cursor** | Hobby **$0**, Pro **$20**, Pro+ (3× usage) and Ultra (20× usage) tiers, Teams **$40/user**, Enterprise (contact sales) | Paid plans draw from monthly credit pools; individual tiers differ by usage multiplier | <a href="https://cursor.com/pricing" rel="nofollow">🔗</a> |
 
 #### Model Pricing Comparison
 
-Comparative pricing across the cheapest official public APIs verified in this pass. Only providers and models rechecked against current official pricing pages are included below. As of 2026-09-02 22:30 UTC.
+Comparative pricing across the cheapest official public APIs verified in this pass. Only providers and models rechecked against current official pricing pages are included below. As of 2026-09-13 16:30 UTC.
 
 | Model | Input | Output | Cached Input | Best For | Source |
 |-------|-------|--------|--------------|----------|--------|
@@ -2129,25 +2222,27 @@ Comparative pricing across the cheapest official public APIs verified in this pa
 | **GPT OSS 20B** (Groq) | $0.075 | $0.30 | $0.0375 | Cheap open-weight routing and agents | <a href="https://groq.com/pricing" rel="nofollow">🔗</a> |
 | **Gemini 2.5 Flash-Lite** | $0.10 | $0.40 | $0.01 | Cheapest verified multimodal API with an always-on free tier | <a href="https://ai.google.dev/gemini-api/docs/pricing" rel="nofollow">🔗</a> |
 | **Gemini 3.7 / 3.8 Flash** ⭐ | $0.75 (intro through 2026-12-31) | $3.75 (intro) | $0.075 | 1M context; coding + agentic workhorse; 3.8 Flash released 2026-09-02 ⭐ | <a href="https://ai.google.dev/gemini-api/docs/pricing" rel="nofollow">🔗</a> |
-| **DeepSeek-V4-Flash** | $0.22 off-peak / $0.44 peak | $0.66 off-peak / $1.32 peak | $0.007 - $0.014 (hit) | Strong price/performance for long-context work; peak hours 01:00-04:00 and 06:00-10:00 UTC weekdays | <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">🔗</a> |
+| **DeepSeek-V4.1-Flash** ⭐ | $0.15 off-peak / $0.30 peak | $0.60 off-peak / $1.20 peak | $0.003 - $0.006 (hit) | Strong price/performance for long-context work; supersedes V4-Flash (2026-09-10); peak hours 01:00-04:00 and 06:00-10:00 UTC weekdays | <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="nofollow">🔗</a> |
 | **Mistral Small 4** | $0.15 | $0.60 | — | Low-cost coding and multimodal work | <a href="https://docs.mistral.ai/models/model-cards/mistral-small-4-0-26-03" rel="nofollow">🔗</a> |
 | **Command R** (Cohere) | $0.15 | $0.60 | — | RAG and tool use | <a href="https://docs.cohere.com/docs/command-r" rel="nofollow">🔗</a> |
 | **GPT-5.4 nano** | $0.20 | $1.25 | $0.02 | OpenAI lowest-cost standard model | <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a> |
 | **Claude Haiku 4.5** | $1.00 | $5.00 | $0.10 (read) | Lowest-cost Claude model | <a href="https://claude.com/pricing" rel="nofollow">🔗</a> |
 | **GPT-5.6 Luna** ⭐ | $0.20 | $1.20 | $0.02 | Cheapest current GPT-5.6 tier; price cut 2026-07-30 ⭐ | <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a> |
 | **Kimi K3** ⭐ | $3.00 | $15.00 | $0.30 (hit, 90% cached) | Open-weight frontier model; weights released 2026-07-27 ⭐ under the Kimi K3 License (104B active params); 2.8T MoE, 1M context, native vision | <a href="https://www.kimi.com/blog/kimi-k3" rel="nofollow">🔗</a> |
-| **Meta Muse Spark 1.2** ⭐ | $1.25 | $4.25 | — | Closed-weights frontier multimodal reasoning; global Meta Model API expansion 2026-08-05 ⭐ | <a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api" rel="nofollow">🔗</a> |
+| **Meta Muse Spark 1.3** ⭐ | $1.25 | $4.25 | $0.15 (hit) | Agentic coding update to 1.2; ~20% fewer tool calls, ~25% fewer tokens; released 2026-09-02 00:00 UTC ⭐ | <a href="https://research.meta.ai/blog/introducing-muse-spark-1-3" rel="nofollow">🔗</a> |
 | **Grok 4.6** ⭐ | $2.00 (<200K) / $4.00 (200K+) | $6.00 (<200K) / $12.00 (200K+) | $0.50 (hit) | xAI flagship (2026-08-12 ⭐); 500K context; requests reaching 200K prompt tokens bill at the higher tier | <a href="https://docs.x.ai/developers/pricing" rel="nofollow">🔗</a> |
+| **GPT-6 Astra** ⭐ | $10.00 | $50.00 | $1.00 (hit) / $12.50 (cache write) | 1.05M context; 96.0% GPQA Diamond; staged rollout Pro/Business/Enterprise/API first; released 2026-09-03 00:00 UTC ⭐ | <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a> |
 | **Grok 4.3** | $1.25 | $2.50 | $0.20 | xAI mid-tier at the current public rate card | <a href="https://docs.x.ai/developers/pricing" rel="nofollow">🔗</a> |
 | **Qwen 3.8** ⭐ | $2.00 | $6.00 | — | GA on Alibaba Cloud Model Studio 2026-08-03 ⭐; open checkpoint Qwen3.8-2.4T-A95B on Hugging Face | <a href="https://www.alibabacloud.com/help/en/model-studio/models" rel="nofollow">🔗</a> |
-| **GLM-5.3** ⭐ | $1.40 | $4.40 | — | Zhipu flagship (2026-08-14 ⭐); open weights pending ~2026-08-28 | <a href="https://docs.z.ai/" rel="nofollow">🔗</a> |
+| **GLM-5.3** ⭐ | $1.40 | $4.40 | — | Zhipu flagship (2026-08-14 ⭐); open weights released 2026-08-28 ⭐ (custom GLM-5.3 license) | <a href="https://docs.z.ai/" rel="nofollow">🔗</a> |
+| **GLM-5.3-Flash** ⭐ | $0.15 | $0.50 | — | First natively multimodal GLM-5 (text/image/video), 320B/18B MoE, 1M context, MIT weights; released 2026-08-26 ⭐ | <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">🔗</a> |
 | **Claude Sonnet 5** | $2.00 | $10.00 | $0.20 (read) | $2/$10 intro pricing made permanent; planned 2026-09-01 increase cancelled | <a href="https://claude.com/pricing" rel="nofollow">🔗</a> |
 | **Claude Fable 5.1** ⭐ | $10.00 | $50.00 | $0.25 (read, 75% cut) | Mythos-class update; cache reads $1.00 → $0.25; June 2026 cutoff; released 2026-09-01 00:00 UTC ⭐ | <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1" rel="nofollow">🔗</a> |
 
 
 #### Self-Hosting vs API (Monthly)
 
-| Usage Level | Self-Host (A100) | API (GPT-5) | Winner |
+| Usage Level | Self-Host (A100) | API (~$10/1M blended, e.g. GPT-5.5) | Winner |
 |-------------|------------------|-------------|--------|
 | **Light** (1M tokens) | $300 (rental) | $10 | API |
 | **Medium** (100M tokens) | $300 | $1,000 | Self-host |
@@ -2173,10 +2268,10 @@ Definitions of common terms used throughout the documentation.
 | **Attention Mechanism** | Neural network component focusing on relevant input parts |
 | **Benchmark** | Standardized test measuring model performance |
 | **Chain-of-Thought (CoT)** | Prompting technique showing step-by-step reasoning |
+| **Computer Use** | An agent driving a real desktop or browser through screenshots, mouse and keyboard rather than an API |
 | **Diffusion LLM (dLLM)** | LLM that generates and refines text in parallel via denoising passes instead of left-to-right autoregressive decoding (e.g. Mercury 2.5 Preview, Celeris-1) |
 | **dLLM** | See Diffusion LLM |
 | **Diarization** | Identifying and labelling distinct speakers in an audio stream (e.g. Muse Voice Transcribe handles 20+ speakers) |
-| **Watermark** | An invisible numerical signal embedded in model output to help identify AI-generated text; Anthropic applies it to Claude models released after 2026-08-02 per the EU AI Act |
 
 #### F-L
 
@@ -2198,6 +2293,8 @@ Definitions of common terms used throughout the documentation.
 | **Multimodal** | Processing multiple input types |
 | **Open Weights** | Model whose trained parameters are publicly downloadable, though the license may restrict use |
 | **Prompt Caching** | Billing previously processed input tokens at a discounted cache-hit rate |
+| **Peak / Off-peak Pricing** | Time-of-day API rates; DeepSeek bills 50% less outside its 01:00-04:00 and 06:00-10:00 UTC peak windows |
+| **Reasoning Effort** | API knob (low / medium / high / xhigh / max) that sets how many thinking tokens a model spends before answering; benchmark scores are usually quoted at a named effort level |
 | **RAG** | Retrieval-Augmented Generation |
 
 #### S-Z
@@ -2209,6 +2306,7 @@ Definitions of common terms used throughout the documentation.
 | **SWE-bench** | Benchmark for real GitHub issue resolution |
 | **Token** | Basic unit of text processing |
 | **VRAM** | GPU memory for model storage |
+| **Watermark** | An invisible numerical signal embedded in model output to help identify AI-generated text; Anthropic applies it to Claude models released after 2026-08-02 per the EU AI Act |
 
 ### Comparison Tables 📊
 
@@ -2218,13 +2316,18 @@ Side-by-side comparisons of AI models sorted by various criteria.
 
 | 🏢 Company | 🤖 Model | 📦 Version | 📅 Release Date | 🔄 Latest Updated | 💻 Coding | 📊 Benchmarks | 💰 Price | 🖥️ Self-Host | 🔗 Official Site |
 |:---:|---|---|---|---|:---:|---|---|:---:|:---:|
+| 🐡 Sakana AI | Fugu | Ultra v2.0 / Max v1.0 | 2026-09-11 00:00 UTC | 2026-09-11 00:00 UTC ⭐ | ✅ | Dynamically routes across a pool of frontier/specialist models; 1M context; 74.3% DeepSWE; not available in EU/EEA | $5.00 / $30.00 (Ultra v2) | ❌ | <a href="https://sakana.ai/fugu-release/" rel="nofollow">🔗</a> |
+| 🔬 DeepSeek | DeepSeek | V4.1-Flash | 2026-09-10 00:00 UTC | 2026-09-10 00:00 UTC ⭐ | ✅ | 552B MoE Causal Encoder-Decoder (8B/16B active); native multimodal; supersedes V4-Flash/Vision-Exp; MIT open weights | $0.15 / $0.60 (off-peak) | ✅ | <a href="https://api-docs.deepseek.com/news/news260910/" rel="nofollow">🔗</a> |
+| 🤖 OpenAI | GPT-6 | Astra | 2026-09-03 00:00 UTC | 2026-09-03 00:00 UTC ⭐ | — | GPQA Diamond 96.0%; DeepSWE v1.1 74.1%; FrontierMath Tier 4 v2 97.6%; 1.05M context | $10.00 / $50.00 | ❌ | <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a> |
+| 🦙 Meta | Muse Spark | 1.3 | 2026-09-02 00:00 UTC | 2026-09-02 00:00 UTC ⭐ | ✅ | Agentic coding update to 1.2; ~20% fewer tool calls, ~25% fewer tokens | $1.25 / $4.25 | ❌ | <a href="https://research.meta.ai/blog/introducing-muse-spark-1-3" rel="nofollow">🔗</a> |
 | 🚀 xAI | Grok | 4.6 | 2026-08-12 00:00 UTC | 2026-08-12 00:00 UTC ⭐ | ✅ | Frontier agentic model; 500K context; tiered $2/$6 (<200K) and $4/$12 above | $2.00 / $6.00 | ❌ | <a href="https://x.ai/news/grok-4-6" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini 3.8 Flash | Flash | 2026-09-02 00:00 UTC | 2026-09-02 00:00 UTC ⭐ | ✅ | Successor to 3.7 Flash; same introductory $0.75/$3.75 through 2026-12-31; 1M context, 64K output, three effort levels; **3.8 Flash Cyber** restricted to Fairwind Program | $0.75 / $3.75 (intro) | ❌ | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude | Fable 5.1 / Mythos 5.1 | 2026-09-01 00:00 UTC | 2026-09-01 00:00 UTC ⭐ | ✅ | Mythos-class update; 75% cache-read price cut ($0.25/MTok); 52.6% Terminal-Bench-Science; 55.8% Terminal-Bench 4.0 (Mythos 60.9%); 1M context; Mythos restricted to Glasswing/CVP/LSVP | $10.00 / $50.00 | ❌ | <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1" rel="nofollow">🔗</a> |
 | 🦙 Meta | Muse Voice Transcribe | — | 2026-09-01 00:00 UTC | 2026-09-01 00:00 UTC ⭐ | — | First real-time audio perception model; streaming ASR + 20+ speaker diarization + endpointing; 3.1% WER (AA rank #1); 25 verified languages; $0.18/audio hour | $3.00 / 1K minutes | ❌ | <a href="https://research.meta.ai/blog/introducing-muse-voice-transcribe" rel="nofollow">🔗</a> |
 | 🧪 Inception Labs | Mercury | 2.5 Preview | 2026-08-31 00:00 UTC | 2026-08-31 00:00 UTC ⭐ | — | Diffusion reasoning LLM; 260K context; ~1,107 tok/s output; OpenAI-compatible; tool use + structured output | $0.04 / $0.15 | ❌ | <a href="https://openrouter.ai/inception/mercury-2.5-preview" rel="nofollow">🔗</a> |
 | 🇨🇳 Tencent | Hy4 preview | — | 2026-08-28 00:00 UTC | 2026-08-28 00:00 UTC ⭐ | ✅ | 770B/49B MoE; 1M context; Gated DeepSeek Sparse Attention; Apache 2.0 open weights on Hugging Face, ModelScope, GitHub | Open weights (Apache 2.0) | ✅ | <a href="https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview" rel="nofollow">🔗</a> |
-| 🇨🇳 Zhipu AI | GLM | 5.3 | 2026-08-14 00:00 UTC | 2026-08-14 00:00 UTC ⭐ | ✅ | ~50% gain over GLM-5.2 on Z.ai Code Bench; open weights pending ~2026-08-28 | $1.40 / $4.40 | ❌ | <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a> |
+| 🇨🇳 Zhipu AI | GLM | 5.3 | 2026-08-14 00:00 UTC | 2026-08-14 00:00 UTC ⭐ | ✅ | ~50% gain over GLM-5.2 on Z.ai Code Bench; open weights released 2026-08-28 (custom license) | $1.40 / $4.40 | ✅ | <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a> |
+| 🇨🇳 Zhipu AI | GLM | 5.3-Flash | 2026-08-26 00:00 UTC | 2026-08-26 00:00 UTC ⭐ | ✅ | First natively multimodal GLM-5 (text/image/video); 320B/18B MoE; 1M context; MIT weights; DeepSWE 63.4 (vendor) | $0.15 / $0.50 | ✅ | <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini 3.7 | Flash | 2026-08-13 00:00 UTC | 2026-08-13 00:00 UTC ⭐ | ✅ | HLE-Verified 53.6%; intro $0.75/$3.75 through 2026-12-31 | $0.75 / $3.75 (intro) | ❌ | <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> |
 | 🇨🇳 Alibaba | Qwen3.8-Max | GA | 2026-08-03 00:00 UTC | 2026-08-03 00:00 UTC ⭐ | ✅ | GPQA 92.6%, SWE-bench Pro 67.7%; open 2.4T-A95B checkpoint on HF | $2.00 / $6.00 | ✅ | <a href="https://www.alibabacloud.com/help/en/model-studio/models" rel="nofollow">🔗</a> |
 | 🦙 Meta | Muse Spark | 1.2 | 2026-08-05 00:00 UTC | 2026-08-05 00:00 UTC ⭐ | ✅ | Terminal-Bench 2.1 82.9%; global Meta Model API | $1.25 / $4.25 | ❌ | <a href="https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2" rel="nofollow">🔗</a> |
@@ -2233,14 +2336,14 @@ Side-by-side comparisons of AI models sorted by various criteria.
 | 🌙 Moonshot AI | Kimi | K3 open weights | 2026-07-16 00:00 UTC | 2026-07-27 00:00 UTC ⭐ | ✅ | Weights on Hugging Face under Kimi K3 License; 2.8T / 104B active | $3.00 / $15.00 | ✅ | <a href="https://www.kimi.com/blog/kimi-k3" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude | Fable 5 redeployed | 2026-06-09 00:00 UTC | 2026-07-01 00:00 UTC | ✅ | SWE-bench 95.0% | $10.00 / $50.00 | ❌ | <a href="https://www.anthropic.com/news/redeploying-fable-5" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude | Sonnet 5 | 2026-06-30 00:00 UTC | 2026-06-30 00:00 UTC | ✅ | SWE-bench 92.4%, SWE-bench Pro 63.2%, HLE 57.4% with tools | $2.00 / $10.00 intro | ❌ | <a href="https://www.anthropic.com/news/claude-sonnet-5" rel="nofollow">🔗</a> |
-| 🤖 OpenAI | GPT-5.6 | Sol / Terra / Luna | 2026-07-09 00:00 UTC | 2026-07-09 00:00 UTC | ✅ | General availability; Sol $5/$30, Terra $2.50/$15, Luna $1/$6 | ❌ | <a href="https://openai.com/index/gpt-5-6/" rel="nofollow">🔗</a> |
-| 🇨🇳 Moonshot AI | Kimi | K3 | 2026-07-16 00:00 UTC | 2026-07-16 00:00 UTC | ✅ | 2.8T MoE open-weight frontier; 1M context; $3.00/$15.00; 90% cache-hit discount | ✅ | <a href="https://www.kimi.com/blog/kimi-k3" rel="nofollow">🔗</a> |
-| 🇨🇳 Meta | Meta | Muse Spark 1.1 | 2026-07-09 00:00 UTC | 2026-07-09 00:00 UTC | ✅ | Closed-weights frontier multimodal reasoning; agentic tool and computer use; 1M context; API-only | ❌ | <a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api" rel="nofollow">🔗</a> |
-| 🚀 xAI | Grok | 4.5 | 2026-07-08 00:00 UTC | 2026-07-08 00:00 UTC | ✅ | New frontier multimodal LLM; 500K context; $2.00/$6.00 | ❌ | <a href="https://docs.x.ai/developers/models/grok-4.5" rel="nofollow">🔗</a> |
-| 🤖 OpenAI | GPT-Live | 1 / 1 mini | 2026-07-08 00:00 UTC | 2026-07-08 00:00 UTC | — | Full-duplex voice models powering ChatGPT Voice; GPT-5.5 backend; API pending | ❌ | <a href="https://openai.com/index/introducing-gpt-live/" rel="nofollow">🔗</a> |
-| 🇨🇳 MiniMax | M2 / M2.1 | Open-source | 2026-07-02 00:00 UTC | 2026-07-02 00:00 UTC | ✅ | 230B/10B active MoE, 1M context, Apache 2.0 | ✅ | <a href="https://www.minimax.io/news/minimax-m2" rel="nofollow">🔗</a> |
-| 🌐 Google DeepMind | Gemini Omni Flash | — | 2026-06-30 00:00 UTC | 2026-06-30 00:00 UTC | ✅ | $0.10/s video; any-to-any multimodal | ❌ | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/" rel="nofollow">🔗</a> |
-| 🌐 Google DeepMind | Nano Banana 2 Lite | — | 2026-06-30 00:00 UTC | 2026-06-30 00:00 UTC | — | $0.034/1K images; 4s generation | ❌ | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/" rel="nofollow">🔗</a> |
+| 🤖 OpenAI | GPT-5.6 | Sol / Terra / Luna | 2026-07-09 00:00 UTC | 2026-07-09 00:00 UTC | ✅ | General availability | Sol $5/$30, Terra $2.50/$15, Luna $1/$6 | ❌ | <a href="https://openai.com/index/gpt-5-6/" rel="nofollow">🔗</a> |
+| 🇨🇳 Moonshot AI | Kimi | K3 | 2026-07-16 00:00 UTC | 2026-07-16 00:00 UTC | ✅ | 2.8T MoE open-weight frontier; 1M context; $3.00/$15.00; 90% cache-hit discount | — | ✅ | <a href="https://www.kimi.com/blog/kimi-k3" rel="nofollow">🔗</a> |
+| 🇨🇳 Meta | Meta | Muse Spark 1.1 | 2026-07-09 00:00 UTC | 2026-07-09 00:00 UTC | ✅ | Closed-weights frontier multimodal reasoning; agentic tool and computer use; 1M context; API-only | — | ❌ | <a href="https://ai.meta.com/blog/introducing-muse-spark-meta-model-api" rel="nofollow">🔗</a> |
+| 🚀 xAI | Grok | 4.5 | 2026-07-08 00:00 UTC | 2026-07-08 00:00 UTC | ✅ | New frontier multimodal LLM; 500K context; $2.00/$6.00 | — | ❌ | <a href="https://docs.x.ai/developers/models/grok-4.5" rel="nofollow">🔗</a> |
+| 🤖 OpenAI | GPT-Live | 1 / 1 mini | 2026-07-08 00:00 UTC | 2026-09-10 00:00 UTC ⭐ | — | Full-duplex voice models powering ChatGPT Voice; API released 2026-09-10 at $0.05/min voice layer | — | ❌ | <a href="https://openai.com/index/introducing-gpt-live/" rel="nofollow">🔗</a> |
+| 🇨🇳 MiniMax | M2 / M2.1 | Open-source | 2026-07-02 00:00 UTC | 2026-07-02 00:00 UTC | ✅ | 230B/10B active MoE, 1M context, Apache 2.0 | — | ✅ | <a href="https://www.minimax.io/news/minimax-m2" rel="nofollow">🔗</a> |
+| 🌐 Google DeepMind | Gemini Omni Flash | — | 2026-06-30 00:00 UTC | 2026-06-30 00:00 UTC | ✅ | $0.10/s video; any-to-any multimodal | — | ❌ | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/" rel="nofollow">🔗</a> |
+| 🌐 Google DeepMind | Nano Banana 2 Lite | — | 2026-06-30 00:00 UTC | 2026-06-30 00:00 UTC | — | $0.034/1K images; 4s generation | — | ❌ | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/" rel="nofollow">🔗</a> |
 | 🇨🇳 Zhipu AI | GLM-5.2 | — | 2026-06-13 00:00 UTC | 2026-06-17 00:00 UTC | ✅ | AIME 2026 99.2%, SWE-bench Pro 62.1%, FrontierSWE 74.4% | $1.40 / $4.40 | ✅ | <a href="https://z.ai/" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini 3.5 | Flash | 2026-05-19 00:00 UTC | 2026-05-19 00:00 UTC | ✅ | GPQA ~90.4%, SWE-bench Pro 55.1% | $1.50 / $9.00 | ❌ | <a href="https://deepmind.google/models/gemini/" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude | Mythos Preview | 2026-04-07 00:00 UTC | 2026-04-07 00:00 UTC | — | Not disclosed | $25.00 / $125.00 | ❌ | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
@@ -2264,13 +2367,18 @@ Side-by-side comparisons of AI models sorted by various criteria.
 
 | 🏢 Company | 🤖 Model | 📅 Release Window | Notes | 🔗 Official Site |
 |:---:|---|---|---|:---:|
+| 🐡 Sakana AI | Fugu Ultra v2.0 / Max v1.0 | 2026-09 | Routes across a pool of frontier/specialist models; 1M context; not available in EU/EEA | <a href="https://sakana.ai/fugu-release/" rel="nofollow">🔗</a> |
+| 🔬 DeepSeek | DeepSeek-V4.1-Flash | 2026-09 | 552B MoE Causal Encoder-Decoder; native multimodal; supersedes V4-Flash/Vision-Exp; MIT open weights | <a href="https://api-docs.deepseek.com/news/news260910/" rel="nofollow">🔗</a> |
+| 🤖 OpenAI | GPT-6 Astra | 2026-09 | Successor to GPT-5.6 Sol; 1.05M context; 96.0% GPQA Diamond; $10.00/$50.00 | <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a> |
+| 🦙 Meta | Muse Spark 1.3 | 2026-09 | Agentic coding update to 1.2; ~20% fewer tool calls, ~25% fewer tokens | <a href="https://research.meta.ai/blog/introducing-muse-spark-1-3" rel="nofollow">🔗</a> |
 | 🚀 xAI | Grok 4.6 | 2026-08 | Frontier agentic model; 500K context; tiered $2/$6 and $4/$12 | <a href="https://x.ai/news/grok-4-6" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini 3.8 Flash | 2026-09 | Successor to 3.7 Flash; same introductory $0.75/$3.75 through 2026-12-31; 3.8 Flash Cyber restricted to Fairwind Program | <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude Fable 5.1 / Mythos 5.1 | 2026-09 | Mythos-class update; 75% cache-read price cut; June 2026 cutoff; Mythos restricted to Glasswing/CVP/LSVP | <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1" rel="nofollow">🔗</a> |
 | 🦙 Meta | Muse Voice Transcribe | 2026-09 | First Meta real-time audio perception model; streaming ASR + 20+ speaker diarization + endpointing; $0.18/audio hour | <a href="https://research.meta.ai/blog/introducing-muse-voice-transcribe" rel="nofollow">🔗</a> |
 | 🧪 Inception Labs | Mercury 2.5 Preview | 2026-08 | Diffusion reasoning LLM; 260K context; ~1,107 tok/s; OpenAI-compatible | <a href="https://openrouter.ai/inception/mercury-2.5-preview" rel="nofollow">🔗</a> |
 | 🇨🇳 Tencent | Hy4 preview | 2026-08 | 770B/49B MoE; 1M context; Gated DeepSeek Sparse Attention; Apache 2.0 open weights | <a href="https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview" rel="nofollow">🔗</a> |
-| 🇨🇳 Zhipu AI | GLM-5.3 | 2026-08 | Coding + cyber-defense flagship; $1.40/$4.40; open weights pending ~2026-08-28 | <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a> |
+| 🇨🇳 Zhipu AI | GLM-5.3 | 2026-08 | Coding + cyber-defense flagship; $1.40/$4.40; open weights released 2026-08-28 (custom license) | <a href="https://z.ai/blog/glm-5.3" rel="nofollow">🔗</a> |
+| 🇨🇳 Zhipu AI | GLM-5.3-Flash | 2026-08 | First natively multimodal GLM-5; 320B/18B MoE; 1M context; MIT weights; $0.15/$0.50 | <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini 3.6 / 3.7 Flash | 2026-07 / 2026-08 | Intro $0.75/$3.75 through 2026-12-31, then $1.50/$7.50 | <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> |
 | 🇨🇳 Alibaba | Qwen3.8-Max | 2026-08 | GA at $2.00/$6.00; open Qwen3.8-2.4T-A95B checkpoint on Hugging Face | <a href="https://www.alibabacloud.com/help/en/model-studio/models" rel="nofollow">🔗</a> |
 | 🦙 Meta | Muse Spark 1.2 / Muse Glimmer 30B | 2026-08 | Global Meta Model API at $1.25/$4.25; Glimmer 30B Apache 2.0 open weights | <a href="https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2" rel="nofollow">🔗</a> |
@@ -2282,11 +2390,11 @@ Side-by-side comparisons of AI models sorted by various criteria.
 | 🇨🇳 MiniMax | M2 / M2.1 | 2026-07 | Open-source MoE (230B/10B active); 1M context; Apache 2.0; $0.30/$1.20 API | <a href="https://www.minimax.io/news/minimax-m2" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini Omni Flash | 2026-06 | $0.10/s video generation; any-to-any multimodal; conversational editing | <a href="https://deepmind.google/models/gemini/" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Nano Banana 2 Lite | 2026-06 | Fastest Gemini Image; 4s gen; $0.034/1K images | <a href="https://deepmind.google/models/gemini/" rel="nofollow">🔗</a> |
-| 🤖 Anthropic | Claude | Fable 5 | 2026-06 | First publicly available Mythos-class model; $10/$50; free on subscription through June 22 | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
-| 🤖 Anthropic | Claude | Mythos 5 | 2026-06 | Restricted to Project Glasswing partners; same model as Fable 5 with safeguards lifted | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
+| 🤖 Anthropic | Claude Fable 5 | 2026-06 | First publicly available Mythos-class model; $10/$50; free on subscription through June 22 | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
+| 🤖 Anthropic | Claude Mythos 5 | 2026-06 | Restricted to Project Glasswing partners; same model as Fable 5 with safeguards lifted | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
 | 🇨🇳 Alibaba | Qwen3.7-Max | 2026-05 | Proprietary; $2.50 / $7.50 | <a href="https://qwenlm.github.io/" rel="nofollow">🔗</a> |
 | 🇨🇳 Zhipu AI | GLM-5.2 | 2026-06 | 753B params, 1M context, MIT open-weight; AIME 2026 99.2%; API $1.40/$4.40 | <a href="https://z.ai/" rel="nofollow">🔗</a> |
-| 🌐 Google DeepMind | Gemini 3.5 Flash | 2026-05 | GA at I/O 2026; 4x faster than 3.1 Pro |
+| 🌐 Google DeepMind | Gemini 3.5 Flash | 2026-05 | GA at I/O 2026; 4x faster than 3.1 Pro | <a href="https://deepmind.google/models/gemini/" rel="nofollow">🔗</a> |
 | 🌐 Google DeepMind | Gemini Omni Flash | 2026-05 | Any-to-any multimodal creation; rolling out to AI Plus/Pro/Ultra | <a href="https://deepmind.google/models/gemini/" rel="nofollow">🔗</a> |
 | 🤖 Anthropic | Claude Opus 4.8 | 2026-05 | Improved Opus 4.7; SWE-bench 88.6%; fast mode $10/$50 | <a href="https://www.anthropic.com/" rel="nofollow">🔗</a> |
 | 🚀 xAI | Grok 4.20 / 4.3 / 4 Fast | 2026-05 | Major price cuts; Grok 4.20 now $1.25/$2.50; 4 Fast → 4.3 alias | <a href="https://x.ai/" rel="nofollow">🔗</a> |
@@ -2306,18 +2414,26 @@ Side-by-side comparisons of AI models sorted by various criteria.
 | Rank | Model | Input | Output | License |
 |------|-------|-------|--------|---------|
 | 1 | **Self-hosted open weights** | $0 | $0 | Various |
-| 2 | **Llama 3.1 8B Instant** (Groq) | $0.05 | $0.08 | API |
-| 3 | **Mercury 2.5 Preview** ⭐ | $0.04 | $0.15 | API (diffusion reasoning) |
+| 2 | **Mercury 2.5 Preview** ⭐ | $0.04 | $0.15 | API (diffusion reasoning) |
+| 3 | **Llama 3.1 8B Instant** (Groq) | $0.05 | $0.08 | API |
 | 4 | **GPT OSS 20B** (Groq) | $0.075 | $0.30 | Open weights via API |
-| 4 | **Gemini 2.5 Flash-Lite** | $0.10 | $0.40 | Proprietary |
-| 5 | **Mistral Small 4** | $0.15 | $0.60 | Open weights/API |
+| 5 | **Gemini 2.5 Flash-Lite** | $0.10 | $0.40 | Proprietary |
+| 6 | **DeepSeek-V4.1-Flash** ⭐ | $0.15 (off-peak) / $0.30 (peak) | $0.60 / $1.20 | Open weights (MIT) + API; supersedes V4-Flash (2026-09-10 ⭐) |
+| 6 | **GLM-5.3-Flash** ⭐ | $0.15 | $0.50 | Open weights (MIT) + API; released 2026-08-26 ⭐ |
+| 6 | **Mistral Small 4** | $0.15 | $0.60 | Open weights/API |
 | 6 | **Command R** | $0.15 | $0.60 | API |
-| 7 | **GPT-5.6 Luna** ⭐ | $0.20 | $1.20 | Proprietary (price cut 2026-07-30 ⭐) |
-| 8 | **GPT-5.4 nano** | $0.20 | $1.25 | Proprietary |
-| 9 | **DeepSeek-V4-Flash** | $0.22 (off-peak) / $0.44 (peak) | $0.66 / $1.32 | Open weights (MIT) + API |
-| 10 | **Claude Haiku 4.5** | $1.00 | $5.00 | Proprietary |
-| 11 | **GLM-5.3** ⭐ | $1.40 | $4.40 | API (open weights pending; released 2026-08-14 ⭐) |
-| 12 | **Kimi K3** | $3.00 | $15.00 | Open-weight (Kimi K3 License) |
+| 10 | **GPT-5.6 Luna** ⭐ | $0.20 | $1.20 | Proprietary (price cut 2026-07-30 ⭐) |
+| 10 | **GPT-5.4 nano** | $0.20 | $1.25 | Proprietary |
+| 12 | **Claude Haiku 4.5** | $1.00 | $5.00 | Proprietary |
+| 13 | **Meta Muse Spark 1.3** ⭐ | $1.25 | $4.25 | API (Meta Model API); released 2026-09-02 ⭐ |
+| 14 | **GLM-5.3** ⭐ | $1.40 | $4.40 | API + open weights (released 2026-08-14 ⭐, weights 2026-08-28 ⭐) |
+| 15 | **Sakana Fugu Max v1.0** ⭐ | $2.00 | — (see Sakana pricing) | API; released 2026-09-11 ⭐ |
+| 15 | **Claude Sonnet 5** | $2.00 | $10.00 | Proprietary |
+| 17 | **Kimi K3** | $3.00 | $15.00 | Open-weight (Kimi K3 License) |
+| 18 | **Claude Opus 5** | $5.00 | $25.00 | Proprietary |
+| 18 | **Sakana Fugu Ultra v2.0** ⭐ | $5.00 | $30.00 | API; released 2026-09-11 ⭐ |
+| 20 | **GPT-6 Astra** ⭐ | $10.00 | $50.00 | Proprietary; released 2026-09-03 ⭐ |
+| 20 | **Claude Fable 5.1** ⭐ | $10.00 | $50.00 | Proprietary; released 2026-09-01 ⭐ |
 
 #### Sort by Performance (Coding)
 
@@ -2351,7 +2467,14 @@ Side-by-side comparisons of AI models sorted by various criteria.
 | 8 | **Gemini 3.5 Flash** | 1M | Fast multimodal reasoning |
 | 8 | **Claude Opus 4.7** | 1M | Agentic coding with full codebase |
 | 9 | **GPT-5.5 Pro** | 1.05M | Premium reasoning with long context |
+| 9 | **GPT-6 Astra** ⭐ | 1.05M | Latest OpenAI frontier model; released 2026-09-03 |
 | 10 | **Grok 4.3** | 1M | Reasoning with full project context |
+| 10 | **DeepSeek-V4.1-Flash** ⭐ | 1M | Native multimodal MoE; MIT open weights; released 2026-09-10 |
+| 10 | **Meta Muse Spark 1.3** ⭐ | 1M | Agentic coding update; released 2026-09-02 |
+| 10 | **Claude Opus 5** | 1M | 96.0% SWE-bench Verified; complex agentic coding across a whole repo |
+| 10 | **Claude Fable 5.1** ⭐ | 1M | Mythos-class coding with 75% cheaper cache reads; released 2026-09-01 |
+| 10 | **Sakana Fugu Ultra v2.0** ⭐ | 1M | Multi-model routing; 2x input / 1.5x output pricing above 272K; released 2026-09-11 |
+| 10 | **GLM-5.3-Flash** ⭐ | 1M | Natively multimodal open-weight MoE at $0.15/$0.50; released 2026-08-26 |
 
 ### Data Sources 📚
 
@@ -2467,6 +2590,18 @@ Attribution, verification sources, and methodology.
 | **Inception Labs** | Mercury models page | <a href="https://www.inceptionlabs.ai/models" rel="nofollow">inceptionlabs.ai</a> |
 | **Tencent** | Hy4 preview press release | <a href="https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview" rel="nofollow">tencent.com</a> |
 | **Tencent** | Hy4 preview (Hugging Face) | <a href="https://huggingface.co/tencent/Hy4-preview" rel="nofollow">huggingface.co</a> |
+| **NVIDIA** | Hugging Face acquisition announcement | <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/" rel="nofollow">blogs.nvidia.com</a> |
+| **Runway** | Product changelog | <a href="https://runway.com/changelog" rel="nofollow">runway.com</a> |
+| **OpenAI** | Agents API announcement | <a href="https://openai.com/index/introducing-the-agents-api/" rel="nofollow">openai.com</a> |
+| **OpenAI** | GPT-Live-1 in the API | <a href="https://openai.com/index/introducing-gpt-live-1-in-the-api/" rel="nofollow">openai.com</a> |
+| **OpenAI** | GPT-6 Astra announcement | <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">openai.com</a> |
+| **Sakana AI** | Fugu Ultra v2.0 / Max v1.0 release | <a href="https://sakana.ai/fugu-release/" rel="nofollow">sakana.ai</a> |
+| **DeepSeek** | DeepSeek-V4.1-Flash model card | <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="nofollow">huggingface.co</a> |
+| **Zhipu AI (Z.ai)** | GLM-5.3 open weights | <a href="https://huggingface.co/zai-org/GLM-5.3" rel="nofollow">huggingface.co</a> |
+| **Zhipu AI (Z.ai)** | GLM-5.3-Flash announcement | <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">z.ai</a> |
+| **OpenBMB** | MiniCPM5-2B model card | <a href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="nofollow">huggingface.co</a> |
+| **Zed Industries** | Zed stable release notes | <a href="https://zed.dev/releases/stable" rel="nofollow">zed.dev</a> |
+| **Artificial Analysis** | MMMU-Pro leaderboard | <a href="https://artificialanalysis.ai/evaluations/mmmu-pro" rel="nofollow">artificialanalysis.ai</a> |
 
 #### Benchmark Sources
 
@@ -2475,7 +2610,7 @@ Attribution, verification sources, and methodology.
 | **GPQA Diamond** | Google Research | Graduate-level science questions (PhD difficulty) |
 | **MMLU-Pro** | TIGER-Lab | Extended multi-task language understanding |
 | **Arena Elo** | <a href="https://lmarena.ai" rel="nofollow">lmarena.ai</a> | Crowdsourced human preference ranking |
-| **HLE** | <a href="https://lastexam.ai" rel="nofollow">Scale AI</a> | Humanity's Last Exam — expert-level questions |
+| **HLE** | <a href="https://lastexam.ai" rel="nofollow">Scale AI</a> | Humanity's Last Exam; expert-level questions |
 | **SWE-bench Verified** | <a href="https://www.swebench.com" rel="nofollow">Princeton</a> | Real GitHub issue resolution (human-verified) |
 | **SWE-bench Pro** | <a href="https://www.swebench.com" rel="nofollow">Princeton</a> | More challenging subset of SWE-bench |
 | **LiveCodeBench** | <a href="https://livecodebench.github.io" rel="nofollow">LiveCodeBench</a> | Live competitive programming problems |
@@ -2484,6 +2619,8 @@ Attribution, verification sources, and methodology.
 | **MMMU / MMMU-Pro** | <a href="https://mmmu-benchmark.github.io" rel="nofollow">MMMU</a> | Multi-discipline multimodal understanding |
 | **IFEval** | Google Research | Instruction-following evaluation |
 | **FrontierMath** | <a href="https://epoch.ai/frontiermath/tiers-1-4/about" rel="nofollow">Epoch AI</a> | Expert-level research mathematics |
+| **Terminal-Bench** | <a href="https://www.tbench.ai" rel="nofollow">tbench.ai</a> | Agentic terminal task completion (2.1 and 4.0 harnesses quoted in this doc) |
+| **DeepSWE** | <a href="https://artificialanalysis.ai" rel="nofollow">Artificial Analysis</a> | Long-horizon software engineering agent benchmark quoted for GPT-6 Astra, Sakana Fugu and GLM-5.3-Flash |
 | **HumanEval** | OpenAI | 164 Python programming problems |
 
 #### Verification Methodology
@@ -2497,6 +2634,13 @@ Attribution, verification sources, and methodology.
 
 Additional context from the September 2026 research pass (supplements earlier tables; nothing below removes or supersedes prior entries).
 
+- **NVIDIA to acquire Hugging Face** - NVIDIA announced a definitive agreement on 2026-09-03 to buy Hugging Face for $12.93B (about $11.9B to stockholders plus up to $1B in retention equity, per the 8-K), with closing expected in the first half of 2027 subject to regulatory approval. The announcement commits to keeping the hub open to every model builder, multi-cloud and multi-accelerator, and states NVIDIA compute won't be required to build on or deploy through Hugging Face. Source: <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/" rel="nofollow">🔗</a>
+- **OpenAI Agents API, hosted sandbox and GPT-Live-1 API** - On 2026-09-10 00:00 UTC OpenAI opened the Agents API in public beta: it runs the Codex harness as a managed service (long-running sessions, context compaction, concurrent subagents, HTTP MCP servers) and adds an OpenAI-hosted sandbox billed at container rates, with no separate API fee. The same day GPT-Live-1 reached the API at $0.05 per minute for the full-duplex voice layer, with custom voices and telephony support. Source: <a href="https://openai.com/index/introducing-the-agents-api/" rel="nofollow">🔗</a> <a href="https://openai.com/index/introducing-gpt-live-1-in-the-api/" rel="nofollow">🔗</a>
+- **Sakana Fugu Ultra v2.0 and Fugu Max v1.0** - Sakana AI released both on 2026-09-11 00:00 UTC. Ultra v2 routes each request across a pool of frontier and specialist models with 1M context at $5.00 / $30.00 (2x input and 1.5x output above 272K); Max is the $2.00-input cost-optimized variant. Not sold in the EU/EEA. Source: <a href="https://sakana.ai/fugu-release/" rel="nofollow">🔗</a>
+- **DeepSeek-V4.1-Flash** - DeepSeek released V4.1-Flash on 2026-09-10 00:00 UTC and retired V4-Flash and V4-Flash-Vision-Exp the same day. 552B MoE with an 8B/16B-active causal encoder-decoder design, 1M context, image input at no price premium, MIT weights; 90.9% GPQA Diamond and 74.1% MMLU-Pro on the official model card. Source: <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="nofollow">🔗</a>
+- **MiniCPM5-2B** - OpenBMB released a 2.5B dense on-device model on 2026-09-08 with 128K native context, XML-style tool calling and Apache 2.0 weights; the vendor's 34-benchmark average (53.9) edges Qwen3.5-4B (51.1). Source: <a href="https://huggingface.co/openbmb/MiniCPM5-2B" rel="nofollow">🔗</a>
+- **GPT-6 Astra** - OpenAI released GPT-6 Astra on 2026-09-03 00:00 UTC as the successor to GPT-5.6 Sol: 1.05M context, $10.00 / $50.00 (cache read $1.00, cache write $12.50; 2x above 272K input), 96.0% GPQA Diamond, 97.6% FrontierMath Tier 4 v2 (the tier is now saturated per Epoch AI) and 87% MMMU-Pro at max effort (#1 on Artificial Analysis). SWE-bench Verified wasn't published. Source: <a href="https://openai.com/index/gpt-6-astra/" rel="nofollow">🔗</a>
+- **GLM-5.3 open weights and GLM-5.3-Flash** - Z.ai published GLM-5.3 weights on 2026-08-28 under a custom GLM-5.3 license, ending the two-week API-only safety hold that started with the 2026-08-14 launch. Two days earlier (2026-08-26) it shipped GLM-5.3-Flash, the first natively multimodal GLM-5 model: 320B/18B-active MoE, 1M context, MIT weights, $0.15 / $0.50, previously stealth-tested as "Ox Alpha". Source: <a href="https://huggingface.co/zai-org/GLM-5.3" rel="nofollow">🔗</a> <a href="https://z.ai/blog/glm-5.3-flash" rel="nofollow">🔗</a>
 - **Gemini 3.8 Flash and Gemini 3.8 Flash Cyber launch** - Google released Gemini 3.8 Flash on 2026-09-02 00:00 UTC, the next iteration after 3.7 Flash, with 1M context, 64K output, and three effort levels (low/medium/high). Intro pricing is the same $0.75 / $3.75 per 1M tokens through 2026-12-31. **Gemini 3.8 Flash Cyber** is Google's frontier-level cybersecurity model and is available only through the new **Fairwind Program** for trusted defenders. Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/" rel="nofollow">🔗</a>
 - **Claude Fable 5.1 and Mythos 5.1 launch** - Anthropic released Fable 5.1 and Mythos 5.1 on 2026-09-01 00:00 UTC. Same base price ($10 / $50 per 1M tokens) and 1M context, but cache reads cut 75% to $0.25 per 1M. Anthropic reports 52.6% on Terminal-Bench-Science, 55.8% on Terminal-Bench 4.0 (Fable 5.1) and 60.9% (Mythos 5.1). All Claude models released after 2026-08-02 carry an invisible numerical watermark per the EU AI Act Code of Practice on Transparency of AI-Generated Content. Mythos 5.1 is restricted to Glasswing, CVP, and LSVP partners. Source: <a href="https://www.anthropic.com/claude-fable-and-mythos-5-1" rel="nofollow">🔗</a>
 - **Muse Voice Transcribe launch** - Meta Superintelligence Labs released its first real-time audio perception model on 2026-09-01 00:00 UTC. Streams ASR, 20+ speaker diarization, and endpointing in a single model; 3.1% WER on Artificial Analysis streaming STT (rank #1). API is $3 per 1,000 audio minutes ($0.18 per hour). It powers Fn-key dictation in the Meta AI Mac app and voice input in Muse Code. Source: <a href="https://research.meta.ai/blog/introducing-muse-voice-transcribe" rel="nofollow">🔗</a>
@@ -2524,14 +2668,14 @@ Additional context from the September 2026 research pass (supplements earlier ta
 - **GPT-Live voice models** - OpenAI launched GPT-Live (1, 1 mini, Medium, High) on 2026-07-08, replacing Advanced Voice Mode inside ChatGPT; full-duplex consumer voice stack with GPT-5.5 backend delegation. No developer API at launch (Realtime API with gpt-realtime-2.1, shipped 2026-07-06, is the API path). See the TTS Proprietary table entry.
 - **Codex CLI 0.144.5** - OpenAI shipped a patch release on 2026-07-16 that expands dangerous-command detection, including more forced `rm` forms, and returns clearer denial reasons when a command is blocked.
 - **Cursor 3.11 and Kiro 1.0.138** - Cursor added side chats, conversation search, and simpler project/repo pickers on 2026-07-10. Kiro's 2026-07-13 IDE release improved session startup, fixed compaction loops on large sessions, added full PowerShell trust on Windows, and improved MCP tool recovery after transient network failures.
-- **<a href="https://skills.sh" rel="nofollow">skills.sh</a>** — Primary registry for Agent Skills packages (see [Agent Skills & Registries 🎯](#agent-skills--registries-)); pairs naturally with CLI-first workflows (Claude Code, Gemini CLI, MCP-capable agents).
-- **CrewAI** — Multi-agent framework with OSS core plus AMP Studio / AMP Cloud paths; vendor positioning emphasizes transparent orchestration, visual workflows, broad tool integrations, and team-scale adoption (see the **CrewAI** row in the Multi-Agent / Parallel Agent Platforms table in this document).
-- **Aiden** — Listed above under local desktop agents as a local-first, Windows-native autonomous stack for running agents without mandatory cloud offload (<a href="https://github.com/taracodlabs/aiden" rel="nofollow">taracodlabs/aiden</a>).
+- **<a href="https://skills.sh" rel="nofollow">skills.sh</a>** - Primary registry for Agent Skills packages (see [Agent Skills & Registries 🎯](#agent-skills--registries-)); pairs naturally with CLI-first workflows (Claude Code, Gemini CLI, MCP-capable agents).
+- **CrewAI** - Multi-agent framework with OSS core plus AMP Studio / AMP Cloud paths; vendor positioning emphasizes transparent orchestration, visual workflows, broad tool integrations, and team-scale adoption (see the **CrewAI** row in the Multi-Agent / Parallel Agent Platforms table in this document).
+- **Aiden** - Listed above under local desktop agents as a local-first, Windows-native autonomous stack for running agents without mandatory cloud offload (<a href="https://github.com/taracodlabs/aiden" rel="nofollow">taracodlabs/aiden</a>).
 
 ---
 
-**Last Updated:** 2026-09-02 22:30 UTC
-**Document Version:** 3.52
+**Last Updated:** 2026-09-13 16:30 UTC
+**Document Version:** 3.61
 **Maintained by:** ReadyPixels LLC
 
 ---

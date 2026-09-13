@@ -6,7 +6,7 @@
 
 <a href="https://awesome.re" rel="nofollow"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
-<a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/badge/Last%20Verified-2026--09--02%2022%3A30%20UTC-green.svg" alt="Last Verified"></a>
+<a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/badge/Last%20Verified-2026--09--13%2016%3A30%20UTC-green.svg" alt="Last Verified"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix/stargazers" rel="nofollow"><img src="https://img.shields.io/github/stars/ReadyPixels/AI_Models_Matrix?style=social" alt="Stars"></a>
 
 > A sourced comparison of 140+ AI models and the tools around them: pricing, context windows, benchmark scores, IDEs, CLI agents, API providers and self-hosting requirements. Every number links back to the official page it came from.
@@ -21,14 +21,14 @@
 
 ## Last verified
 
-**2026-09-02 22:30 UTC** (document version 3.52)
+**2026-09-13 16:30 UTC** (document version 3.61)
 
 That date is the last time every pricing figure, benchmark score and version number in the matrix was re-checked against its primary source. It's the same timestamp carried in the document header, so the badge above and the data never drift apart. Anything changed in the last 30 days is flagged with ⭐.
 
 ## How it's kept current
 
 - **Cadence**: a full refresh every one to two weeks, plus a same-week entry whenever a major lab ships something. See <a href="docs/CHANGELOG.md" rel="nofollow">CHANGELOG.md</a> for the dated history.
-- **Scope of a refresh**: all 71 tracked sections get re-checked in each pass, not only the ones with obvious news. A section that hasn't changed still gets confirmed.
+- **Scope of a refresh**: all 94 tracked sections get re-checked in each pass, not only the ones with obvious news. A section that hasn't changed still gets confirmed.
 - **Sourcing order**: official company sites and API docs first, then official GitHub repos and press releases, then model cards from verified Hugging Face orgs, then papers from the model's own authors. Major tech press is a last resort and gets labelled as such.
 - **What doesn't go in**: announced-but-unreleased models, benchmark numbers nobody published, and unofficial model names. Estimates are marked with `~`, and missing data stays as `—` rather than getting filled in with a guess.
 - **Every row carries a verified date** so you can see how stale any single entry is instead of trusting one banner at the top.

@@ -1,41 +1,27 @@
 # Security Policy
 
-## Supported Versions
+## What this repo is
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.0.x   | :white_check_mark: |
+This is a documentation-only repository. It ships Markdown, a PDF export, two PNG images and a few GitHub workflow files. There's no application code, nothing that takes user input, and nothing that stores data. The only security surface worth talking about is the links.
 
-## Reporting Security Issues
+## Supported versions
 
-This is a documentation-only repository containing a curated list of AI models.
-There is no executable code shipped with this project.
+The document version in the header of `docs/readme.md` is the only version that matters, and only the newest one is maintained. Older versions live in the git history and in `docs/CHANGELOG.md`, and they aren't patched.
 
-### Link Integrity Issues
+## Reporting a problem with a link
 
-If you find broken, redirected, or malicious links in this repository:
+If you find a link that's broken, redirects somewhere it shouldn't, or points at something malicious:
 
-1. **Check first**: Verify the link is actually broken by visiting it in a browser
-2. **Document the issue**: Take a note of:
-   - The broken link URL
-   - The page/section where it appears
-   - The nature of the problem (404, redirect, malicious, etc.)
-3. **Report**: Open an issue on GitHub with the details
+1. **Check it once more** in a browser so we're not chasing a transient outage.
+2. **Write down** the URL, the section it sits in, and what went wrong (404, redirect, phishing page, and so on).
+3. **Open an issue** at <a href="https://github.com/ReadyPixels/AI_Models_Matrix/issues" rel="nofollow">github.com/ReadyPixels/AI_Models_Matrix/issues</a> with those three things.
 
-### Responsible Disclosure
+Please don't try to exploit a compromised link, and don't post payloads or screenshots of malicious pages in the issue. A URL and a sentence is enough for us to verify it.
 
-If you discover security concerns related to external links in this documentation:
+## Reporting a problem with the workflows
 
-- **Do not** attempt to exploit any compromised links
-- **Do** report suspected malicious links via GitHub Issues
-- **Do** provide enough information for maintainers to verify the issue
+The `.github/workflows` folder runs markdownlint, link checks and a release step. If you think one of them could be abused (for example through a crafted pull request), open an issue the same way. We'll respond as fast as we can, which for a repo this size usually means within a few days.
 
-We appreciate responsible disclosure and will address issues promptly.
+## What we won't do
 
-### Contact
-
-For security-related concerns, please use [GitHub Issues](https://github.com/shariqmehmood/AI_Models_Matrix/issues).
-
----
-
-*Note: This repository contains only Markdown documentation. It does not contain any code that processes user input, stores data, or performs any actions that could introduce security vulnerabilities. The primary security concern is the integrity of external links.*
+We don't run a bug bounty, and we can't respond to reports about the third-party sites the matrix links to. Send those to the vendor in question.

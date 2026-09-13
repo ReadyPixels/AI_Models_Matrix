@@ -1,122 +1,87 @@
 # Contributing to AI Models Matrix
 
-Thank you for your interest in contributing. This guide explains how to propose changes, report issues, and keep the list accurate.
+Thanks for wanting to help. This file explains how to suggest a change, how to file a correction, and what a row needs before it can be merged.
 
-> **Note:** The main documentation is located in `docs/readme.md`. All table entries should be added or updated there, not in this file.
+> **Where the content lives:** everything goes in `docs/readme.md`. Don't add tables or entries to this file or to the root README.
 
-## How to Contribute
+## Two ways to contribute
 
-### Suggesting a New Model or Tool
+### Suggest a new model or tool
 
-1. Open an issue using the **New Model / Tool Request** template.
-2. Include the following required information:
-   - **Name**: Official product name exactly as the developer writes it
-   - **Developer**: Organization or company behind the model
-   - **Official Source URL**: Link to official documentation or product page
-   - **Pricing**: Cost in USD per 1M tokens (API) or monthly subscription
-   - **Key Features**: Main capabilities and use cases
-3. Only suggest items you can back with an official or primary source.
+1. Open an issue with the **New Model / Tool Request** template.
+2. Fill in the required fields:
+   - **Name**: the official product name, spelled the way the developer spells it
+   - **Developer**: the company or org behind it
+   - **Official source URL**: the docs, announcement, or pricing page
+   - **Pricing**: USD per 1M tokens for APIs, or the monthly plan price
+   - **Key features**: what it does and what it's for
+3. Only suggest something you can back with an official or primary source. If the only evidence is a blog post or a leaderboard aggregator, it isn't ready yet.
 
-### Submitting a Pull Request (Adding New Models)
+### Send a pull request
 
-1. Fork the repository and create a branch from `main`.
-2. Add your entry to `docs/readme.md` following the existing table format.
-3. Every factual claim must link to an official or primary source.
-4. Keep entries concise — one line per item, no marketing language.
-5. Submit your pull request with a clear title describing the change.
+1. Fork the repo and branch from `main`.
+2. Add or edit the row in `docs/readme.md`, matching the table it goes in.
+3. Every fact you add needs a link to an official source.
+4. Keep rows short. One line per item, no marketing copy.
+5. Give the PR a title that says what changed, for example `Add GLM-5.3-Flash to Free-Source Models`.
 
-### Updating Existing Entries
+## Fixing something that's wrong
 
-When updating pricing, benchmarks, or other information:
+Corrections are the most useful thing you can send. Either open an issue with the **Error Report** template or send a PR straight away. In both cases include:
 
-1. Open an issue using the **Error Report** template OR submit a direct PR
-2. Include: the entry to update, what is wrong, and a link to the correct official source
-3. Verification requirements:
-   - All pricing updates must link to the official pricing page
-   - Benchmark updates must reference the specific benchmark and date
-   - Include the date you verified the information
+- which row is wrong
+- what it should say
+- a link to the official page that proves it
+- the date you checked
 
-#### Example of Proper Update Format
+Pricing fixes must link to the vendor's pricing page. Benchmark fixes must name the benchmark version and where the score was published.
 
-```markdown
-| **Model Name** | Developer | [Official Docs](url) | $X.XX/1M | Feature 1, Feature 2 |
-```
+## What a row needs
 
-**Important:** Always use the most recent official pricing and verify links are functional before submitting.
+| Field | What goes there | Example |
+|-------|-----------------|---------|
+| Name | Official product name, in bold | **Claude Opus 5** |
+| Developer | Company or org | Anthropic |
+| Pricing | `$X.XX / $X.XX` per 1M tokens (input / output), or `🆓 Free` | $5.00 / $25.00 |
+| Dates | `YYYY-MM-DD HH:MM UTC` | 2026-07-24 00:00 UTC |
+| Link | Emoji-only anchor with `rel="nofollow"` | `<a href="https://..." rel="nofollow">🔗</a>` |
+| Benchmarks | Verified score, `~` for estimates, `—` when nothing is published | 96.0% |
 
-## Required Fields for New Entries
+A ⭐ goes next to any date within the last 30 days. Once an entry is older than that, the star comes off.
 
-All new model entries must include:
+## Rules that get PRs rejected
 
-| Field | Description | Example |
-|-------|-------------|---------|
-| Name | Official product name | **Claude Opus 4.6** |
-| Developer | Organization or company | Anthropic |
-| Official Source URL | Direct link to official documentation | [Link](https://docs.anthropic.com) |
-| Pricing | USD per 1M tokens or monthly subscription | $15.00/1M input |
-| Key Features | Main capabilities separated by commas | Claude 3.5 Sonnet, vision support, tool use |
+- **One section per entry.** A model or tool appears in exactly one primary section (Frontier, Free-Source, Coding, IDEs, CLI Tools, and so on). If it fits two, pick the one that matches its main purpose. Comparison and summary tables at the bottom of the document are the exception, since they're built from the primary sections.
+- **Never put an IDE extension in the IDEs section**, or the other way round.
+- **No announced-but-unreleased models.** It has to be something a person can use today.
+- **No guessed numbers.** Missing data stays as `—`.
+- **No archived or abandoned projects.** If the repo is read-only, it doesn't go in (or it gets flagged ⚠️ and eventually removed).
+- **No unofficial names.** Use the name the vendor uses.
+- **No changelog content in `docs/readme.md`.** Dated history goes in `docs/CHANGELOG.md`.
+- **No secrets, API keys, or personal data** anywhere in the repo.
 
-## Curation Criteria
+## Sources, in the order we trust them
 
-All entries must meet the following standards:
+1. Official company websites
+2. Official API and developer docs
+3. Official GitHub repositories
+4. Company press releases
+5. Hugging Face model cards from the official org
+6. Papers written by the model's creators
+7. Major tech press, as a last resort, and labelled as such
 
-- **Public Documentation**: Must have official, publicly accessible documentation
-- **Active Development**: Must be currently maintained (not archived, deprecated, or abandoned)
-- **Verifiable Claims**: All claims must be backed by official sources — no blog summaries or aggregator sites
-- **No Fabricated Entries**: Do not add fictional, hypothetical, or unverified models
-- **Primary Sources Only**: Link to official documentation, release announcements, or pricing pages
+## Style notes
 
-Items that will be rejected:
-- Models without verifiable official documentation
-- Projects that have been archived or abandoned
-- Entries with unverified or fabricated benchmark scores
-- Marketing language or promotional content
+- Bold the model or tool name in the first cell.
+- Use hyphens or commas in prose, not em dashes.
+- Separate features with commas or semicolons inside a cell, not bullet points.
+- Keep the emoji set consistent with what's already in the doc (🔗 for links, 🆓 for free, ⭐ for recent, ⚠️ for restricted or deprecated).
+- Don't add badges or CI status images to the readme.
 
-## Table Style Guide
+## Code of conduct
 
-### Column Order
+Be decent to people. Spam, off-topic self-promotion, and hostile comments get closed. The full text is in `CODE_OF_CONDUCT.md`.
 
-Tables follow this standard column order:
-1. Model/Tool Name (with link to official source)
-2. Developer
-3. Official Source URL
-4. Pricing
-5. Key Features
+## Questions
 
-### Formatting Guidelines
-
-- Use `**bold**` for model/tool names in table cells
-- Use [brackets](URL) for inline links to official sources
-- End descriptions with a period
-- Keep table rows aligned and readable
-- Separate features with commas (no bullet points)
-- Use emojis sparingly and consistently (e.g., 📖 for documentation, 💰 for pricing)
-
-### Example Entry
-
-```markdown
-| **[Claude Opus 4.6](https://www.anthropic.com/claude/opus)** | Anthropic | [📖 Docs](https://docs.anthropic.com) | $15.00/1M input, $75.00/1M output | Advanced reasoning, code generation, vision |
-```
-
-## Content Guidelines
-
-- **Primary sources only.** Link to official documentation, release announcements, or pricing pages — not blog summaries or aggregators.
-- **No unmaintained or deprecated items.** If a project has been archived or abandoned, do not add it.
-- **Consistent naming.** Use the official product name exactly as the developer writes it (e.g., `Claude Opus 4.6`, not `claude-opus-4.6`).
-- **Pricing in USD per 1M tokens** for API models, or monthly subscription cost where applicable.
-- **Benchmark scores** should reference the specific benchmark version and date.
-
-## Style
-
-- Use `**bold**` for model/tool names in table cells.
-- End descriptions with a period.
-- Keep table rows aligned and readable.
-- Do not add badges or CI status indicators to the README.
-
-## Code of Conduct
-
-Be respectful and constructive. Contributions that include spam, self-promotion without relevance, or hostile language will be closed.
-
-## Questions?
-
-Open a [Discussion](https://github.com/ReadyPixels/AI_Models_Matrix/discussions) or file an issue.
+Open a <a href="https://github.com/ReadyPixels/AI_Models_Matrix/discussions" rel="nofollow">Discussion</a> or file an issue.
