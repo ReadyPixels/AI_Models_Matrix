@@ -1,3 +1,34 @@
+## [2026-10-09] - Version 3.62 - Whole-document review and public-release refresh
+
+Review timestamp: 2026-10-09 06:27 UTC. The root README has been rewritten and the complete matrix reviewed. Historical row dates remain visible; blocked source access is not presented as fresh verification.
+
+### Added
+
+- **GPT-6.1 Sol and GPT-6 Luna:** public models, context/output limits, cache rates, reasoning controls, and long-prompt surcharges. Sources: <a href="https://developers.openai.com/api/docs/models/gpt-6.1-sol" rel="nofollow">🔗</a> <a href="https://developers.openai.com/api/docs/models/gpt-6-luna" rel="nofollow">🔗</a>.
+- **Claude Opus, Sonnet, and Haiku 5.5:** current model family and pricing; Haiku's whole-prompt threshold and Opus fast-mode price are stated separately. Sources: <a href="https://platform.claude.com/docs/en/models/overview" rel="nofollow">🔗</a> <a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="nofollow">🔗</a>.
+- **Grok 4.7, Mistral Large 4 public preview, and Step 5 Preview:** current public API access with pricing conditions; Mistral's planned weights are excluded from the open-weight catalog. Sources: <a href="https://docs.x.ai/developers/models/grok-4.7" rel="nofollow">🔗</a> <a href="https://docs.mistral.ai/models/mistral-large-4-0" rel="nofollow">🔗</a> <a href="https://vercel.com/ai-gateway/models/step-5-preview" rel="nofollow">🔗</a>.
+- **Gemini 3.8 Live and TTS, Nano Banana 2.1, FLUX 3 Image, Eleven v4/Turbo, Embed 5, and EmbeddingGemma 2:** specialized public releases in their primary catalogs. Sources: <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> <a href="https://vercel.com/changelog/flux-3-image-now-available-on-ai-gateway" rel="nofollow">🔗</a> <a href="https://elevenlabs.io/docs/changelog/2026/9/28" rel="nofollow">🔗</a> <a href="https://docs.cohere.com/changelog/embed-v5" rel="nofollow">🔗</a> <a href="https://huggingface.co/google/embeddinggemma-2" rel="nofollow">🔗</a>.
+- **Kimi Code Desktop, SERA CLI, Scribe v2 Medical, and Nova-3 Pharma:** released desktop, CLI, and specialized speech products. Sources: <a href="https://www.kimi.com/code/docs/en/kimi-code/whats-new.html" rel="nofollow">🔗</a> <a href="https://github.com/allenai/sera-cli" rel="nofollow">🔗</a> <a href="https://elevenlabs.io/docs/changelog" rel="nofollow">🔗</a> <a href="https://developers.deepgram.com/changelog" rel="nofollow">🔗</a>.
+
+### Updated
+
+- **Entire README:** overview, task comparisons, specifications, provider access, automation distinctions, infrastructure, local deployment, cost guides, glossary, source methodology, and navigation.
+- **Developer releases:** Claude Code 2.1.295, Codex CLI 0.162.0, Goose 1.54.0, OpenHands 1.26.0, Crush 0.98.0, OpenCode 1.18.35, Kimi Code CLI 2.1.0, Zed 1.23.2, Cursor 3.23, and Kiro 1.2.4. Sources: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.295" rel="nofollow">🔗</a> <a href="https://github.com/openai/codex/releases/tag/rust-v0.162.0" rel="nofollow">🔗</a> <a href="https://zed.dev/releases/stable" rel="nofollow">🔗</a> <a href="https://cursor.com/changelog" rel="nofollow">🔗</a> <a href="https://kiro.dev/changelog/" rel="nofollow">🔗</a>.
+- **Automation and infrastructure:** refreshed Cloudflare browser bindings, sandbox readiness, AI SDK Harness authentication, IBM Bob self-hosted availability, retrieval integrations, Langfuse updates, MCP provenance, and skill discovery. Sources: <a href="https://developers.cloudflare.com/changelog/post/2026-09-21-browser-binding-methods/" rel="nofollow">🔗</a> <a href="https://vercel.com/changelog/ai-sdk-harness-native-subscription-authentication" rel="nofollow">🔗</a> <a href="https://bob.ibm.com/blog/" rel="nofollow">🔗</a> <a href="https://langfuse.com/changelog" rel="nofollow">🔗</a> <a href="https://modelcontextprotocol.io/specification" rel="nofollow">🔗</a>.
+- **Comparisons:** removed cross-benchmark SWE-bench labels and inherited scores, fixed Gemini's incorrect 10M context claim, clarified included Copilot credits, and replaced unsupported fixed GPU rental/break-even claims with workload-based costing.
+
+### Restored
+
+- **Catalog entries kept from 3.61:** GPT-OSS-20B, GLM-5-Code, Nano Banana 2 Lite, PolyAI ADK, Gemma 4 26B A4B, Gemma 3 27B, Stability Audio 3.0, Grok STT, Langflow, OpenHands Agent Canvas, Anyscale, OctoAI, Predibase, RunPod Serverless, and the GPU, hosted-inference, TTS-price and browser-agent rows (Dendrite, ChatGPT Agent Mode, AnythingLLM, Browserless Agent, Kane CLI, Browsewright, Lightpanda Agent, Veilbrowser, Dev Browser, Intuned, Webwright, SimuLang). Price-bearing rows in the reworked tables are marked as historical listings dated 2026-09-13.
+- **Earlier notes:** NVIDIA-Hugging Face agreement, Cursor Projects, Claude Opus 4.1 retirement, CrowdStrike lab, Google I/O and Microsoft Build notes, Kimi K2.7 Code in Copilot, free-tier verification, MCP 2026-07-28 spec and roadmap, GPU pricing note.
+- **Root README:** the refresh cadence, sourcing order and exclusion rules.
+
+### Removed / Deprecated
+
+- **Retired endpoints:** Sora API shutdown passed on 2026-09-24; Gemini 2.5 Flash Image shut down on 2026-10-02; May Antigravity preview shut down on 2026-10-05; Grok transcription 1.0 routes to 2.0. Sources: <a href="https://elevenlabs.io/docs/changelog" rel="nofollow">🔗</a> <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> <a href="https://docs.x.ai/developers/release-notes" rel="nofollow">🔗</a>.
+- **Access restrictions:** Gemini 2.5 text models remain served for prior active users, rather than new projects. Copilot's selected October 19 model retirements remain scheduled, not completed. Sources: <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> <a href="https://github.blog/changelog/2026-09-18-upcoming-deprecation-of-selected-github-copilot-models-in-mid-october/" rel="nofollow">🔗</a>.
+- **Catalog cleanup:** consolidated duplicate primary entries, kept restricted security models in availability notes, and removed transcription/music entries from TTS. Corrected verified repository paths and retained historical provenance where sources could not be refreshed.
+
 ## [2026-09-13] - Version 3.61 - Full 94-section refresh: GPT-6 Astra, DeepSeek-V4.1-Flash, Sakana Fugu, GLM-5.3 weights, Agents API
 
 This entry rolls up the nine passes made on 2026-09-13 (v3.53 through v3.61) so there's one place to read the day's changes.

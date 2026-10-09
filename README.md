@@ -6,58 +6,64 @@
 
 <a href="https://awesome.re" rel="nofollow"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
-<a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow"><img src="https://img.shields.io/badge/Last%20Verified-2026--09--13%2016%3A30%20UTC-green.svg" alt="Last Verified"></a>
+<a href="docs/readme.md" rel="nofollow"><img src="https://img.shields.io/badge/Reviewed-2026--10--09%2006%3A27%20UTC-green.svg" alt="Document reviewed on October 9, 2026"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix/stargazers" rel="nofollow"><img src="https://img.shields.io/github/stars/ReadyPixels/AI_Models_Matrix?style=social" alt="Stars"></a>
 
-> A sourced comparison of 140+ AI models and the tools around them: pricing, context windows, benchmark scores, IDEs, CLI agents, API providers and self-hosting requirements. Every number links back to the official page it came from.
+> A sourced reference for AI models, developer tools, automation, and deployment. Compare capabilities, pricing units, release status, and evaluation results using links to publisher documentation.
 
-**➡️ [Open the full matrix](docs/readme.md)**
+**➡️ <a href="docs/readme.md" rel="nofollow">Open the full matrix</a>**
 
 <p align="center">
-  <a href="docs/readme.md" rel="nofollow"><img src="assets/preview.png" alt="Preview of the Top Models by Category and Frontier Models comparison tables" width="900"></a>
+  <a href="docs/readme.md" rel="nofollow"><img src="assets/preview.png" alt="Illustrative preview of the model comparison tables; open the matrix for current data" width="900"></a>
 </p>
 
----
+## Review status
 
-## Last verified
+**2026-10-09 06:27 UTC · document version 3.62**
 
-**2026-09-13 16:30 UTC** (document version 3.61)
+The review covers the entire matrix: model catalogs and specifications, coding and reasoning comparisons, editors and CLI tools, API providers, browser and desktop automation, infrastructure, guides, and reference sections. Model data lives in <a href="docs/readme.md" rel="nofollow">the full matrix</a>; dated changes and their sources live in <a href="docs/CHANGELOG.md" rel="nofollow">the changelog</a>.
 
-That date is the last time every pricing figure, benchmark score and version number in the matrix was re-checked against its primary source. It's the same timestamp carried in the document header, so the badge above and the data never drift apart. Anything changed in the last 30 days is flagged with ⭐.
+The header records the document review. Historical rows retain their own verification dates, so a current header does not make every older figure current. Release dates, training cutoffs, and verification dates are separate. ⭐ marks exact dates within the review's preceding 30 days.
+
+## How to use the matrix
+
+Start with the task and deployment constraints, then open the relevant model or tool's official source. Compare input and output prices separately, including cache charges, prompt-length thresholds, service tiers, and temporary offers. Subscription allowances and API pricing are different entitlements.
+
+Benchmark scores require the same dataset, version, harness, and tool budget to be comparable. Capability tables and guides provide cross-references; each model or tool has one primary catalog entry. A context limit, parameter count, or leaderboard position alone is not a recommendation.
 
 ## How it's kept current
 
 - **Cadence**: a full refresh every one to two weeks, plus a same-week entry whenever a major lab ships something. See <a href="docs/CHANGELOG.md" rel="nofollow">CHANGELOG.md</a> for the dated history.
 - **Scope of a refresh**: all 94 tracked sections get re-checked in each pass, not only the ones with obvious news. A section that hasn't changed still gets confirmed.
 - **Sourcing order**: official company sites and API docs first, then official GitHub repos and press releases, then model cards from verified Hugging Face orgs, then papers from the model's own authors. Major tech press is a last resort and gets labelled as such.
-- **What doesn't go in**: announced-but-unreleased models, benchmark numbers nobody published, and unofficial model names. Estimates are marked with `~`, and missing data stays as `—` rather than getting filled in with a guess.
+- **What doesn't go in**: announced-but-unreleased models, benchmark numbers nobody published, and unofficial model names. Estimates are marked with `~`, and missing data stays as `-` rather than getting filled in with a guess.
 - **Every row carries a verified date** so you can see how stale any single entry is instead of trusting one banner at the top.
-
-## Found something wrong?
-
-Corrections are the most useful contribution here, and they're quick to file.
-
-- <a href="https://github.com/ReadyPixels/AI_Models_Matrix/issues/new" rel="nofollow">Open an issue</a> with the row and a link to the official source that contradicts it.
-- Or send a pull request against `docs/readme.md`. <a href="CONTRIBUTING.md" rel="nofollow">CONTRIBUTING.md</a> covers the table formats and the one-entry-one-section rule.
-
-Either way, include the primary source. A claim without a link can't be merged.
 
 ## What's inside
 
 | Section | Covers |
 |---------|--------|
-| <a href="docs/readme.md#models-" rel="nofollow">Models</a> | Frontier, open-source, coding, reasoning and multimodal models; pricing, context, output limits, cutoffs, regional availability, hardware requirements |
-| <a href="docs/readme.md#development-tools-️" rel="nofollow">Development Tools</a> | Agentic IDEs, VS Code forks, CLI coding agents, IDE add-ons, API providers, GPU and inference clouds |
-| <a href="docs/readme.md#automation-" rel="nofollow">Automation</a> | AI browsers, browser-automation libraries, computer-use agents, multi-agent platforms, model routers |
-| <a href="docs/readme.md#ai-infrastructure-️" rel="nofollow">AI Infrastructure</a> | Embeddings and rerankers, video generation, TTS and STT, guardrails, RAG, fine-tuning, evals, MCP servers |
-| <a href="docs/readme.md#guides-" rel="nofollow">Guides</a> | Model picks by task, free APIs for coding, free vibe-coding platforms, Ollama self-hosting |
+| <a href="docs/readme.md#models-" rel="nofollow">Models</a> | Public proprietary APIs, open weights, specialized coding and reasoning models, multimodal generation, specifications, hardware planning, and benchmarks |
+| <a href="docs/readme.md#development-tools-️" rel="nofollow">Development tools</a> | Editors, IDE extensions, coding CLIs, provider catalogs, inference services, and GPU clouds |
+| <a href="docs/readme.md#automation-" rel="nofollow">Automation</a> | AI browsers, extensions, developer libraries, hosted sandboxes, desktop control, and multi-agent workflows |
+| <a href="docs/readme.md#ai-infrastructure-️" rel="nofollow">Infrastructure</a> | Embeddings, reranking, video, TTS and transcription, guardrails, RAG, fine-tuning, evaluation, MCP, skills, and routing |
+| <a href="docs/readme.md#guides-" rel="nofollow">Guides</a> | Task selection, free-access eligibility, local deployment, subscription costs, and workload-based API versus self-hosting comparisons |
+| <a href="docs/readme.md#reference-" rel="nofollow">Reference</a> | Terminology, selected release/price/context comparisons, primary sources, and verification methodology |
+
+## Sources and eligibility
+
+Use official company documentation, API rate cards, release repositories, publisher model cards, and benchmark creators' material. Public previews are labeled; restricted programs and planned releases are distinguished from public availability. Missing results stay as `-`, and estimates state their assumptions.
+
+A reachable link does not verify a claim. A blocked page or timeout does not prove retirement. Before adopting a product, check its current endpoint, license, supported region, account limits, and billing unit in the linked source.
+
+## Corrections
+
+<a href="https://github.com/ReadyPixels/AI_Models_Matrix/issues/new" rel="nofollow">Open an issue</a> or submit a pull request against `docs/readme.md`, identifying the row and the official source that supports the correction. <a href="CONTRIBUTING.md" rel="nofollow">The contribution guide</a> describes the table formats and categorization rules. Either way, include the primary source. A claim without a link can't be merged.
 
 ## License
 
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="CC BY 4.0"></a>
 
-Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a>. Copy it, fork it, republish it, build a product on it. Just credit this repository.
+The documentation is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a>. You may copy, adapt, and redistribute it, including commercially, with attribution to this repository. Individual models, software, and skills have their own licenses.
 
----
-
-Maintained by ReadyPixels LLC · <a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow">github.com/ReadyPixels/AI_Models_Matrix</a>
+Maintained by ReadyPixels LLC · <a href="https://github.com/ReadyPixels/AI_Models_Matrix" rel="nofollow">Repository</a>
