@@ -6,7 +6,7 @@
 
 <a href="https://awesome.re" rel="nofollow"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
-<a href="docs/readme.md" rel="nofollow"><img src="https://img.shields.io/badge/Reviewed-2026--12--03%2006%3A33%20UTC-green.svg" alt="Document reviewed on December 3, 2026"></a>
+<a href="docs/readme.md" rel="nofollow"><img src="https://img.shields.io/badge/Reviewed-2026--12--03%2007%3A05%20UTC-green.svg" alt="Document reviewed on December 3, 2026"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix/stargazers" rel="nofollow"><img src="https://img.shields.io/github/stars/ReadyPixels/AI_Models_Matrix?style=social" alt="Stars"></a>
 
 > A sourced reference for AI models, developer tools, automation, and deployment. Compare capabilities, pricing units, release status, and evaluation results using links to publisher documentation.
@@ -19,9 +19,9 @@
 
 ## Review status
 
-**2026-12-03 06:33 UTC · document version 3.64**
+**2026-12-03 07:05 UTC · document version 3.67**
 
-The review covers the entire matrix: model catalogs and specifications, coding and reasoning comparisons, editors and CLI tools, API providers, browser and desktop automation, infrastructure, guides, and reference sections. Model data lives in <a href="docs/readme.md" rel="nofollow">the full matrix</a>; dated changes and their sources live in <a href="docs/CHANGELOG.md" rel="nofollow">the changelog</a>.
+The review covers all 94 logical sections of the matrix: model catalogs and specifications, coding and reasoning comparisons, editors and CLI tools, API providers, browser and desktop automation, infrastructure, guides, and reference sections. Model data lives in <a href="docs/readme.md" rel="nofollow">the full matrix</a>; dated changes and their sources live in <a href="docs/CHANGELOG.md" rel="nofollow">the changelog</a>.
 
 The header records the document review. Historical rows retain their own verification dates, so a current header does not make every older figure current. Release dates, training cutoffs, and verification dates are separate. ⭐ marks exact dates within the review's preceding 30 days.
 
