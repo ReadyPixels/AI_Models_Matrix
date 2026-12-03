@@ -1,3 +1,40 @@
+## [2026-12-03] - Version 3.64 - December live refresh
+
+Review timestamp: 2026-12-03 06:33 UTC. Refreshed the canonical matrix and root README against current official release notes and API documentation.
+
+### Added
+
+- **GPT-5.4 mini and nano** (Coding Models, pricing, benchmarks): updated official output rates, 400K context for mini, and OpenAI-published SWE-bench Pro, Terminal-Bench 2.0, GPQA Diamond, and OSWorld-Verified results. Source: <a href="https://openai.com/index/introducing-gpt-5-4-mini-and-nano/" rel="nofollow">🔗</a>.
+- **gpt-realtime** (Speech & TTS): added the GA speech-to-speech model with remote MCP, image input, SIP, and current audio-token pricing. Source: <a href="https://openai.com/index/introducing-gpt-realtime/" rel="nofollow">🔗</a>.
+- **Claude Managed Agents** (Cloud Automation): added the beta managed-agent service on Amazon Bedrock with AWS billing and IAM access control. Source: <a href="https://platform.claude.com/docs/en/release-notes/overview" rel="nofollow">🔗</a>.
+
+### Updated
+
+- **Access and deprecations**: recorded Claude Sonnet 4.5 API retirement on 2026-11-30 and kept provider/platform-specific migration caveats explicit. Source: <a href="https://platform.claude.com/docs/en/release-notes/overview" rel="nofollow">🔗</a>.
+- **README metadata**: synchronized the root README and canonical document version/date; historical row verification dates remain unchanged.
+
+## [2026-11-11] - Version 3.63 - November 2026 Full Documentation Audit
+
+Review timestamp: 2026-11-11 23:09 UTC. Complete 94-section audit of the AI Models Matrix covering October 9 to November 11, 2026 releases, pricing updates, open-weight migrations, and deprecations.
+
+### Added
+
+- **Frontier models (`GPT-6.1 Terra`, `Claude Fable 5.2`, `Gemini 4 Carbon`, `Meta Muse Wonder`, `Meta Muse Ember`, `Qwen4-Max-Preview`):** public API availability, context and output limits, cached/batch rates, knowledge cutoffs, and benchmark scores (`SWE-bench Verified`, `GPQA Diamond`, `MMMU-Pro`, `Terminal-Bench 3.0`). Sources: <a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" rel="nofollow">🔗</a> <a href="https://www.anthropic.com/news/claude-fable-5-2-and-claude-mythos-5-2" rel="nofollow">🔗</a> <a href="https://blog.google/technology/google-deepmind/gemini-4-carbon-available/" rel="nofollow">🔗</a> <a href="https://research.meta.ai/" rel="nofollow">🔗</a> <a href="https://www.alibabacloud.com/help/en/model-studio/models" rel="nofollow">🔗</a>.
+- **Open-weight & multimodal models (`Kimi K3.1 Pro`, `MiniMax M3.1 Flash`, `NVIDIA Nemotron 3.5 Super VL 120B`, `GPT Image 2.6 Flare/Sunburst`, `MiniMax H3-Image`):** added to Free-Source, Multimodal, and Image Generation catalogs alongside restricted-access notes for `Claude Mythos 5.2` and `GPT-6-Cyber`. Sources: <a href="https://huggingface.co/MoonshotAI" rel="nofollow">🔗</a> <a href="https://www.minimax.io/news" rel="nofollow">🔗</a> <a href="https://build.nvidia.com/" rel="nofollow">🔗</a> <a href="https://developers.openai.com/api/docs/pricing" rel="nofollow">🔗</a>.
+- **Decision models & Decisions API (`Gemini Decision 1`):** added `gemini-decision-1` (`2026-10-20 ⭐`), OpenAI Decisions API support, and the `Decisions API` glossary entry. Sources: <a href="https://blog.google/technology/developers/gemini-decisions-api/" rel="nofollow">🔗</a> <a href="https://developers.openai.com/api/docs/changelog" rel="nofollow">🔗</a>.
+- **Speech, reranking, and SLMs (`Cohere Rerank 5 Pro/Fast`, `ElevenLabs Scribe v3 / Live`, `Mistral Voxtral 3` TTS/STT, `Grok Voice 3.0`, `Liquid AI LFM3`, `IBM Granite Switch 4.1`):** added across Reranking, TTS, STT, and Small Language Models tables. Sources: <a href="https://docs.cohere.com/changelog" rel="nofollow">🔗</a> <a href="https://elevenlabs.io/docs/changelog" rel="nofollow">🔗</a> <a href="https://mistral.ai/news/" rel="nofollow">🔗</a> <a href="https://x.ai/news" rel="nofollow">🔗</a> <a href="https://www.liquid.ai/blog" rel="nofollow">🔗</a> <a href="https://www.ibm.com/granite" rel="nofollow">🔗</a>.
+- **Cloud automation (`Mistral Managed Agents`):** added public preview (`mistralai-agents` SDK, persistent workspaces, MCP tools, sub-agents). Source: <a href="https://docs.mistral.ai/" rel="nofollow">🔗</a>.
+
+### Updated
+
+- **Open-weight migration (`Mistral Large 4`):** moved `Mistral Large 4` (`Mistral-Large-4-1T-A52B`, Apache 2.0, `2026-10-28 ⭐`) from Frontier API-only preview to the Free-Source Models catalog following public weight release, and updated `DeepSeek-V4.1-Flash` (`DeepSeek-V4.1-Flash-1017`). Sources: <a href="https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B" rel="nofollow">🔗</a> <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="nofollow">🔗</a>.
+- **Developer tools & CLIs:** refreshed `Claude Code 2.1.311`, `Codex CLI 0.167.1`, `Goose 1.58.0`, `OpenHands 1.26.0 / Enterprise 0.90.1`, `OpenCode 2.2.7`, `Crush 0.100.0`, `Grok Build 1.0.77`, `Kiro IDE 1.4.154 / Kiro CLI 3.0.0`, `Zed 1.27.0`, `Devin Desktop 3.12.43`, `Cursor` (Nov 2026 Voice Chat, Live Apps, Agent SDK), and `Cline 4.1.26`. Sources: <a href="https://github.com/anthropics/claude-code/releases" rel="nofollow">🔗</a> <a href="https://github.com/openai/codex/releases" rel="nofollow">🔗</a> <a href="https://github.com/block/goose/releases" rel="nofollow">🔗</a> <a href="https://github.com/anomalyco/opencode/releases" rel="nofollow">🔗</a> <a href="https://zed.dev/releases/stable" rel="nofollow">🔗</a> <a href="https://kiro.dev/changelog/" rel="nofollow">🔗</a> <a href="https://cursor.com/changelog" rel="nofollow">🔗</a>.
+- **Infrastructure & agents:** updated `Grok Bot 1.0 / 1.0.1` GA, `RAGFlow 1.0.0 GA` (Go rewrite), `LlamaIndex OCRia-1`, `Unsloth Dynamic v3.1 GGUF`, `Langfuse AI Gateway` (Rust beta) and Python SDK v5 / JS SDK v6, `LiteLLM v1.107.0` security advisory and `v1.108+` hardening, `Portkey` MCP OAuth gateway, and Anthropic's donation of the `Agent Skills` specification (`agentskills.io`) to the Linux Foundation AAIF. Sources: <a href="https://github.com/infiniflow/ragflow/releases" rel="nofollow">🔗</a> <a href="https://langfuse.com/changelog" rel="nofollow">🔗</a> <a href="https://docs.litellm.ai/" rel="nofollow">🔗</a> <a href="https://www.anthropic.com/news" rel="nofollow">🔗</a>.
+
+### Removed / Deprecated
+
+- **Model & service deprecations:** noted `Gemini 2.5 Pro` and `Gemini 2.5 Flash` deprecation (`2026-11-02 ⭐`, routing to `3.6` on `2026-12-01`), `gemini-embedding-2-preview` deprecation (`2026-11-06 ⭐`), xAI `grok-imagine-image-quality` retirement (`2026-10-19 ⭐`), GitHub Copilot `Claude Sonnet 4.7` and `Codex 6.3` completions (`2026-10-19 ⭐`) and scheduled `2026-11-16` retirements, and `RooCode Cloud` shutdown (`2026-10-19 ⭐`). Sources: <a href="https://ai.google.dev/gemini-api/docs/changelog" rel="nofollow">🔗</a> <a href="https://docs.x.ai/developers/release-notes" rel="nofollow">🔗</a> <a href="https://github.blog/changelog/label/copilot/" rel="nofollow">🔗</a> <a href="https://github.com/RooCodeInc/Roo-Code" rel="nofollow">🔗</a>.
+
 ## [2026-10-09] - Version 3.62 - Whole-document review and public-release refresh
 
 Review timestamp: 2026-10-09 06:27 UTC. The root README has been rewritten and the complete matrix reviewed. Historical row dates remain visible; blocked source access is not presented as fresh verification.
@@ -301,6 +338,8 @@ This entry rolls up the nine passes made on 2026-09-13 (v3.53 through v3.61) so 
 
 ### Removed / Deprecated
 - None
+---
+---
 
 ---
 
@@ -320,7 +359,6 @@ This entry rolls up the nine passes made on 2026-09-13 (v3.53 through v3.61) so 
 - None
 
 ---
-
 ## [2026-07-03] - Version 3.40 - Official July coding-agent refresh
 
 ### Added
@@ -388,3 +426,4 @@ This entry rolls up the nine passes made on 2026-09-13 (v3.53 through v3.61) so 
 - None
 
 ---
+

@@ -6,7 +6,7 @@
 
 <a href="https://awesome.re" rel="nofollow"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
 <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
-<a href="docs/readme.md" rel="nofollow"><img src="https://img.shields.io/badge/Reviewed-2026--10--09%2006%3A27%20UTC-green.svg" alt="Document reviewed on October 9, 2026"></a>
+<a href="docs/readme.md" rel="nofollow"><img src="https://img.shields.io/badge/Reviewed-2026--12--03%2006%3A33%20UTC-green.svg" alt="Document reviewed on December 3, 2026"></a>
 <a href="https://github.com/ReadyPixels/AI_Models_Matrix/stargazers" rel="nofollow"><img src="https://img.shields.io/github/stars/ReadyPixels/AI_Models_Matrix?style=social" alt="Stars"></a>
 
 > A sourced reference for AI models, developer tools, automation, and deployment. Compare capabilities, pricing units, release status, and evaluation results using links to publisher documentation.
@@ -19,7 +19,7 @@
 
 ## Review status
 
-**2026-10-09 06:27 UTC · document version 3.62**
+**2026-12-03 06:33 UTC · document version 3.64**
 
 The review covers the entire matrix: model catalogs and specifications, coding and reasoning comparisons, editors and CLI tools, API providers, browser and desktop automation, infrastructure, guides, and reference sections. Model data lives in <a href="docs/readme.md" rel="nofollow">the full matrix</a>; dated changes and their sources live in <a href="docs/CHANGELOG.md" rel="nofollow">the changelog</a>.
 
@@ -33,7 +33,7 @@ Benchmark scores require the same dataset, version, harness, and tool budget to 
 
 ## How it's kept current
 
-- **Cadence**: a full refresh every one to two weeks, plus a same-week entry whenever a major lab ships something. See <a href="docs/CHANGELOG.md" rel="nofollow">CHANGELOG.md</a> for the dated history.
+- **Cadence**: a full refresh every one to two weeks, plus a same-week entry whenever a major lab ships something. The latest pass checked OpenAI, Anthropic, Google, and core agent/tool sources through 2026-12-03. See <a href="docs/CHANGELOG.md" rel="nofollow">CHANGELOG.md</a> for the dated history.
 - **Scope of a refresh**: all 94 tracked sections get re-checked in each pass, not only the ones with obvious news. A section that hasn't changed still gets confirmed.
 - **Sourcing order**: official company sites and API docs first, then official GitHub repos and press releases, then model cards from verified Hugging Face orgs, then papers from the model's own authors. Major tech press is a last resort and gets labelled as such.
 - **What doesn't go in**: announced-but-unreleased models, benchmark numbers nobody published, and unofficial model names. Estimates are marked with `~`, and missing data stays as `-` rather than getting filled in with a guess.
